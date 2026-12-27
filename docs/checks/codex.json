@@ -1,0 +1,42 @@
+{
+  "client": "codex-cli 0.172.0-alpha.2",
+  "plugin": "0.1.0",
+  "installed_files": 21,
+  "isolated": true,
+  "controlled_examples": [
+    "partial",
+    "complete"
+  ],
+  "negative_rejected": true,
+  "recovery": true,
+  "scripted_completion": true,
+  "provider": [
+    {
+      "skills": [
+        "deep-search",
+        "deep-search-challenge",
+        "deep-search-coverage",
+        "deep-search-identity",
+        "deep-search-origin",
+        "deep-search-replication"
+      ],
+      "named_agent": false,
+      "entry_loaded": true,
+      "schema_forwarded": true
+    },
+    {
+      "skills": [
+        "deep-search",
+        "deep-search-challenge",
+        "deep-search-coverage",
+        "deep-search-identity",
+        "deep-search-origin",
+        "deep-search-replication"
+      ],
+      "named_agent": true,
+      "entry_loaded": false,
+      "schema_forwarded": true
+    }
+  ],
+  "removal": true
+}

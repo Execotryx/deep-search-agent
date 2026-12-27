@@ -1,0 +1,640 @@
+{
+  "plan": {
+    "phase": "calibration",
+    "seed": 137,
+    "repeats": 2,
+    "opens": 2,
+    "queries": 2
+  },
+  "assignment_hash": "73cef79fb1476e94e6b2b7eeb0f4a73a4e95fc3e42d2457a074d6016350083b7",
+  "report": {
+    "evidence": "scripted protocol",
+    "assignment_count": 48,
+    "missing": {
+      "C": 0,
+      "D": 0
+    },
+    "errors": [],
+    "questions": [
+      {
+        "question": "q1",
+        "family": "F1",
+        "kind": "weak",
+        "rank": 3,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q2",
+        "family": "F1",
+        "kind": "weak",
+        "rank": 1,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q3",
+        "family": "F2",
+        "kind": "independent",
+        "rank": 3,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 1.0,
+        "D_adverse": 1.0,
+        "delta": 1.0,
+        "delta_adverse": 1.0
+      },
+      {
+        "question": "q4",
+        "family": "F2",
+        "kind": "independent",
+        "rank": 2,
+        "C": 1.0,
+        "C_adverse": 1.0,
+        "D": 1.0,
+        "D_adverse": 1.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q5",
+        "family": "F3",
+        "kind": "single",
+        "rank": 1,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q6",
+        "family": "F4",
+        "kind": "unknown",
+        "rank": null,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q7",
+        "family": "F5",
+        "kind": "version",
+        "rank": 2,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q8",
+        "family": "F6",
+        "kind": "conflict",
+        "rank": null,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q9",
+        "family": "F7",
+        "kind": "dead_end",
+        "rank": null,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q10",
+        "family": "F8",
+        "kind": "inaccessible",
+        "rank": null,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q11",
+        "family": "F9",
+        "kind": "no_answer",
+        "rank": null,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      },
+      {
+        "question": "q12",
+        "family": "F10",
+        "kind": "chain",
+        "rank": 3,
+        "C": 0.0,
+        "C_adverse": 0.0,
+        "D": 0.0,
+        "D_adverse": 0.0,
+        "delta": 0.0,
+        "delta_adverse": 0.0
+      }
+    ],
+    "contrasts": {
+      "weak": 0.0,
+      "weak_adverse": 0.0,
+      "independent": 0.5,
+      "independent_adverse": 0.5
+    },
+    "lower_bounds": null,
+    "verdict": "exploratory"
+  },
+  "environment": {
+    "reader": "literal-v1",
+    "tools": "frozen-v1",
+    "model": "none",
+    "output": "brief",
+    "runtime": "3.12.16",
+    "routing": "0.1.0",
+    "corpus": "synthetic-v1"
+  },
+  "results": [
+    {
+      "question": "q1",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q1",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": 0.0,
+      "citation_support": false,
+      "retrieval_failure": true,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q2",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q2",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q3",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 1,
+      "correct": true,
+      "abstained": false,
+      "correct_abstention": false,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q3",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": false,
+      "abstained": true,
+      "correct_abstention": false,
+      "recall": 0.5,
+      "citation_support": false,
+      "retrieval_failure": true,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q4",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 1,
+      "correct": true,
+      "abstained": false,
+      "correct_abstention": false,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q4",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 1,
+      "correct": true,
+      "abstained": false,
+      "correct_abstention": false,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q5",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": false,
+      "correct_abstention": false,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 1
+      }
+    },
+    {
+      "question": "q5",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": false,
+      "correct_abstention": false,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 1
+      }
+    },
+    {
+      "question": "q6",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": null,
+      "citation_support": null,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q6",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": null,
+      "citation_support": null,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q7",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": false,
+      "correct_abstention": false,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 1
+      }
+    },
+    {
+      "question": "q7",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": false,
+      "correct_abstention": false,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 1
+      }
+    },
+    {
+      "question": "q8",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q8",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 2,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q9",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": null,
+      "citation_support": null,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q9",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": null,
+      "citation_support": null,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q10",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": 0.0,
+      "citation_support": false,
+      "retrieval_failure": true,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 1
+      }
+    },
+    {
+      "question": "q10",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": 0.0,
+      "citation_support": false,
+      "retrieval_failure": true,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 1
+      }
+    },
+    {
+      "question": "q11",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": null,
+      "citation_support": null,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 0,
+        "opens": 0
+      }
+    },
+    {
+      "question": "q11",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": true,
+      "correct_abstention": true,
+      "recall": null,
+      "citation_support": null,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 0,
+        "opens": 0
+      }
+    },
+    {
+      "question": "q12",
+      "repeat": 0,
+      "arm": "C",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": false,
+      "abstained": true,
+      "correct_abstention": false,
+      "recall": 0.0,
+      "citation_support": false,
+      "retrieval_failure": true,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 2
+      }
+    },
+    {
+      "question": "q12",
+      "repeat": 0,
+      "arm": "D",
+      "missing": false,
+      "false": 0,
+      "acceptance": 0,
+      "correct": true,
+      "abstained": false,
+      "correct_abstention": false,
+      "recall": 1.0,
+      "citation_support": true,
+      "retrieval_failure": false,
+      "use_failure": false,
+      "spent": {
+        "queries": 1,
+        "opens": 2
+      }
+    }
+  ]
+}

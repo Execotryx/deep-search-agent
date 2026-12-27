@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.deep-search/
+*.sqlite*
+.ruff_cache/
+.pytest_cache/

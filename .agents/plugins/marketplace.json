@@ -1,0 +1,20 @@
+{
+  "name": "deep-search-tools",
+  "interface": {
+    "displayName": "Deep Search Tools"
+  },
+  "plugins": [
+    {
+      "name": "deep-search",
+      "source": {
+        "source": "local",
+        "path": "./.agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

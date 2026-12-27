@@ -1,0 +1,24 @@
+{
+  "name": "deep-search",
+  "version": "0.1.0",
+  "description": "Trace claims to original sources and report the strength and limits of the evidence.",
+  "author": {
+    "name": "Execotryx"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Deep Search",
+    "shortDescription": "Trace claims to original evidence",
+    "longDescription": "Investigate a question with bounded searches, trace references to their original observations, check for corrections and independent evidence, and return a cited answer with an evidence packet. Includes local controls for testing on a frozen corpus.",
+    "developerName": "Execotryx",
+    "category": "Productivity",
+    "capabilities": [
+      "Trace evidence",
+      "Check independent observations",
+      "Identify missing evidence"
+    ],
+    "defaultPrompt": [
+      "Use Deep Search to trace this claim to its source and check for independent replication."
+    ]
+  }
+}

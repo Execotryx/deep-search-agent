@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "question": "Did caching alone halve the runtime?",
+  "scope": [
+    "fixture:timing"
+  ],
+  "limits": {
+    "queries": 0,
+    "opens": 2
+  },
+  "require_enforcement": true,
+  "output": "brief"
+}
