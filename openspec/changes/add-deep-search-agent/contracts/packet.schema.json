@@ -1,0 +1,363 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Deep Search result v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {"const": 1},
+    "run_id": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9._-]{0,95}$"},
+    "question": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "as_of": {"anyOf": [{"type": "string", "minLength": 1, "pattern": "\\S"}, {"type": "null"}]},
+    "scope": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9._-]*:[A-Za-z0-9][A-Za-z0-9._-]*$"
+      },
+      "minItems": 0,
+      "uniqueItems": true,
+      "description": "Opaque source set names resolved against the host allowlist. An empty set permits no sources."
+    },
+    "mode": {"type": "string", "enum": ["local", "live", "cached", "indexed", "unknown", "mixed"]},
+    "accounting": {"type": "string", "enum": ["enforced", "advisory"]},
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "queries": {"type": "integer", "minimum": 0},
+        "opens": {"type": "integer", "minimum": 0}
+      },
+      "required": ["queries", "opens"]
+    },
+    "spent": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "queries": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]},
+        "opens": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]}
+      },
+      "required": ["queries", "opens"]
+    },
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "deep-search-identity",
+          "deep-search-origin",
+          "deep-search-replication",
+          "deep-search-challenge",
+          "deep-search-coverage"
+        ]
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "status": {"type": "string", "enum": ["complete", "partial"]},
+    "stop": {
+      "type": "string",
+      "enum": [
+        "sufficient",
+        "unresolved_conflict",
+        "inaccessible",
+        "no_progress",
+        "budget",
+        "limited",
+        "scope_exhausted"
+      ]
+    },
+    "answer": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "sources": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/source"},
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "observations": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/observation"},
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "claims": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/claim"},
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "gaps": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1, "pattern": "\\S"},
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "version",
+    "run_id",
+    "question",
+    "as_of",
+    "scope",
+    "mode",
+    "accounting",
+    "limits",
+    "spent",
+    "methods",
+    "status",
+    "stop",
+    "answer",
+    "sources",
+    "observations",
+    "claims",
+    "gaps"
+  ],
+  "$defs": {
+    "identifier": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9._-]{0,95}$"},
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/identifier"},
+        "locator": {"$ref": "#/$defs/text"},
+        "version": {"anyOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]},
+        "accessed_at": {"type": "string", "format": "date-time"},
+        "access": {
+          "type": "string",
+          "enum": ["full", "excerpt", "abstract", "snippet", "blocked", "metadata"]
+        },
+        "capture": {
+          "type": "string",
+          "enum": ["supplied", "snapshot", "permitted_excerpt", "unavailable"]
+        }
+      },
+      "required": ["id", "locator", "version", "accessed_at", "access", "capture"]
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/identifier"},
+        "source": {"$ref": "#/$defs/identifier"},
+        "position": {"$ref": "#/$defs/text"},
+        "evidence": {"$ref": "#/$defs/text"},
+        "conditions": {"$ref": "#/$defs/text"}
+      },
+      "required": ["id", "source", "position", "evidence", "conditions"]
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "observation": {"$ref": "#/$defs/identifier"},
+        "origin": {"anyOf": [{"$ref": "#/$defs/identifier"}, {"type": "null"}]},
+        "path": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/identifier"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "basis": {"$ref": "#/$defs/text"}
+      },
+      "required": ["observation", "origin", "path", "basis"]
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/identifier"},
+        "statement": {"$ref": "#/$defs/text"},
+        "state": {"type": "string", "enum": ["supported", "unresolved", "conflicted", "refuted"]},
+        "support": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/identifier"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "contrary": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/identifier"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "lineage": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/lineage"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "dependence": {"type": "string", "enum": ["single", "shared", "independent", "unknown"]},
+        "dimension": {"$ref": "#/$defs/text"},
+        "assessment": {"$ref": "#/$defs/text"},
+        "next_check": {"anyOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]}
+      },
+      "required": [
+        "id",
+        "statement",
+        "state",
+        "support",
+        "contrary",
+        "lineage",
+        "dependence",
+        "dimension",
+        "assessment",
+        "next_check"
+      ],
+      "allOf": [
+        {
+          "if": {"properties": {"state": {"const": "supported"}}},
+          "then": {
+            "properties": {
+              "support": {"minItems": 1},
+              "contrary": {"maxItems": 0},
+              "lineage": {"minItems": 1}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"state": {"const": "refuted"}}},
+          "then": {
+            "properties": {
+              "support": {"maxItems": 0},
+              "contrary": {"minItems": 1},
+              "lineage": {"minItems": 1}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"state": {"const": "conflicted"}}},
+          "then": {
+            "properties": {
+              "support": {"minItems": 1},
+              "contrary": {"minItems": 1},
+              "lineage": {"minItems": 2},
+              "next_check": {"type": "string", "minLength": 1, "pattern": "\\S"}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"state": {"const": "unresolved"}}},
+          "then": {
+            "properties": {"next_check": {"type": "string", "minLength": 1, "pattern": "\\S"}}
+          }
+        },
+        {
+          "if": {"properties": {"dependence": {"const": "independent"}}},
+          "then": {
+            "properties": {
+              "lineage": {
+                "minItems": 2,
+                "items": {"properties": {"origin": {"$ref": "#/$defs/identifier"}}}
+              }
+            }
+          }
+        },
+        {
+          "if": {"properties": {"dependence": {"const": "shared"}}},
+          "then": {
+            "properties": {
+              "lineage": {
+                "minItems": 2,
+                "items": {"properties": {"origin": {"$ref": "#/$defs/identifier"}}}
+              }
+            }
+          }
+        },
+        {
+          "if": {"properties": {"dependence": {"const": "single"}}},
+          "then": {
+            "properties": {
+              "lineage": {
+                "minItems": 1,
+                "maxItems": 1,
+                "items": {"properties": {"origin": {"$ref": "#/$defs/identifier"}}}
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "complete"}}},
+      "then": {
+        "properties": {
+          "stop": {"const": "sufficient"},
+          "gaps": {"maxItems": 0},
+          "sources": {"minItems": 1},
+          "observations": {"minItems": 1},
+          "claims": {"items": {"properties": {"state": {"enum": ["supported", "refuted"]}}}},
+          "scope": {"minItems": 1}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"status": {"const": "partial"}}},
+      "then": {
+        "properties": {
+          "stop": {"not": {"const": "sufficient"}},
+          "gaps": {"minItems": 1},
+          "claims": {"contains": {"properties": {"state": {"enum": ["unresolved", "conflicted"]}}}}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"accounting": {"const": "enforced"}}},
+      "then": {
+        "properties": {
+          "spent": {"properties": {"queries": {"type": "integer"}, "opens": {"type": "integer"}}},
+          "mode": {"const": "local"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"stop": {"const": "unresolved_conflict"}}},
+      "then": {
+        "properties": {"claims": {"contains": {"properties": {"state": {"const": "conflicted"}}}}}
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "claims": {
+            "contains": {"properties": {"state": {"enum": ["supported", "refuted", "conflicted"]}}}
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sources": {
+            "minItems": 1,
+            "contains": {
+              "properties": {
+                "access": {"enum": ["full", "excerpt", "abstract"]},
+                "capture": {"enum": ["supplied", "snapshot", "permitted_excerpt"]}
+              }
+            }
+          },
+          "observations": {"minItems": 1}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"scope": {"maxItems": 0}}},
+      "then": {
+        "properties": {
+          "status": {"const": "partial"},
+          "stop": {"const": "limited"},
+          "sources": {"maxItems": 0},
+          "observations": {"maxItems": 0},
+          "spent": {"properties": {"queries": {"const": 0}, "opens": {"const": 0}}}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {"claims": {"contains": {"properties": {"state": {"const": "conflicted"}}}}}
+      },
+      "then": {"properties": {"stop": {"const": "unresolved_conflict"}}}
+    }
+  ]
+}

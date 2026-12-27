@@ -1,0 +1,5 @@
+schema: spec-driven
+context: |
+  Deep Search is standalone. It shares the Research Investigator architecture only.
+  Preserve the distinction between navigation on synthetic graphs, scripted
+  protocol checks, and empirical answers from a model.

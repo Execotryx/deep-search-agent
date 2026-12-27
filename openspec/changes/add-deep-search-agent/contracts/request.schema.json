@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Deep Search request v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {"const": 1},
+    "question": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "as_of": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "scope": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z][a-z0-9._-]*:[A-Za-z0-9][A-Za-z0-9._-]*$"
+      },
+      "minItems": 0,
+      "uniqueItems": true,
+      "description": "Opaque source set names resolved against the host allowlist. An empty set permits no sources."
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "queries": {"type": "integer", "minimum": 0},
+        "opens": {"type": "integer", "minimum": 0}
+      },
+      "required": ["queries", "opens"],
+      "default": {"queries": 6, "opens": 12}
+    },
+    "require_enforcement": {"type": "boolean", "default": false},
+    "output": {"type": "string", "enum": ["brief", "detailed"], "default": "brief"}
+  },
+  "required": ["version", "question"]
+}

@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "run_id": "timing-01",
+  "question": "Did caching alone halve the runtime?",
+  "as_of": null,
+  "scope": [
+    "fixture:timing"
+  ],
+  "mode": "local",
+  "accounting": "enforced",
+  "limits": {
+    "queries": 0,
+    "opens": 2
+  },
+  "spent": {
+    "queries": 0,
+    "opens": 2
+  },
+  "methods": [
+    "deep-search-origin",
+    "deep-search-replication"
+  ],
+  "status": "partial",
+  "stop": "scope_exhausted",
+  "answer": "Runtime fell from 8 s to 4 s with both changes enabled [C1]. The contribution from caching alone remains unresolved [C2].",
+  "sources": [
+    {
+      "id": "S1",
+      "locator": "fixture:timing/log",
+      "version": "v1",
+      "accessed_at": "2026-12-28T00:00:00Z",
+      "access": "full",
+      "capture": "supplied"
+    },
+    {
+      "id": "S2",
+      "locator": "fixture:timing/summary",
+      "version": "v1",
+      "accessed_at": "2026-12-28T00:00:01Z",
+      "access": "full",
+      "capture": "supplied"
+    }
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "source": "S1",
+      "position": "row 1",
+      "evidence": "E1 recorded 8 s with both off and 4 s with both on.",
+      "conditions": "Same workload. Caching and batching changed together."
+    },
+    {
+      "id": "O2",
+      "source": "S2",
+      "position": "paragraph 1",
+      "evidence": "The summary cites E1 for the 8 s and 4 s readings.",
+      "conditions": "Summary of the same experiment."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "The observed combined change halved runtime.",
+      "state": "supported",
+      "support": [
+        "O1",
+        "O2"
+      ],
+      "contrary": [],
+      "lineage": [
+        {
+          "observation": "O1",
+          "origin": "E1",
+          "path": [
+            "S1"
+          ],
+          "basis": "Original measurement log."
+        },
+        {
+          "observation": "O2",
+          "origin": "E1",
+          "path": [
+            "S2",
+            "S1"
+          ],
+          "basis": "The summary explicitly names the original run."
+        }
+      ],
+      "dependence": "shared",
+      "dimension": "experimental run",
+      "assessment": "One comparison with two accounts.",
+      "next_check": null
+    },
+    {
+      "id": "C2",
+      "statement": "Caching alone halved runtime.",
+      "state": "unresolved",
+      "support": [],
+      "contrary": [],
+      "lineage": [],
+      "dependence": "unknown",
+      "dimension": "experimental run",
+      "assessment": "No measurement isolates either feature.",
+      "next_check": "Measure caching only and batching only on the same workload."
+    }
+  ],
+  "gaps": [
+    "No single-feature runs in the permitted corpus."
+  ]
+}
