@@ -1,0 +1,205 @@
+question,topic,eligible_pairs,approved_direct_pairs,all_direct_pairs,C_ranks,C_eligible,C_direct,C_stage,D0_ranks,D0_eligible,D0_direct,D0_stage,D_ranks,D_eligible,D_direct,D_stage
+W1057,snow avalanche runout distances,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1058,avalanche frequency from tree rings,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1059,mapping avalanche paths,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1061,tropical cyclone damage to forests,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1062,storm surge during tropical cyclones,1+2,,,1+2,True,False,no direct pair,1+6,False,False,no direct pair,1+6,False,False,no direct pair
+W1063,changes in cyclone landfall frequency,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1065,seasonal distribution of hailstorms,1+2 1+5 2+5,,,1+2,True,False,no direct pair,1+3,False,False,no direct pair,3+6,False,False,no direct pair
+W1066,hail damage to crops,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1067,radar observations of hailstorms,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1069,fog water collection on mountain slopes,1+2 2+4,,,1+2,True,False,no direct pair,1+5,False,False,no direct pair,1+5,False,False,no direct pair
+W1070,fog interception by trees,1+2,,,1+2,True,False,no direct pair,1+3,False,False,no direct pair,1+3,False,False,no direct pair
+W1071,seasonal patterns of fog occurrence,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1073,comparison of meteorological drought indices,,,,1+2,False,False,no pair,1+6,False,False,no pair,6+5,False,False,no pair
+W1074,satellite monitoring of agricultural drought,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1075,drought duration and severity,4+5 4+6 5+6,4+6,4+6,1+2,False,False,first,1+4,False,False,first,1+4,False,False,first
+W1077,historical fluctuations in lake levels,3+4 3+6 4+6,,,1+2,False,False,no direct pair,1+4,False,False,no direct pair,4+5,False,False,no direct pair
+W1078,satellite altimetry of inland lakes,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1079,seasonal variations in reservoir storage,1+6,,,1+2,False,False,no direct pair,1+5,False,False,no direct pair,1+5,False,False,no direct pair
+W1081,connectivity of river floodplain lakes,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1082,seasonal inundation of floodplain wetlands,5+6,,,1+2,False,False,no direct pair,1+5,False,False,no direct pair,1+3,False,False,no direct pair
+W1083,floodplain sedimentation rates,1+2 1+6 2+6,1+6,1+6,1+2,True,False,second,1+6,True,True,direct pair,1+6,True,True,direct pair
+W1085,salinity mapping of irrigated soils,,,1+4,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1086,soil salt accumulation under drip irrigation,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1087,soil salinity and crop productivity,2+4 2+6,,,1+2,False,False,no direct pair,1+6,False,False,no direct pair,1+6,False,False,no direct pair
+W1089,soil carbon stocks in pastures,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+3,False,False,no pair
+W1090,soil carbon after afforestation,,,,1+2,False,False,no pair,1+5,False,False,no pair,5+3,False,False,no pair
+W1091,topsoil organic carbon in cropland,,,,1+2,False,False,no pair,1+5,False,False,no pair,5+3,False,False,no pair
+W1093,residence time of coastal lagoons,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1094,seasonal salinity changes in lagoons,1+3,,,1+2,False,False,no direct pair,1+4,False,False,no direct pair,1+6,False,False,no direct pair
+W1095,water exchange through lagoon inlets,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1097,tidal asymmetry in estuaries,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1098,sediment transport during spring tides,2+5,,,1+2,False,False,no direct pair,1+2,False,False,no direct pair,1+2,False,False,no direct pair
+W1099,tidal currents in tidal channels,,,,1+2,False,False,no pair,1+4,False,False,no pair,4+6,False,False,no pair
+W1101,burial of streams in cities,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1102,urban stream channel morphology,2+5,,,1+2,False,False,no direct pair,1+2,False,False,no direct pair,1+2,False,False,no direct pair
+W1103,impervious cover and stream runoff,,,,1+2,False,False,no pair,1+4,False,False,no pair,4+6,False,False,no pair
+W1105,sediment production from forest roads,1+2 1+4 2+4,,1+3,1+2,True,False,no direct pair,1+2,True,False,no direct pair,1+2,True,False,no direct pair
+W1106,erosion on unpaved logging roads,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1107,forest road network density,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1109,mapping urban sprawl from satellite imagery,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1110,agricultural land loss to urban expansion,1+2 1+3 1+4,,,1+2,True,False,no direct pair,1+3,True,False,no direct pair,1+3,True,False,no direct pair
+W1111,urban growth and landscape fragmentation,3+5 3+6 4+5 4+6 5+6,3+5,3+5,1+2,False,False,first,1+4,False,False,first,1+5,False,False,first
+W1113,shoreline change in river deltas,3+4,,,1+2,False,False,no direct pair,1+4,False,False,no direct pair,1+3,False,False,no direct pair
+W1114,sediment deposition on delta plains,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1115,salinity intrusion into river deltas,1+3,,,1+2,False,False,no direct pair,1+3,True,False,no direct pair,1+3,True,False,no direct pair
+W1117,mangrove canopy height from lidar,,,2+4 2+6 4+6,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1118,mangrove species zonation,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1119,mangrove aboveground biomass,3+5,,,1+2,False,False,no direct pair,1+3,False,False,no direct pair,1+3,False,False,no direct pair
+W1121,liana abundance in tropical forests,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+4,False,False,no pair
+W1122,tree growth after liana removal,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1123,liana species composition in forest fragments,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1125,fern diversity along altitudinal gradients,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1126,terrestrial fern communities in forests,1+2,,,1+2,True,False,no direct pair,1+4,False,False,no direct pair,1+2,True,False,no direct pair
+W1127,epiphytic fern species richness,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1129,lichen diversity along urban gradients,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1130,epiphytic lichens as air quality indicators,1+2,,,1+2,True,False,no direct pair,1+2,True,False,no direct pair,1+2,True,False,no direct pair
+W1131,lichen cover on roadside trees,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1133,cactus population structure,,,,1+2,False,False,no pair,1+5,False,False,no pair,5+3,False,False,no pair
+W1134,flowering season of columnar cacti,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1135,seedling recruitment of cacti,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1137,woody plant encroachment in savannas,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1138,tree cover and fire frequency in savannas,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1139,savanna tree recruitment,2+3,,,1+2,False,False,no direct pair,1+2,False,False,no direct pair,1+2,False,False,no direct pair
+W1141,shade tree diversity on cocoa farms,2+3 2+4,,,1+2,False,False,no direct pair,1+3,False,False,no direct pair,1+3,False,False,no direct pair
+W1142,cocoa yield and farm management,5+6,,,1+2,False,False,no direct pair,1+4,False,False,no direct pair,1+4,False,False,no direct pair
+W1143,cocoa farmer livelihoods,1+5 3+5,,,1+2,False,False,no direct pair,1+2,False,False,no direct pair,1+2,False,False,no direct pair
+W1145,oil palm expansion and land cover,1+2,,,1+2,True,False,no direct pair,1+6,False,False,no direct pair,6+4,False,False,no direct pair
+W1146,smallholder oil palm yields,1+2,,,1+2,True,False,no direct pair,1+2,True,False,no direct pair,1+4,False,False,no direct pair
+W1147,oil palm plantation age and productivity,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1149,potato farmers variety preferences,,,,1+2,False,False,no pair,1+6,False,False,no pair,6+3,False,False,no pair
+W1150,potato yield response to planting density,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1151,economics of potato production,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+2,False,False,no pair
+W1153,banana cultivar diversity on farms,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1154,local banana variety names,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+4,False,False,no pair
+W1155,consumer preferences for banana varieties,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+5,False,False,no pair
+W1157,honey yield per colony,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1158,beekeeping practices on small farms,,,,1+2,False,False,no pair,1+3,False,False,no pair,3+6,False,False,no pair
+W1159,profitability of beekeeping,2+4 2+6 4+6,2+4,2+4,1+2,False,False,first,1+4,False,False,first,1+4,False,False,first
+W1161,backyard chicken flock size,1+2 1+3 1+5 2+3 2+5 3+5,1+2 1+3 1+5 2+3 2+5 3+5,1+2 1+3 1+5 2+3 2+5 3+5,1+2,True,True,direct pair,1+2,True,True,direct pair,1+4,False,False,second
+W1162,village poultry production systems,1+2 1+3 1+5 1+6 2+3 2+5 2+6 3+5 3+6 5+6,,,1+2,True,False,no direct pair,1+5,True,False,no direct pair,1+2,True,False,no direct pair
+W1163,marketing of indigenous chickens,2+3,,,1+2,False,False,no direct pair,1+4,False,False,no direct pair,4+2,False,False,no direct pair
+W1165,goat breed preferences among farmers,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+5,False,False,no pair
+W1166,seasonal grazing behaviour of goats,4+6,4+6,4+6,1+2,False,False,first,1+4,False,False,first,1+4,False,False,first
+W1167,goat herd composition,1+6,,,1+2,False,False,no direct pair,1+5,False,False,no direct pair,5+6,False,False,no direct pair
+W1169,racehorse training workload,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+3,False,False,no pair
+W1170,performance of endurance horses,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1171,horse rider interactions in dressage,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1173,wolf pack size,4+6,4+6,4+6,1+2,False,False,first,1+6,False,False,first,6+2,False,False,second
+W1174,seasonal prey selection by wolves,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1175,wolf dispersal distances,2+5,,,1+2,False,False,no direct pair,1+5,False,False,no direct pair,1+5,False,False,no direct pair
+W1177,wild boar crop damage,2+3 2+5 2+6 3+6 5+6,,,1+2,False,False,no direct pair,1+6,False,False,no direct pair,3+6,True,False,no direct pair
+W1178,wild boar home range,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1179,wild boar activity from camera traps,1+2 1+5 2+5,1+2 1+5 2+5,1+2 1+5 2+5,1+2,True,True,direct pair,1+3,False,False,second,1+3,False,False,second
+W1181,lynx habitat selection,3+4 3+5 4+5,3+4,3+4,1+2,False,False,first,1+2,False,False,first,2+6,False,False,first
+W1182,lynx population density from camera traps,,,2+3,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1183,prey choice by Eurasian lynx,2+3,,,1+2,False,False,no direct pair,1+3,False,False,no direct pair,1+3,False,False,no direct pair
+W1185,tiger density in protected areas,3+4 4+5,,,1+2,False,False,no direct pair,1+4,False,False,no direct pair,1+4,False,False,no direct pair
+W1186,leopard activity in human dominated landscapes,2+6 4+6,,3+4,1+2,False,False,no direct pair,1+3,False,False,no direct pair,1+4,False,False,no direct pair
+W1187,lion ranging behaviour,2+5 2+6 5+6,5+6,5+6,1+2,False,False,first,1+5,False,False,first,1+5,False,False,first
+W1189,harbour seal diving behaviour,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1190,foraging trips of lactating fur seals,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1191,seasonal haul out patterns of seals,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1193,mentoring of early career researchers,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1194,workplace mentoring and career satisfaction,,,,1+2,False,False,no pair,1+3,False,False,no pair,3+6,False,False,no pair
+W1195,mentoring relationships among new teachers,,,,1+2,False,False,no pair,1+4,False,False,no pair,4+6,False,False,no pair
+W1197,international research collaboration networks,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1198,gender differences in scientific collaboration,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1199,team size and citation impact,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1201,doctoral student supervision experiences,2+4,,,1+2,False,False,no direct pair,1+5,False,False,no direct pair,1+5,False,False,no direct pair
+W1202,doctoral attrition and supervisor support,,,,1+2,False,False,no pair,1+4,False,False,no pair,4+3,False,False,no pair
+W1203,doctoral students' career aspirations,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+3,False,False,no pair
+W1205,student perceptions of plagiarism,1+2,,,1+2,True,False,no direct pair,1+6,False,False,no direct pair,1+2,True,False,no direct pair
+W1206,academic dishonesty among undergraduates,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+3,False,False,no pair
+W1207,academic integrity awareness among doctoral students,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+3,False,False,no pair
+W1209,carbon footprint of university campuses,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1210,water use in campus buildings,3+6,,,1+2,False,False,no direct pair,1+2,False,False,no direct pair,1+2,False,False,no direct pair
+W1211,sustainable procurement by universities,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1213,vocabulary size in toddlers,,,,1+2,False,False,no pair,1+4,False,False,no pair,4+5,False,False,no pair
+W1214,parental speech and early vocabulary,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1215,gestures and language development in infants,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1217,classroom use of educational robots,,,,1+2,False,False,no pair,1+2,False,False,no pair,2+1,False,False,no pair
+W1218,robotics activities and computational thinking,,,,1+2,False,False,no pair,1+5,False,False,no pair,5+2,False,False,no pair
+W1219,students' attitudes toward social robots,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1221,student engagement in school gardens,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1222,school gardening and vegetable preferences,3+4,3+4,3+4,1+2,False,False,first,1+6,False,False,first,1+6,False,False,first
+W1223,teachers' experiences with school gardens,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1225,music listening during exercise,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1226,music preferences among adolescents,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1227,music streaming habits of university students,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+6,False,False,no pair
+W1229,drawing development in preschool children,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1230,color choices in children's drawings,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1231,children's drawings of nature,1+2,,,1+2,True,False,no direct pair,1+4,False,False,no direct pair,1+3,False,False,no direct pair
+W1233,women on corporate boards,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1234,board diversity and firm performance,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1235,gender diversity in nonprofit boards,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1237,number line estimation in children,,,,1+2,False,False,no pair,1+6,False,False,no pair,5+6,False,False,no pair
+W1238,finger counting strategies in children,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1239,symbolic number comparison in preschoolers,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1241,time estimation in older adults,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1242,children's perception of time intervals,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1243,subjective passage of time during lockdown,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1245,public understanding of graphical symbols,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1246,comprehension of road signs by drivers,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1247,comprehension of warning pictograms,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1249,recognition of facial emotions in children,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1250,emotion recognition from speech in adults,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1251,age differences in recognizing facial expressions,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1253,humor styles among college students,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1254,humour and job satisfaction,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1255,age differences in humor appreciation,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1257,nature connectedness among children,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1258,nature relatedness and environmental behaviour,,,,1+2,False,False,no pair,1+5,False,False,no pair,4+5,False,False,no pair
+W1259,nature connectedness and wellbeing in adults,,,,1+2,False,False,no pair,1+3,False,False,no pair,3+5,False,False,no pair
+W1261,second home ownership,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1262,seasonal use of holiday homes,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1263,second homes and rural population change,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1265,family meal frequency in adolescents,,,,1+2,False,False,no pair,1+3,False,False,no pair,3+5,False,False,no pair
+W1266,family dinner and parent child communication,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1267,television viewing during family meals,,,,1+2,False,False,no pair,1+2,False,False,no pair,2+5,False,False,no pair
+W1269,grief after the loss of a pet,,,,1+2,False,False,no pair,1+2,False,False,no pair,2+5,False,False,no pair
+W1270,social support during pet bereavement,,,,1+2,False,False,no pair,1+6,False,False,no pair,6+2,False,False,no pair
+W1271,pet attachment and bereavement,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1273,social trust and urban density,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1274,residential stability and trust in neighbours,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1275,neighbourhood trust among older adults,,,,1+2,False,False,no pair,1+2,False,False,no pair,2+3,False,False,no pair
+W1277,participation in community associations,3+4,,,1+2,False,False,no direct pair,1+6,False,False,no direct pair,1+6,False,False,no direct pair
+W1278,membership in sports clubs among adults,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1279,civic group membership and social trust,,,,1+2,False,False,no pair,1+6,False,False,no pair,6+2,False,False,no pair
+W1281,farmers market shopping frequency,,,,1+2,False,False,no pair,1+4,False,False,no pair,4+1,False,False,no pair
+W1282,consumer motivations for shopping at farmers markets,1+6,,,1+2,False,False,no direct pair,1+4,False,False,no direct pair,1+4,False,False,no direct pair
+W1283,farmers market vendor experiences,,,,1+2,False,False,no pair,1+6,False,False,no pair,6+3,False,False,no pair
+W1285,consumer preferences for whole grain bread,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1286,bread consumption patterns in adults,2+3,,,1+2,False,False,no direct pair,1+2,False,False,no direct pair,1+2,False,False,no direct pair
+W1287,willingness to pay for artisan bread,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1289,consumer preference for dark chocolate,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1290,sensory acceptance of reduced sugar chocolate,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+4,False,False,no pair
+W1291,willingness to pay for certified chocolate,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1293,fish consumption among adolescents,1+5,,,1+2,False,False,no direct pair,1+5,True,False,no direct pair,1+5,True,False,no direct pair
+W1294,consumer preferences for farmed fish,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1295,household seafood consumption patterns,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+6,False,False,no pair
+W1297,sugary drink purchases after beverage taxes,1+6,,,1+2,False,False,no direct pair,1+5,False,False,no direct pair,1+6,True,False,no direct pair
+W1298,soft drink consumption among university students,2+6 3+6 5+6,3+6,3+6,1+2,False,False,first,1+3,False,False,first,1+4,False,False,first
+W1299,household demand for carbonated drinks,,,,1+2,False,False,no pair,1+3,False,False,no pair,3+5,False,False,no pair
+W1301,time of first meal among adults,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1302,meal timing of shift workers,,,,1+2,False,False,no pair,1+2,False,False,no pair,2+6,False,False,no pair
+W1303,chronotype and breakfast timing,,,,1+2,False,False,no pair,1+2,False,False,no pair,2+6,False,False,no pair
+W1305,rowing performance and stroke rate,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+5,False,False,no pair
+W1306,training volume of competitive rowers,,,,1+2,False,False,no pair,1+5,False,False,no pair,3+5,False,False,no pair
+W1307,rowing technique on an ergometer,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1309,serve speed in junior tennis players,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1310,badminton match duration,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1311,table tennis reaction time,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+2,False,False,no pair
+W1313,balance performance in rhythmic gymnasts,,,,1+2,False,False,no pair,1+4,False,False,no pair,4+6,False,False,no pair
+W1314,training patterns of artistic gymnasts,,,,1+2,False,False,no pair,1+6,False,False,no pair,1+6,False,False,no pair
+W1315,motor coordination in young gymnasts,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1317,motivation for martial arts participation,,,,1+2,False,False,no pair,1+2,False,False,no pair,1+3,False,False,no pair
+W1318,judo competition match analysis,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1319,taekwondo training and balance,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair
+W1321,pacing strategies in marathon runners,,,,1+2,False,False,no pair,1+2,False,False,no pair,4+6,False,False,no pair
+W1322,age trends in marathon finishing times,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1323,motivation for running a marathon,,,,1+2,False,False,no pair,1+3,False,False,no pair,1+3,False,False,no pair
+W1325,surfing participation patterns,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1326,surf tourism expenditure,,,,1+2,False,False,no pair,1+4,False,False,no pair,1+4,False,False,no pair
+W1327,surfer perceptions of wave quality,,,,1+2,False,False,no pair,1+5,False,False,no pair,1+5,False,False,no pair

@@ -1,0 +1,8 @@
+name = "deep_search"
+description = "Trace claims to original evidence and return a cited answer and v1 evidence packet."
+developer_instructions = """
+Load .agents/skills/deep-search/SKILL.md at the project root containing this agent.
+Follow that entry procedure for the supplied question or request and return its result to the host.
+If the local entry is missing or unreadable, report unavailable and name the missing skill.
+Never substitute a globally discovered skill or simulate retrieval.
+"""

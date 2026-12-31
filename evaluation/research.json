@@ -1,0 +1,10 @@
+[
+  ["Q01","higgs","Do two distinct LHC experiments each report their own discovery of a new particle near 125–126 GeV, excluding later combined mass fits?","detector experiment",["1207.7214","1503.07589","1207.7235"]],
+  ["Q02","reactor","Do two distinct reactor experiments report electron antineutrino disappearance?","reactor experiment",["1203.1669","1210.6327","1204.0626"]],
+  ["Q03","merger","Do the reports identify two different binary black hole mergers observed in gravitational waves during 2015?","astrophysical merger event",["1602.03837","1602.03843","1606.04855"]],
+  ["Q04","burst","Do two different gamma-ray instruments report detecting GRB 170817A?","gamma-ray instrument",["1710.05446","1710.05457","1710.05449"]],
+  ["Q05","m87","Do these M87 studies establish observations from two distinct EHT observing years?","data collection year",["1906.11241","1906.11242","1906.11243"]],
+  ["Q06","merger","Do these LIGO analyses establish two separate binary black hole merger events?","astrophysical merger event",["1602.03843","1602.03844","1602.03840"]],
+  ["Q07","reactor","Do the measurements of electron antineutrino disappearance come from two different reactor experiments?","reactor experiment",["1203.1669","1210.6327","1310.6732"]],
+  ["Q08","vision","Do the reported image classification results establish testing on two separate benchmark dataset families?","named benchmark dataset family",["1409.1556","1409.4842","1502.03167"]]
+]

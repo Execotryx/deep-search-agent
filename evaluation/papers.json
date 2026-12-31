@@ -1,0 +1,261 @@
+{
+  "1106.2822": {
+    "title": "Indication of Electron Neutrino Appearance from an Accelerator-produced Off-axis Muon Neutrino Beam",
+    "version": "1106.2822v2",
+    "url": "https://arxiv.org/abs/1106.2822v2",
+    "sha256": "1a79c02cfc91c47dbd73c083c124e341bd50f90ad49d1cba4595df2c8a2b3794",
+    "retrieved": "2026-12-29T00:52:46.317948+00:00"
+  },
+  "1203.1669": {
+    "title": "Observation of electron-antineutrino disappearance at Daya Bay",
+    "version": "1203.1669v2",
+    "url": "https://arxiv.org/abs/1203.1669v2",
+    "sha256": "eb71927d747aa6f876174a7de802f1cc42c7e9bd2b8a2bfc3e78268bbe7a1ee5",
+    "retrieved": "2026-12-29T00:47:04.312389+00:00"
+  },
+  "1204.0626": {
+    "title": "Observation of Reactor Electron Antineutrino Disappearance in the RENO Experiment",
+    "version": "1204.0626v2",
+    "url": "https://arxiv.org/abs/1204.0626v2",
+    "sha256": "3ff8b1b3074fd0618555718b0b54525386e710f37c40de4cde48761f6505e476",
+    "retrieved": "2026-12-29T00:47:12.137094+00:00"
+  },
+  "1207.7214": {
+    "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+    "version": "1207.7214v2",
+    "url": "https://arxiv.org/abs/1207.7214v2",
+    "sha256": "06d77e24a09de89c7db7cee8309791e28312f1eced830689c2237740830b4fce",
+    "retrieved": "2026-12-29T00:46:52.766987+00:00"
+  },
+  "1207.7235": {
+    "title": "Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC",
+    "version": "1207.7235v2",
+    "url": "https://arxiv.org/abs/1207.7235v2",
+    "sha256": "19e9faaad3b12b480d872dfbef60d4f153fa8ba9d7240d54d35de07fd5dea3aa",
+    "retrieved": "2026-12-29T00:47:00.337418+00:00"
+  },
+  "1210.6327": {
+    "title": "Improved Measurement of Electron Antineutrino Disappearance at Daya Bay",
+    "version": "1210.6327v2",
+    "url": "https://arxiv.org/abs/1210.6327v2",
+    "sha256": "54993918a3755e2ea6365c750197dcdeab0269311cc080658ecd8f492b588d74",
+    "retrieved": "2026-12-29T00:47:08.270061+00:00"
+  },
+  "1304.0841": {
+    "title": "Evidence of Electron Neutrino Appearance in a Muon Neutrino Beam",
+    "version": "1304.0841v2",
+    "url": "https://arxiv.org/abs/1304.0841v2",
+    "sha256": "3c6c31af05765a7ce659a92ce00cf75be61b2d343ed9ca45e95406457be4f7ee",
+    "retrieved": "2026-12-29T00:52:50.322146+00:00"
+  },
+  "1310.6732": {
+    "title": "Spectral measurement of electron antineutrino oscillation amplitude and frequency at Daya Bay",
+    "version": "1310.6732v2",
+    "url": "https://arxiv.org/abs/1310.6732v2",
+    "sha256": "3ba30c1feee4345e9d058e9ff4af0e321592474099cb9e771c02f6835be9951e",
+    "retrieved": "2026-12-29T00:47:58.638335+00:00"
+  },
+  "1409.1556": {
+    "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+    "version": "1409.1556v6",
+    "url": "https://arxiv.org/abs/1409.1556v6",
+    "sha256": "37ffbcfb14fdd067473366090545899c26ae450585a946edc006a7ff7af544db",
+    "retrieved": "2026-12-29T00:48:02.412650+00:00"
+  },
+  "1409.4842": {
+    "title": "Going Deeper with Convolutions",
+    "version": "1409.4842v1",
+    "url": "https://arxiv.org/abs/1409.4842v1",
+    "sha256": "dcb11de2438e8fde028fb81774b8eab4ee13f2052c912909cdce2600c4e3d324",
+    "retrieved": "2026-12-29T00:48:06.213164+00:00"
+  },
+  "1502.03167": {
+    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "version": "1502.03167v3",
+    "url": "https://arxiv.org/abs/1502.03167v3",
+    "sha256": "185a93919e940f7a24cb1bf8a81bc87da652b67ab62b9cf60847a12ea999478a",
+    "retrieved": "2026-12-29T00:48:09.986651+00:00"
+  },
+  "1503.07589": {
+    "title": "Combined Measurement of the Higgs Boson Mass in $pp$ Collisions at $\\sqrt{s}=7$ and 8 TeV with the ATLAS and CMS Experiments",
+    "version": "1503.07589v1",
+    "url": "https://arxiv.org/abs/1503.07589v1",
+    "sha256": "732c451750c2a492e433bf12880980bcbbcb326137cecbdafc5a3d26ca420ada",
+    "retrieved": "2026-12-29T00:46:56.563427+00:00"
+  },
+  "1601.05022": {
+    "title": "First measurement of electron neutrino appearance in NOvA",
+    "version": "1601.05022v2",
+    "url": "https://arxiv.org/abs/1601.05022v2",
+    "sha256": "d7b12dc18ef8beb1b82ca5fba2fd78a2e5175f6e1ec3f360af8d66d35e5ae75f",
+    "retrieved": "2026-12-29T00:52:54.293076+00:00"
+  },
+  "1602.03837": {
+    "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+    "version": "1602.03837v1",
+    "url": "https://arxiv.org/abs/1602.03837v1",
+    "sha256": "428720734ba561ecd2f03b52b051f0f2aebdf6fe92088a032f4fe109e9b1739f",
+    "retrieved": "2026-12-29T00:47:15.919352+00:00"
+  },
+  "1602.03840": {
+    "title": "Properties of the Binary Black Hole Merger GW150914",
+    "version": "1602.03840v2",
+    "url": "https://arxiv.org/abs/1602.03840v2",
+    "sha256": "06454de7b9df0ac3b90673b436777d417cb663c82ea0d60737c1309de8db8913",
+    "retrieved": "2026-12-29T00:47:54.642766+00:00"
+  },
+  "1602.03843": {
+    "title": "Observing gravitational-wave transient GW150914 with minimal assumptions",
+    "version": "1602.03843v2",
+    "url": "https://arxiv.org/abs/1602.03843v2",
+    "sha256": "3c633c15e048605c0e5559c230631307da4ccd1cd45920c8682d53f69aa3d4dd",
+    "retrieved": "2026-12-29T00:47:19.815946+00:00"
+  },
+  "1602.03844": {
+    "title": "Characterization of transient noise in Advanced LIGO relevant to gravitational wave signal GW150914",
+    "version": "1602.03844v3",
+    "url": "https://arxiv.org/abs/1602.03844v3",
+    "sha256": "ecd2fc9f7e74a0bc7f848e4780bafaca7f601edaa2d8e15530b227889ecda09b",
+    "retrieved": "2026-12-29T00:47:50.612836+00:00"
+  },
+  "1606.04855": {
+    "title": "GW151226: Observation of Gravitational Waves from a 22-Solar-Mass Binary Black Hole Coalescence",
+    "version": "1606.04855v1",
+    "url": "https://arxiv.org/abs/1606.04855v1",
+    "sha256": "e85f61d29991dc3dfa96d0c142f22c8c248a7ca56e69ffdc6919198c44bc82b0",
+    "retrieved": "2026-12-29T00:47:23.688467+00:00"
+  },
+  "1710.05446": {
+    "title": "An Ordinary Short Gamma-Ray Burst with Extraordinary Implications: Fermi-GBM Detection of GRB 170817A",
+    "version": "1710.05446v1",
+    "url": "https://arxiv.org/abs/1710.05446v1",
+    "sha256": "d98c83bd59316eb23ece34e806dc633e1db7f7649e1288f37ae963878362532b",
+    "retrieved": "2026-12-29T00:47:27.574197+00:00"
+  },
+  "1710.05449": {
+    "title": "INTEGRAL Detection of the First Prompt Gamma-Ray Signal Coincident with the Gravitational Wave Event GW170817",
+    "version": "1710.05449v1",
+    "url": "https://arxiv.org/abs/1710.05449v1",
+    "sha256": "3bac734ae052e436e6cb90224a71813d4aecb32b887ac0c979ed7a790a3641b7",
+    "retrieved": "2026-12-29T00:47:35.349476+00:00"
+  },
+  "1710.05457": {
+    "title": "The Electromagnetic Counterpart of the Binary Neutron Star Merger LIGO/VIRGO GW170817. VI. Radio Constraints on a Relativistic Jet and Predictions for Late-Time Emission from the Kilonova Ejecta",
+    "version": "1710.05457v1",
+    "url": "https://arxiv.org/abs/1710.05457v1",
+    "sha256": "4e6dcddc93f80a2924345a38d82ced81e1720b8e25796cd8912fbc45a56c935a",
+    "retrieved": "2026-12-29T00:47:31.458770+00:00"
+  },
+  "1807.06205": {
+    "title": "Planck 2018 results. I. Overview and the cosmological legacy of Planck",
+    "version": "1807.06205v2",
+    "url": "https://arxiv.org/abs/1807.06205v2",
+    "sha256": "9c4c97e8286ce40b9d09d42273230515653f345214b74fe114e861d95a264851",
+    "retrieved": "2026-12-29T00:53:13.710602+00:00"
+  },
+  "1807.06209": {
+    "title": "Planck 2018 results. VI. Cosmological parameters",
+    "version": "1807.06209v4",
+    "url": "https://arxiv.org/abs/1807.06209v4",
+    "sha256": "b9f1d7154dcbd686006de389f88ca87381c9ba2ef710a23869604d6bdcae060a",
+    "retrieved": "2026-12-29T00:53:17.700903+00:00"
+  },
+  "1807.06210": {
+    "title": "Planck 2018 results. VIII. Gravitational lensing",
+    "version": "1807.06210v2",
+    "url": "https://arxiv.org/abs/1807.06210v2",
+    "sha256": "e1a39df0b06f17bd709ec8d819ad74b77b468711b4f1bb4d73ee2deb2a9c1701",
+    "retrieved": "2026-12-29T00:53:21.580727+00:00"
+  },
+  "1906.11241": {
+    "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+    "version": "1906.11241v1",
+    "url": "https://arxiv.org/abs/1906.11241v1",
+    "sha256": "311f25afc5fb81d65a44beec058b6b5715262fbfa3f09b02e0020fe7f1909d2b",
+    "retrieved": "2026-12-29T00:47:39.249933+00:00"
+  },
+  "1906.11242": {
+    "title": "First M87 Event Horizon Telescope Results. V. Physical Origin of the Asymmetric Ring",
+    "version": "1906.11242v1",
+    "url": "https://arxiv.org/abs/1906.11242v1",
+    "sha256": "33d936efaacfd2c1d96afdea31bc744102ea7cb3c66e49d06f02c9269e19aa0d",
+    "retrieved": "2026-12-29T00:47:43.050838+00:00"
+  },
+  "1906.11243": {
+    "title": "First M87 Event Horizon Telescope Results. VI. The Shadow and Mass of the Central Black Hole",
+    "version": "1906.11243v1",
+    "url": "https://arxiv.org/abs/1906.11243v1",
+    "sha256": "92ef447954a6413232ea81cb350eaa5e62c2840aad8149233c0fc9628f119c23",
+    "retrieved": "2026-12-29T00:47:46.833734+00:00"
+  },
+  "2306.16213": {
+    "title": "The NANOGrav 15-year Data Set: Evidence for a Gravitational-Wave Background",
+    "version": "2306.16213v1",
+    "url": "https://arxiv.org/abs/2306.16213v1",
+    "sha256": "08ef6b6127240b6bde3c1d411abdd3a2259b8f71875496ea7022dc3ae570355d",
+    "retrieved": "2026-12-29T00:52:58.131507+00:00"
+  },
+  "2306.16215": {
+    "title": "Search for an isotropic gravitational-wave background with the Parkes Pulsar Timing Array",
+    "version": "2306.16215v1",
+    "url": "https://arxiv.org/abs/2306.16215v1",
+    "sha256": "3b3bc84d776f1d88704d21973b8c22353165edecd99d039041685e22881a8fa7",
+    "retrieved": "2026-12-29T00:53:05.888824+00:00"
+  },
+  "2306.16219": {
+    "title": "The NANOGrav 15-year Data Set: Search for Signals from New Physics",
+    "version": "2306.16219v1",
+    "url": "https://arxiv.org/abs/2306.16219v1",
+    "sha256": "be36d7e7367efb6de250ff95dc7092ba6c1cde1a2fa47c51d72db21d3c59c334",
+    "retrieved": "2026-12-29T00:53:01.974742+00:00"
+  },
+  "2306.16220": {
+    "title": "The NANOGrav 15-year Data Set: Constraints on Supermassive Black Hole Binaries from the Gravitational Wave Background",
+    "version": "2306.16220v2",
+    "url": "https://arxiv.org/abs/2306.16220v2",
+    "sha256": "6ce07235e8314f6f8fa4917be640b80a59dd0146928f4e590e9dc01fd3356d24",
+    "retrieved": "2026-12-29T00:53:09.847703+00:00"
+  },
+  "1805.12562": {
+    "title": "Dark Matter Search Results from a One Tonne$\\times$Year Exposure of XENON1T",
+    "version": "1805.12562v2",
+    "url": "https://arxiv.org/abs/1805.12562v2",
+    "sha256": "77cde27119b242e213dd3fa5c7485b1507eeeb46cc75f889c280ffd8e9fc0bc6",
+    "retrieved": "2026-12-29T00:59:07.488535+00:00"
+  },
+  "1705.06655": {
+    "title": "First Dark Matter Search Results from the XENON1T Experiment",
+    "version": "1705.06655v4",
+    "url": "https://arxiv.org/abs/1705.06655v4",
+    "sha256": "e3967c2847deefa7ee151df912b2e4eaeee55ab53b520cefa68005b86fa2cd12",
+    "retrieved": "2026-12-29T00:59:11.439255+00:00"
+  },
+  "2207.03764": {
+    "title": "First Dark Matter Search Results from the LUX-ZEPLIN (LZ) Experiment",
+    "version": "2207.03764v4",
+    "url": "https://arxiv.org/abs/2207.03764v4",
+    "sha256": "dd8854ea38a15cafb21031b7733eef71a0987d258eebf00717c76d12a1f30668",
+    "retrieved": "2026-12-29T00:59:15.463507+00:00"
+  },
+  "1609.04153": {
+    "title": "The Gaia mission",
+    "version": "1609.04153v1",
+    "url": "https://arxiv.org/abs/1609.04153v1",
+    "sha256": "782373502f6e7ba2b278711cb2c11835ef18872ccd1ba512dc24a76b178562cc",
+    "retrieved": "2026-12-29T00:59:19.240251+00:00"
+  },
+  "1804.09365": {
+    "title": "Gaia Data Release 2. Summary of the contents and survey properties",
+    "version": "1804.09365v2",
+    "url": "https://arxiv.org/abs/1804.09365v2",
+    "sha256": "ccd9bb268c9fba3c6932f86300b593c806f735115fbc322f2f285263a9a830ce",
+    "retrieved": "2026-12-29T00:59:23.025496+00:00"
+  },
+  "2012.01533": {
+    "title": "Gaia Early Data Release 3: Summary of the contents and survey properties",
+    "version": "2012.01533v2",
+    "url": "https://arxiv.org/abs/2012.01533v2",
+    "sha256": "746c632817bd83f25aa9fab9b3e05b0b87b782e3a8723d4a796ad7df3c96c482",
+    "retrieved": "2026-12-29T00:59:27.071837+00:00"
+  }
+}

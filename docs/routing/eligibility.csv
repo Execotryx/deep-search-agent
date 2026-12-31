@@ -1,0 +1,40 @@
+question,rank,pmid,study countries,title passes,subject passes,candidate spans,passing spans
+W89,1,23615956,Japan,True,True,Japan,Japan
+W89,2,20464398,Turkey,True,True,Turkey,Turkey
+W89,3,24803234,USA,True,True,USA,USA
+W89,4,31472306,Australia,True,True,Australia,Australia
+W89,5,23685980,Turkey|United States,True,True,Turkey,Turkey
+W90,1,31499468,China,True,True,China,China
+W90,2,36037208,Malaysia,True,True,Malaysia,Malaysia
+W90,3,35622867,Nepal,True,True,Nepal,Nepal
+W90,6,14961206,China,True,True,China,China
+W91,1,23846130,Portugal,True,True,Portugal,Portugal
+W91,6,19184577,Canada,True,True,Canada,Canada
+W93,1,42636381,Uzbekistan,True,True,Uzbekistan,Uzbekistan
+W93,4,28096384,China,True,True,China,China
+W99,1,33930034,Canada|United States|US,True,True,Canada,Canada
+W99,3,36968749,China,True,True,,
+W110,1,40354362,Somalia,True,True,Somalia,Somalia
+W110,3,23116546,Australia,True,True,Australia,Australia
+W117,1,42741903,U.S.,True,True,U.S.,U.S.
+W117,2,35111333,Finland,True,True,Finland,Finland
+W125,1,31330996,China,True,True,China,China
+W125,2,38635711,China,True,True,China,China
+W125,4,35351954,Pakistan,True,True,Pakistan,Pakistan
+W125,5,27873782,China,True,True,China,
+W126,1,31330996,China,True,True,China,China
+W126,2,42014762,India,True,True,India,
+W126,5,35351954,Pakistan,True,True,Pakistan,Pakistan
+W126,6,41755143,China,True,True,China,
+W151,1,36231962,China,True,True,China,
+W151,4,37659363,U.S.,True,True,U.S.,U.S.
+W151,6,40381683,China,True,True,China,China
+W153,1,40881029,Ireland,True,True,Ireland,Ireland
+W153,3,39624661,New Zealand,True,True,,
+W153,5,37817997,Ghana,True,True,Ghana,Ghana
+W161,1,22835867,Iran,True,True,Iran,Iran
+W161,3,22444053,Japan,True,True,Japan,Japan
+W161,5,25243921,Mali,True,True,Mali,Mali
+W162,1,15859404,China,True,True,China,China
+W162,3,36745629,Mongolia,True,True,Mongolia,Mongolia
+W162,4,28102779,Iceland,True,True,Iceland,Iceland

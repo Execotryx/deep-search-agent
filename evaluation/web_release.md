@@ -1,0 +1,7 @@
+# Separate verification test · 29 December 2026
+
+The [first 96-question comparison](web_generalization.md) is closed and retained in full. Its wins, errors, questions, code, eligibility key and selected spans remain first attempts. The release check has since changed. Never pool the two tests as if they used the same verifier.
+
+Use the same design, scoring rules, reviewer, model, seed, operation limits, capture procedure, uncertainty and reporting rules as that comparison on [96 new topics](web_release.json), W265–360. Exclude all ranked records from W01–264 without backfilling. Freeze the assignments, topics, runtime and offline code before search. Each of the 24 groups has three open questions and one localized control. Keep all three routing policies unchanged. Apply the same revised acceptance rule to all three. A constrained population, setting or method needs its modifier in the abstract. Screen secondary accounts and exclude country mentions that form part of a named data source. Allow abstention and measure missed use. Report both different-country and same-country errors.
+
+Predictions for this exploratory test are that some eligible pairs will still be rejected because of paraphrases, and that changing the first open may gain as well as lose opportunities. A larger number of true answers is only an improvement if unsupported claims also remain controlled. Do not change rules, prompts or evidence keys after scoring. No third attempt or policy promotion.

@@ -1,0 +1,25 @@
+field,arm,open,captured,supported,shared_ok,unsupported_distinct,unsupported_shared,unknown,missing,D_minus_arm,lower,upper,D_minus_arm_wins_elsewhere
+Earth observation,C,30,2,1,1,1,0,37,0,-0.0333,-0.1,0.0,2
+Earth observation,D0,30,2,0,0,1,0,39,0,0,0,0,0
+Earth observation,D,30,2,0,0,0,0,40,0,0,0,0,0
+Animal ecology,C,30,6,0,0,1,0,39,0,0.0333,0.0,0.1,0
+Animal ecology,D0,30,3,1,0,0,0,39,0,0.0,-0.1,0.1,0
+Animal ecology,D,30,5,1,1,1,0,37,0,0,0,0,0
+Land and food production,C,30,0,0,0,0,0,40,0,0,0,0,1
+Land and food production,D0,30,0,0,0,0,0,40,0,0,0,0,0
+Land and food production,D,30,1,0,0,0,0,40,0,0,0,0,0
+Built environment,C,30,0,0,1,0,0,39,0,0,0,0,1
+Built environment,D0,30,0,0,0,0,0,40,0,0,0,0,0
+Built environment,D,30,0,0,0,0,0,40,0,0,0,0,0
+Education and cognition,C,30,1,1,0,0,0,39,0,-0.0333,-0.1,0.0,2
+Education and cognition,D0,30,1,1,0,0,0,39,0,-0.0333,-0.1,0.0,1
+Education and cognition,D,30,0,0,0,0,0,40,0,0,0,0,0
+Social and economic life,C,30,1,1,3,0,1,35,0,0.0667,0.0,0.2,-1
+Social and economic life,D0,30,4,2,3,0,1,34,0,0.0333,0.0,0.1,-1
+Social and economic life,D,30,4,3,1,0,0,36,0,0,0,0,0
+Public services,C,30,3,1,1,0,0,38,0,0,0,0,1
+Public services,D0,30,5,1,1,0,0,38,0,0,0,0,0
+Public services,D,30,7,1,3,0,0,36,0,0,0,0,0
+Recreation and culture,C,30,1,1,1,0,0,38,0,0,0,0,1
+Recreation and culture,D0,30,2,1,1,0,0,38,0,0,0,0,0
+Recreation and culture,D,30,2,1,1,0,0,38,0,0,0,0,0

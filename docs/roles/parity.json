@@ -1,0 +1,20 @@
+{
+  "trial_support": "a9f83abc36c9f748b35e2608a9ba771ddcdb8a97d8ce97c605b732041b55cf84",
+  "release_support": "da15474158383690f922b62fd907a50fc9fcd18d47f28d9ded62cda5b6e0990f",
+  "matching_readable_entries": 4655,
+  "matching_decision_checks": 768,
+  "release_plugin": "1b1df7163c71c71983d42009632e312a5117e1662f365a2c29014bd84575b9d8",
+  "change": [
+    "--- trial\n",
+    "+++ release\n",
+    "@@ -4,2 +4,3 @@\n",
+    " from dataclasses import dataclass, replace",
+    "+from itertools import pairwise",
+    " ",
+    "@@ -202,3 +203,3 @@\n",
+    "         for part in parts",
+    "-        for a, b in zip(part, part[1:])",
+    "+        for a, b in pairwise(part)",
+    "         if len(a) >= 3 and len(b) >= 3"
+  ]
+}

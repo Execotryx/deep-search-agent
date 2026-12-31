@@ -1,0 +1,193 @@
+question,topic,eligible rank pairs,available from first,in pool
+W801,canopy cover of kelp forests,5+6,False,True
+W802,kelp forest recovery after disturbance,2+3 2+4 3+4,False,True
+W803,sea urchin grazing on kelp,,False,False
+W805,shark movement using acoustic telemetry,1+6,True,True
+W806,seasonal habitat use of whale sharks,1+3,True,True
+W807,shark nursery habitats,1+3 1+4 1+5 3+4 3+5 4+5,True,True
+W809,octopus den selection,,False,False
+W810,feeding behaviour of wild octopuses,,False,False
+W811,octopus abundance on rocky reefs,,False,False
+W813,boat disturbance of humpback whales,2+6,False,True
+W814,whale watching tourist satisfaction,1+2,True,True
+W815,dolphin behaviour around tour boats,2+3,False,True
+W817,sea cucumber abundance on reefs,,False,False
+W818,habitat preferences of sea cucumbers,,False,False
+W819,sea cucumber population density,,False,False
+W821,freshwater mussel species richness,,False,False
+W822,habitat preferences of river mussels,3+4,False,True
+W823,freshwater mussel growth rates,,False,False
+W825,satellite estimates of lake transparency,2+3 2+4 2+5 3+4 3+5 3+6 4+5 4+6 5+6,False,True
+W826,long term trends in lake water clarity,,False,False
+W827,Secchi depth in reservoirs,2+4 4+5,False,True
+W829,changes in saline lake area,1+6,True,True
+W830,water balance of terminal lakes,,False,False
+W831,flamingo abundance at salt lakes,,False,False
+W833,inland dune migration rates,,False,False
+W834,vegetation cover on desert dunes,3+5 3+6,False,True
+W835,dune stabilization by shrubs,1+2 1+5,True,True
+W837,modern stalagmite growth rates,,False,False
+W838,drip water seasonality in limestone caves,,False,False
+W839,seasonal calcite deposition in caves,,False,False
+W841,mapping soil texture using remote sensing,,False,False
+W842,digital soil mapping of agricultural land,4+5,False,True
+W843,spatial variability of topsoil depth,,False,False
+W845,vegetable production on green roofs,,False,False
+W846,plant diversity on green roofs,,False,False
+W847,rainfall retention by green roofs,,False,False
+W849,orchid species richness along elevation gradients,1+3 1+4 1+5 1+6 3+4 3+6 4+5 5+6,True,True
+W850,epiphytic orchid host preferences,,False,False
+W851,flowering phenology of wild orchids,,False,False
+W853,spread of invasive knotweed,,False,False
+W854,removal of invasive plants in grasslands,,False,False
+W855,plant invasions along highways,,False,False
+W857,seed dispersal by primates,2+3,False,True
+W858,seed burial by rodents,,False,False
+W859,seed dispersal distances of fleshy fruits,2+3 2+5 2+6,False,True
+W861,seasonal giraffe movements,,False,False
+W862,giraffe feeding preferences,,False,False
+W863,giraffe social networks,,False,False
+W865,grooming networks in wild primates,,False,False
+W866,social play in young macaques,,False,False
+W867,primate group size and home range,5+6,False,True
+W869,seasonal diet of brown bears,2+5,False,True
+W870,bear use of human food,,False,False
+W871,habitat selection by black bears,1+4,True,True
+W873,deer habitat use during winter,,False,False
+W874,seasonal migration of red deer,,False,False
+W875,roe deer activity patterns,1+3 2+3,True,True
+W877,diet of river otters,1+2 1+3 2+3,True,True
+W878,otter prey selection,,False,False
+W879,seasonal feeding habits of otters,,False,False
+W881,penguin foraging distances,,False,False
+W882,breeding success in penguin colonies,,False,False
+W883,penguin diving behaviour,,False,False
+W885,prey selection by kestrels,,False,False
+W886,owl diet from pellet analysis,1+5 1+6 5+6,True,True
+W887,breeding success of eagles,,False,False
+W889,woodpecker nest trees,,False,False
+W890,woodpecker responses to logging,,False,False
+W891,woodpecker occurrence in urban parks,,False,False
+W893,butterfly diversity in farmland,5+6,False,True
+W894,butterfly responses to urbanization,2+5,False,True
+W895,elevation patterns of butterfly richness,4+5,False,True
+W897,dragonfly diversity in ponds,,False,False
+W898,damselfly habitat preferences,,False,False
+W899,urban dragonfly assemblages,,False,False
+W901,beaver dam density,,False,False
+W902,beaver pond carbon storage,3+5,False,True
+W903,stream flow changes after beaver dam construction,,False,False
+W905,land snail diversity in forests,3+4 3+5 4+5,False,True
+W906,elevation gradients in land snail richness,,False,False
+W907,land snails in limestone habitats,1+4 1+5 4+5,True,True
+W909,habitat selection by red squirrels,,False,False
+W910,urban squirrel behaviour,,False,False
+W911,squirrel feeding preferences,1+3 1+5 3+5,True,True
+W913,technical efficiency of rice farms,,False,False
+W914,rice farmer market participation,,False,False
+W915,costs of mechanized rice production,,False,False
+W917,coffee farmer income,3+6 4+6,False,True
+W918,coffee certification and household welfare,,False,False
+W919,shade management by coffee growers,,False,False
+W921,family farm succession intentions,,False,False
+W922,young farmers access to land,,False,False
+W923,intergenerational transfer of farms,,False,False
+W925,consumer adoption of food delivery apps,,False,False
+W926,online food ordering frequency,1+2 1+3 1+5 2+3 2+5 3+5,True,True
+W927,customer satisfaction with food delivery,,False,False
+W929,consumer acceptance of plant based milk,,False,False
+W930,oat milk sensory preferences,4+6,False,True
+W931,purchase intentions for dairy alternatives,,False,False
+W933,sugar content of breakfast cereals,1+2 1+3,True,True
+W934,breakfast cereal advertising to children,,False,False
+W935,breakfast cereal consumption among adults,1+2 1+4 2+3 2+4 3+4,True,True
+W937,fruit intake among older adults,1+2 1+4 1+5 2+4 2+5 4+5,True,True
+W938,barriers to vegetable consumption,,False,False
+W939,seasonality of household fruit consumption,,False,False
+W941,household use of culinary spices,,False,False
+W942,consumer preferences for chili peppers,,False,False
+W943,herbs used in traditional cooking,,False,False
+W945,traditional food knowledge among young people,,False,False
+W946,wild edible plants in rural diets,4+5,False,True
+W947,intergenerational transmission of cooking skills,4+6,False,True
+W949,clothing size satisfaction,,False,False
+W950,consumer preferences for garment fit,,False,False
+W951,body measurements for apparel sizing,,False,False
+W953,footwear preferences of older adults,,False,False
+W954,shoe fit among schoolchildren,,False,False
+W955,foot dimensions for shoe design,,False,False
+W957,consumer attitudes toward natural cosmetics,,False,False
+W958,cosmetic product purchasing habits,,False,False
+W959,skin care product use among adolescents,,False,False
+W961,consumer trust in online marketplaces,,False,False
+W962,online shopping among older consumers,4+5,False,True
+W963,online purchase returns behaviour,,False,False
+W965,mobile payment acceptance by merchants,,False,False
+W966,contactless payment adoption,,False,False
+W967,consumer preferences for cash payments,,False,False
+W969,willingness to contribute to pension schemes,,False,False
+W970,participation in voluntary pension plans,,False,False
+W971,pension knowledge among workers,,False,False
+W973,leisure time among adolescents,,False,False
+W974,gender differences in leisure time,1+2 1+4 2+4,True,True
+W975,leisure activities of older adults,,False,False
+W977,household expenditure on education,3+5,False,True
+W978,household spending on clothing,5+6,False,True
+W979,household savings and family size,,False,False
+W981,job search strategies of graduates,,False,False
+W982,online job search intensity,,False,False
+W983,job search duration among unemployed workers,,False,False
+W985,communication in virtual teams,,False,False
+W986,trust in geographically dispersed teams,,False,False
+W987,virtual meeting fatigue,,False,False
+W989,satisfaction with open plan offices,,False,False
+W990,office layout and employee interaction,,False,False
+W991,worker preferences for office lighting,,False,False
+W993,construction worker job satisfaction,,False,False
+W994,construction labour productivity,,False,False
+W995,skills shortages in the construction industry,,False,False
+W997,principal leadership styles,,False,False
+W998,school principals job satisfaction,,False,False
+W999,distributed leadership in secondary schools,4+6,False,True
+W1001,early childhood educator workload,,False,False
+W1002,preschool teacher stress,3+6,False,True
+W1003,staff turnover in childcare centres,,False,False
+W1005,student debt and financial stress,,False,False
+W1006,part time employment among undergraduates,,False,False
+W1007,university students budgeting habits,,False,False
+W1009,test anxiety among high school students,2+5,False,True
+W1010,exam anxiety and academic performance,,False,False
+W1011,test anxiety among university students,3+5,False,True
+W1013,school furniture dimensions and student anthropometry,2+4,False,True
+W1014,standing desks in classrooms,,False,False
+W1015,classroom seating preferences,,False,False
+W1017,handedness prevalence in schoolchildren,,False,False
+W1018,hand preference among twins,,False,False
+W1019,left handedness in athletes,,False,False
+W1021,mental rotation ability in children,,False,False
+W1022,spatial navigation in older adults,,False,False
+W1023,wayfinding strategies in unfamiliar buildings,,False,False
+W1025,autobiographical memory in older adults,,False,False
+W1026,prospective memory in everyday life,,False,False
+W1027,working memory across adulthood,,False,False
+W1029,loneliness among international students,,False,False
+W1030,campus belonging and loneliness,,False,False
+W1031,social support and loneliness among undergraduates,,False,False
+W1033,sibling relationship quality in adolescence,,False,False
+W1034,sibling rivalry in childhood,,False,False
+W1035,birth order and educational attainment,,False,False
+W1037,friendship quality in adolescence,,False,False
+W1038,peer friendship networks in primary schools,,False,False
+W1039,friendship formation among university students,,False,False
+W1041,chess training in schools,,False,False
+W1042,board games for teaching mathematics,,False,False
+W1043,board game participation among older adults,,False,False
+W1045,performing arts attendance,,False,False
+W1046,audience experience at live theatre,,False,False
+W1047,opera audience preferences,,False,False
+W1049,open access publishing attitudes among researchers,,False,False
+W1050,university researchers publishing practices,1+2,True,True
+W1051,author perceptions of peer review,,False,False
+W1053,public participation in citizen science,,False,False
+W1054,volunteer motivation in bird monitoring,,False,False
+W1055,public engagement at science festivals,,False,False

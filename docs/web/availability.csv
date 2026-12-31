@@ -1,0 +1,41 @@
+question,topic,eligible rank pairs,available from first,in pool
+W01,microplastic contamination of lake sediments,,False,False
+W02,microplastic ingestion by wild freshwater fish,1+2 1+5 2+5,True,True
+W05,urban heat islands measured with Landsat,2+5 2+6 5+6,False,True
+W06,cooling by urban parks,,False,False
+W09,arsenic in shallow groundwater wells,,False,False
+W10,nitrate contamination of agricultural groundwater,1+2 1+3 1+4 1+5 2+3 2+4 2+5 3+4 3+5 4+5,True,True
+W13,bee visitation to apple orchards,,False,False
+W14,wild pollinators in coffee plantations,1+6,True,True
+W17,cycling infrastructure and bicycle commuting,1+4 1+6 4+6,True,True
+W18,walking to primary school,,False,False
+W21,blue carbon stocks in mangrove soils,1+3 1+5 3+5,True,True
+W22,seagrass meadow mapping by remote sensing,2+3 2+4 2+5 2+6 3+4 3+5 3+6 4+5 5+6,False,True
+W25,road traffic noise mapping in cities,4+5,False,True
+W26,aircraft noise near airports,,False,False
+W29,postfire forest regeneration,1+4 1+5 4+5 4+6 5+6,True,True
+W30,tree diversity in urban forests,3+5 5+6,False,True
+W33,household food waste surveys,3+4,False,True
+W34,plate waste in school lunches,,False,False
+W37,river water quality during the COVID-19 lockdown,1+4 1+5 4+5,True,True
+W38,heavy metals in urban river sediments,,False,False
+W41,rice yield under alternate wetting and drying,,False,False
+W42,maize yields under conservation tillage,1+2,True,True
+W45,indoor radon in residential buildings,,False,False
+W46,indoor air quality in primary school classrooms,2+6,False,True
+W49,wildlife vehicle collisions on highways,1+2 1+3 1+5 1+6 2+3 2+5 2+6 3+5 3+6 5+6,True,True
+W50,camera trap surveys of snow leopards,1+4 1+6 4+6,True,True
+W53,pharmaceutical residues in municipal wastewater,,False,False
+W54,nutrient removal in constructed wetlands,,False,False
+W57,landslide susceptibility mapping with machine learning,1+2 1+3 1+4 2+3 2+4 3+4,True,True
+W58,social vulnerability to coastal flooding,,False,False
+W61,isotope analysis of diet in medieval cemeteries,1+5,True,True
+W62,early pottery use based on lipid residues,1+6 3+6,True,True
+W65,national surveys of working from home during COVID-19,,False,False
+W66,job satisfaction among primary school teachers,,False,False
+W69,digital literacy among university students,3+6,False,True
+W70,school readiness of children entering kindergarten,,False,False
+W73,household adoption of rooftop solar panels,,False,False
+W74,public acceptance of onshore wind farms,1+6,True,True
+W77,national surveys of sports participation among adults,,False,False
+W78,relative age effects in professional soccer leagues,4+5,False,True

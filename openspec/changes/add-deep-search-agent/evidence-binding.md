@@ -1,0 +1,30 @@
+# Study evidence and selection plan · 29 December 2026
+
+## Scope and diagnosis
+
+Address the three unsupported D decisions in the [second 96-question test](../../../docs/generalization.md) under the original one-query, two-open budget. The [saved decisions](../../../docs/generalization/release/corrected/results.csv) and first-pass archive are the starting point. The first error asserted different countries. The latter two asserted a shared country in an otherwise partial answer.
+
+- W271. All three policies opened ranks 1 and 2. [The first report](https://pubmed.ncbi.nlm.nih.gov/25344018/) used calendar and phenological dates. The reader accepted the first and last words of a three-word variable even when the distinguishing middle word was absent.
+- W296. D opened 5 and 2. In the [first abstract](https://pubmed.ncbi.nlm.nih.gov/35995639/) the selected span was the opening statement of concern. The named agency was a separate mention. A loose fallback credited topic overlap even without affirmative site evidence.
+- W309. D and D0 opened 1 and 4. In the [second report](https://pubmed.ncbi.nlm.nih.gov/41845197/) the organism was studied in a changing habitat. Topic words came from the introduction, a description of the species and a coincident change. The location was real. The targeted change was not established as a measured outcome of that work.
+
+## Research and challenge
+
+[Geographic extraction from scientific articles](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244918) treats the role of a place name as a separate problem. [MultiVerS](https://aclanthology.org/2022.findings-naacl.6/) uses document context alongside supporting sentences. [SciFact-Open](https://arxiv.org/abs/2210.13777) reports weaker transfer to open retrieval and partial evidence. [CheckList](https://aclanthology.org/2020.acl-main.442/) motivates controlled changes in meaning and invariant surface edits. [Joint Passage Ranking](https://aclanthology.org/2021.emnlp-main.560/) motivates checking complementarity of candidates, and [QAFactEval](https://arxiv.org/abs/2112.08542) motivates testing answerability as a distinct decision. Different tasks and models limit extrapolation.
+
+Research-investigator used multiple working hypotheses and strong inference in one context. Predictions preceded the diagnostic interventions. These are development results.
+
+| Rival and prediction | Discriminating observation | Constraint on the repair |
+|---|---|---|
+| Selection alone explains false answers. A different route should avoid the bad pair. | C and D0 repeated W271. D0 also repeated W309. All six texts passed the old scope checks. | Test a common reader on fixed text before varying the selector. Exposure still matters on W296. |
+| Only a missing keyword matters. Enforcing every word should preserve support and remove false positives. | In 98 earlier pair-bearing pools, a raw stem intersection reduced passage hits from 149 eligible and 15 ineligible to 114 and 9. The two shared-country failures contained every stem. | Bind words to measured variables and sites. Check recall separately. These counts concern document eligibility and do not guarantee that the right span was selected. |
+| The small model can judge applicability unassisted. Swapping yes/no order should preserve correct decisions. | With both label orders, the local model approved all seven positive examples and eight of nine negatives. The negatives included the three old errors and invented contrasts. A free extraction probe sometimes returned a number or a place absent from the required role. | Use the model as a constrained reader. Validate support mechanically on both sides. The probes use one prompt and seed. |
+| The first title or country diversity is sufficient. Preselecting two named countries should reliably improve capture. | A title-only diagnostic could form such a pair on 49 of the 98 questions. It captured 24 against 21 for the existing conditional order, with losses on the earliest set. On W265–360, 52 of 72 open topics had no qualifying pair, eight were lost at the first open, five at the second, three in use. | Keep conditional second selection. Test complementarity with actual passage feedback and original rank as a prior. Never force a named pair. |
+| Grading caused the apparent regression. | A broad reading of growth stages, Canadian records or an animal's habitat could reverse individual judgments. The original test explicitly required direct abstract evidence. Accepting W271 helps all policies equally and the other two are shared-site calls. | Preserve the earlier key, report sensitivity and review new abstracts without the decision fields. A single reviewer cannot resolve all borderline cases. |
+
+## Implementation order
+
+1. Build positive and negative contrasts for interior modifiers, objectives versus background, negation, organizational mentions, incidental study settings and direct evidence across sentences. Preserve independent checks for each country, original source hashes, exact spans and both kinds of claim.
+2. Derive site and subject support from inspected text. Keep explicit, inspectable sentence positions for both. Reject absent, unrelated or negated evidence. Use equivalent standards on all three policies. Preserve non-geographic comparisons.
+3. Test a general title rule for complementary relevant evidence against old open rankings, including the cost of changing the first choice. Keep only changes that withstand counterexamples. Use no case identifiers, country preferences, label lookups, unseen text or per-case weights. Report historical diagnostics separately.
+4. Freeze a strictly larger unseen set, model, code, order and analysis. Run one public search per topic and all three policies on matched lists. Preserve every attempt. Finish the blind key before scoring and audit unrequested papers after all trials. Report availability, supported answers, both kinds of error, missed use, abstentions, cost and paired uncertainty. Keep this exploratory. No outcome-driven edits to the new test.

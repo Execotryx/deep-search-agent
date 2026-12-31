@@ -1,0 +1,24 @@
+{
+  "review": "One review by the investigating assistant before scoring. Read each distinct released site, definition and subject passage grouped by question and publication without policy, rank or grade. Checked questionable spans against full captures and compared against locked labels. No label changes.",
+  "distinct_records": 55,
+  "questions": 24,
+  "key_conflicts": {
+    "W1331/24787672": "National background reference value, no study location named at country level in the body.",
+    "W1350/34932451": "Piped spring water at a facility. The cited country relates to prior disease reports. The full text locates the park and includes a temperature, making this sensitive to the scope of the requested measurement.",
+    "W1369/31951621": "Human population, road and farmland densities associated with hedgehog genetics, no hedgehog density.",
+    "W1370/31871637": "Country used in background distribution. Study describes western Copenhagen without explicitly attaching a country.",
+    "W1540/38433616": "Country in the name of a longitudinal data source and in the background. Population described by nationality. Plausible under a looser setting criterion.",
+    "W1544/39475908": "Study aim does specify Bangladesh, but discovery record is explicitly retracted. Invalid as research evidence."
+  },
+  "additional_span_concerns": {
+    "W1329/31330018": "Cited country modifies background comparison. The directly linked country is in another sentence of the abstract.",
+    "W1331/26063584": "Survey name carries country. The direct Queensland-country link is elsewhere in the abstract.",
+    "W1555/34735182": "Cited text says family, omitted parent-scale definition is needed to establish parental role.",
+    "W1596/36965432": "Cited text about midwives is introductory. A separate uncited participants sentence directly identifies them."
+  },
+  "sensitivity": {
+    "W1503/27506491": "School bullying victimization counts as a measured proxy. Peer support is a correlate and cannot by itself establish who did the bullying.",
+    "W1551/16634973": "Educational attainment of child workers counts as a schooling measure. Not evidence of current enrollment."
+  },
+  "scope": "An aim that states the site and target can describe study scope for an original report in the absence of contradictory context. Scope alone cannot support an effect or numeric result. These flags are separate from paper-level scores."
+}

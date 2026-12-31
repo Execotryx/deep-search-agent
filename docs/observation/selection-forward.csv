@@ -1,0 +1,241 @@
+question,topic,old_first,new_first,eligible_pairs,old_direct,rank1_old,old_first_old,new_first_old,new_direct,rank1_new,old_first_new,new_first_new,C_stage,C_direct,C_first_direct,C_ranks,D0_stage,D0_direct,D0_first_direct,D0_ranks,D_stage,D_direct,D_first_direct,D_ranks
+W1329,ambient gamma dose rates,1,1,1+2 1+3 1+4 2+3 2+4 3+4,1+2 1+3 2+3,True,True,True,1+2 1+3 2+3,True,True,True,used,True,True,1+2,second,False,True,1+5,second,False,True,1+5
+W1330,natural radioactivity in beach sands,1,1,1+2 1+3 1+4 1+6 2+3 2+4 2+6 3+4 3+6 4+6,2+3,False,False,False,2+3 2+6 3+6,False,False,False,reader,False,False,1+2,second,False,False,1+5,reader,False,False,1+4
+W1331,terrestrial gamma radiation mapping,6,6,1+4 1+5 4+5,,False,False,False,,False,False,False,second,False,False,1+2,second,False,False,1+6,first,False,False,6+2
+W1333,historical auroral observations,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1334,optical observations of aurora,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1335,geomagnetic storms and aurora visibility,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1337,river sand extraction,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1338,environmental impacts of sand mining,4,4,1+4 1+6,,False,False,False,,False,False,False,second,False,False,1+2,reader,False,False,1+4,second,False,False,4+2
+W1339,shoreline change near sand mines,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+5
+W1341,meteorite impact craters,1,1,1+6,,False,False,False,,False,False,False,second,False,False,1+2,reader,False,False,1+6,reader,False,False,1+6
+W1342,meteorite recovery in deserts,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1343,geochemistry of impact glasses,1,1,2+5,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+2,first,False,False,1+4
+W1345,loess deposition rates,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+4
+W1346,magnetic susceptibility of loess,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,2+4
+W1347,particle size distributions in loess,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1349,geochemistry of thermal springs,1,1,2+3 2+6 3+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+2
+W1350,hot spring water temperatures,1,1,2+3 2+4 3+4,2+3,False,False,False,2+3,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+4
+W1351,isotopic composition of geothermal waters,1,1,2+3 2+4 3+4,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+4
+W1353,cosmic ray neutron measurements,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1354,seasonal variation of cosmic ray intensity,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1355,altitude and cosmic radiation exposure,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1357,river ice breakup dates,1,1,1+3,,False,False,False,,False,False,False,second,False,False,1+2,second,False,False,1+2,second,False,False,1+2
+W1358,river ice thickness,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1359,mapping river ice jams,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+5
+W1361,peat fire emissions,1,1,2+4 2+6 4+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+4
+W1362,burn depth in peat fires,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+5
+W1363,satellite detection of peat fires,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+5
+W1365,weathering of rock varnish,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+4
+W1366,desert pavement development,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1367,exposure dating of desert surfaces,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1369,hedgehog population density,1,1,1+2 1+3 2+3,,False,False,False,,False,False,False,reader,False,False,1+2,second,False,False,1+5,second,False,False,1+4
+W1370,hedgehog home ranges,1,1,1+5,1+5,True,True,True,1+5,True,True,True,second,False,True,1+2,second,False,True,1+3,used,True,True,1+5
+W1371,urban hedgehog habitat selection,1,1,1+2 2+5,,False,False,False,,False,False,False,reader,False,False,1+2,second,False,False,1+6,second,False,False,1+5
+W1373,pangolin distribution,1,1,1+4,,False,False,False,,False,False,False,second,False,False,1+2,second,False,False,1+2,second,False,False,1+2
+W1374,pangolin burrow characteristics,1,1,2+4 2+6 3+4 3+6 4+6,3+6,False,False,False,3+6,False,False,False,first,False,False,1+2,first,False,False,1+6,first,False,False,1+3
+W1375,pangolin habitat suitability,5,5,2+3 2+5 3+4 3+5 3+6 4+5 5+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+5,reader,False,False,5+2
+W1377,crane migration routes,1,1,2+4 2+5 2+6 4+5 4+6 5+6,4+5,False,False,False,4+5,False,False,False,first,False,False,1+2,first,False,False,1+2,first,False,False,1+2
+W1378,crane wintering habitat,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1379,crane diet on farmland,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+6
+W1381,flamingo breeding success,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+3
+W1382,flamingo feeding behaviour,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1383,movement patterns of flamingos,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1385,seahorse population structure,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+2
+W1386,seahorse habitat preferences,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1387,seahorse bycatch,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+3
+W1389,manta ray sightings,2,2,2+3 2+5 2+6 3+5 3+6 5+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+2,reader,False,False,2+5
+W1390,manta ray site fidelity,1,1,1+2 1+3 1+6 2+3 2+6 3+6,,False,False,False,,False,False,False,reader,False,False,1+2,reader,False,False,1+3,reader,False,False,1+3
+W1391,manta ray aggregation sites,1,1,1+3 1+6 3+6,,False,False,False,,False,False,False,second,False,False,1+2,second,False,False,1+5,reader,False,False,1+3
+W1393,elephant crop damage,2,2,1+2 1+4 2+4,,False,False,False,,False,False,False,reader,False,False,1+2,reader,False,False,1+2,second,False,False,2+3
+W1394,human elephant conflict hotspots,1,1,1+2 2+4,,False,False,False,,False,False,False,reader,False,False,1+2,second,False,False,1+3,second,False,False,1+3
+W1395,farmers' attitudes towards elephants,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,3+6
+W1397,tortoise burrow use,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1398,tortoise home range size,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1399,tortoise hatchling survival,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1401,dung beetle richness,1,1,1+2 1+5 1+6 2+5 2+6 5+6,1+5 1+6 5+6,True,True,True,1+5 1+6 5+6,True,True,True,reader,False,True,1+2,used,True,True,1+5,second,False,True,1+3
+W1402,dung beetle communities in pastures,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1403,dung removal by beetles,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1405,ant nest density,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1406,ant nest temperatures,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1407,soil properties in ant nests,1,1,3+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+6,first,False,False,1+2
+W1409,saffron yield,1,1,2+3 2+6 3+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+6,first,False,False,1+5
+W1410,economic returns from saffron cultivation,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1411,water productivity of saffron,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1413,almond flowering dates,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1414,almond water requirements,1,1,1+3,,False,False,False,,False,False,False,second,False,False,1+2,second,False,False,1+4,second,False,False,1+4
+W1415,almond kernel quality,4,4,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,4+3
+W1417,quinoa grain yield,4,4,3+4 3+6 4+6,,False,False,False,3+4,False,True,True,first,False,False,1+2,first,False,False,1+4,second,False,True,4+5
+W1418,quinoa protein content,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+5
+W1419,quinoa performance under salinity,1,1,4+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+5,first,False,False,1+5
+W1421,cassava variety preferences,2,2,2+3 2+5 2+6 3+5 3+6 5+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+3,reader,False,False,2+3
+W1422,cassava root yield,2,2,3+5 3+6 5+6,5+6,False,False,False,5+6,False,False,False,first,False,False,1+2,first,False,False,1+5,first,False,False,2+5
+W1423,cassava market participation,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,3+4
+W1425,rubber tapping practices,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1426,income of rubber smallholders,1,1,2+4 2+5,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+6,first,False,False,1+6
+W1427,rubber plantation productivity,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1429,camel milk composition,2,2,2+4,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+2,second,False,False,2+6
+W1430,camel milk yield,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1431,camel milk marketing,4,4,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,4+6
+W1433,edible snail production,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1434,growth of farmed snails,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1435,snail farming profitability,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1437,silkworm cocoon yield,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1438,sericulture livelihoods,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1439,economic analysis of silk production,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+4
+W1441,truffle production,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+6
+W1442,soil characteristics of truffle orchards,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1443,rainfall and truffle yield,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1445,bamboo biomass,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+3
+W1446,bamboo shoot harvest,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1447,bamboo stand structure,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+3
+W1449,dust exposure in quarries,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1450,quarry noise levels,1,1,2+5,2+5,False,False,False,2+5,False,False,False,first,False,False,1+2,first,False,False,1+5,first,False,False,1+5
+W1451,rehabilitation of abandoned quarries,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+4
+W1453,classroom ventilation rates,4,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,3+5
+W1454,carbon dioxide concentrations in classrooms,1,1,2+3 2+4 2+5 3+4 3+5 4+5,3+5,False,False,False,3+5,False,False,False,first,False,False,1+2,first,False,False,1+2,first,False,False,1+2
+W1455,window opening in schools,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1457,cool roof performance,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,3+4
+W1458,reflective roofs and indoor temperature,5,5,3+5,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+5,second,False,False,5+6
+W1459,energy savings from cool roofs,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+5
+W1461,daylight availability in offices,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1462,visual comfort in classrooms,4,4,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,4+6
+W1463,daylight exposure at home,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1465,traffic induced building vibration,1,1,3+4,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+2,first,False,False,1+2
+W1466,vibrations from railway tunnels,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1467,human annoyance from vibration,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1469,pavement surface temperatures,6,6,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,6+5
+W1470,asphalt pavement deterioration,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1471,pavement roughness measurements,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1473,public drinking fountain access,4,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+6
+W1474,drinking fountain use in schools,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+6
+W1475,water quality in drinking fountains,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1477,energy consumption of desalination plants,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1478,desalination brine disposal,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+3
+W1479,cost of seawater desalination,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1481,district cooling demand,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+2
+W1482,district cooling energy efficiency,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+2
+W1483,thermal storage in district cooling,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1485,port emissions from ships,2,2,2+3 2+4 2+5 3+4 3+5 4+5,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+2,second,False,False,2+6
+W1486,air pollution from cruise ships,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1487,ship fuel consumption,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+4
+W1489,foreign language anxiety,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+3
+W1490,corrective feedback in language classrooms,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+5
+W1491,language learning motivation,5,5,4+5,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+5,second,False,False,5+3
+W1493,multiple choice examination reliability,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,2+5
+W1494,item difficulty in medical examinations,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+2
+W1495,student preferences for assessment formats,1,1,3+4,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+3,first,False,False,1+3
+W1497,school uniform policies,5,5,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,5+6
+W1498,student attitudes towards school uniforms,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1499,cost of school uniforms,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,2+3
+W1501,cyberbullying prevalence,5,5,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,5+2
+W1502,bystander behaviour in school bullying,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+6
+W1503,peer victimization among adolescents,1,1,1+2 1+3 1+4 2+3 2+4 3+4,1+2 1+3 1+4 2+3 2+4 3+4,True,True,True,1+2 1+3 1+4 2+3 2+4 3+4,True,True,True,used,True,True,1+2,used,True,True,1+4,second,False,True,1+5
+W1505,phonological awareness in preschoolers,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1506,rapid naming and reading fluency,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1507,phoneme segmentation skills,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1509,irony comprehension,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+6
+W1510,sarcasm detection in children,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1511,figurative language comprehension,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+5
+W1513,facial recognition memory,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1514,face matching accuracy,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1515,eyewitness identification accuracy,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1517,colour naming,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1518,colour preferences in children,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1519,gender differences in colour perception,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1521,financial risk tolerance,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+5
+W1522,risk taking in adolescents,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1523,age differences in risk preferences,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1525,public understanding of genetics,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1526,statistical literacy of university students,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+4
+W1527,media literacy among adolescents,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+2
+W1529,household indebtedness,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1530,household savings during unemployment,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1531,financial strain among retirees,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,3+6
+W1533,intergenerational wealth transfers,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+4
+W1534,inheritance expectations,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+2
+W1535,inheritance and wealth inequality,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1537,life satisfaction among immigrants,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,3+4
+W1538,income inequality and life satisfaction,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+5
+W1539,marital status and subjective wellbeing,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1541,age at first marriage,1,1,1+2 1+3 1+4 2+3 2+4 3+4,1+2 1+3 1+4 2+3 2+4 3+4,True,True,True,1+2 1+3 1+4 2+3 2+4 3+4,True,True,True,used,True,True,1+2,used,True,True,1+3,used,True,True,1+2
+W1542,child marriage prevalence,2,2,2+4 2+6 4+5 4+6 5+6,2+4 2+6 4+5 4+6 5+6,False,True,True,2+4 2+6 4+5 4+6 5+6,False,True,True,first,False,False,1+2,first,False,False,1+5,second,False,True,2+3
+W1543,schooling and early marriage,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1545,adoptive parent experiences,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1546,public attitudes towards adoption,1,1,1+6,,False,False,False,,False,False,False,second,False,False,1+2,second,False,False,1+3,second,False,False,1+3
+W1547,motives for child adoption,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+5
+W1549,child labour prevalence,1,1,1+3 1+6 3+6,1+6,True,True,True,1+6,True,True,True,second,False,True,1+2,used,True,True,1+6,used,True,True,1+6
+W1550,working hours of child workers,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1551,schooling among working children,4,4,1+3 3+4,,False,False,False,3+4,False,True,True,second,False,False,1+2,reader,False,False,1+3,used,True,True,4+3
+W1553,pocket money among adolescents,1,1,1+3 1+6 3+6,,False,False,False,,False,False,False,second,False,False,1+2,reader,False,False,1+3,reader,False,False,1+3
+W1554,children's saving habits,1,1,4+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+4
+W1555,parental financial socialization,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+4
+W1557,food bank use,5,5,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,5+6
+W1558,nutritional quality of food parcels,4,4,2+3,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,4+6
+W1559,experiences of food pantry clients,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+5
+W1561,religious service attendance,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+6
+W1562,religious coping among older adults,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1563,religious affiliation and volunteering,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1565,trust in science,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1566,institutional trust among young adults,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1567,public trust in journalists,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1569,organ donation attitudes,4,4,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,4+3
+W1570,willingness to donate organs among students,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,2+3
+W1571,organ donor registration rates,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+4
+W1573,blood donor retention,1,1,1+2 2+3,,False,False,False,,False,False,False,reader,False,False,1+2,reader,False,False,1+2,reader,False,False,1+2
+W1574,motivations for blood donation,4,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,3+4
+W1575,first time blood donors,1,1,4+5,4+5,False,False,False,4+5,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+4
+W1577,health literacy among adults,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,3+5
+W1578,digital health literacy among students,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6
+W1579,health literacy among migrants,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1581,patient satisfaction with telemedicine,6,6,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,6+4
+W1582,telemedicine acceptance among physicians,6,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+4
+W1583,barriers to rural telemedicine,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+4
+W1585,ambulance response times,5,5,2+5,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+5,reader,False,False,5+2
+W1586,rural ambulance availability,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,3+2
+W1587,ambulance demand forecasting,5,5,3+6 5+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+2,second,False,False,5+2
+W1589,geographic access to pharmacies,2,2,2+3 2+5,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+3,reader,False,False,2+5
+W1590,opening hours of community pharmacies,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+6
+W1591,distribution of rural pharmacies,1,1,1+2,,False,False,False,,False,False,False,reader,False,False,1+2,reader,False,False,1+2,reader,False,False,1+2
+W1593,job satisfaction among midwives,6,6,4+6,4+6,False,True,True,4+6,False,True,True,first,False,False,1+2,first,False,False,1+6,second,False,True,6+3
+W1594,midwife workforce distribution,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,3+2
+W1595,retention of rural midwives,1,1,1+5,,False,False,False,,False,False,False,second,False,False,1+2,reader,False,False,1+5,reader,False,False,1+5
+W1597,hospital food waste,3,3,4+5,4+5,False,False,False,4+5,False,False,False,first,False,False,1+2,first,False,False,1+5,first,False,False,3+5
+W1598,patient satisfaction with hospital meals,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+4
+W1599,food intake in hospital wards,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1601,outpatient waiting times,1,2,1+2,1+2,True,True,True,1+2,True,True,True,used,True,True,1+2,used,True,True,1+2,used,True,True,2+1
+W1602,waiting times for elective surgery,1,1,1+3,,False,False,False,,False,False,False,second,False,False,1+2,reader,False,False,1+3,reader,False,False,1+3
+W1603,patient experiences of waiting lists,1,1,4+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+3
+W1605,use of professional interpreters,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1606,language barriers in emergency departments,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,3+5
+W1607,staff perspectives on interpreting services,4,4,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,4+2
+W1609,rock climbing injuries,5,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,2+5
+W1610,grip strength in climbers,6,6,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,6+3
+W1611,indoor climbing participation,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1613,golf participation,3,3,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,3+5
+W1614,physical activity during golf,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+3,absent,False,False,1+3
+W1615,golf course water use,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+4
+W1617,rugby injury incidence,4,4,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,4+3
+W1618,rugby player body composition,5,5,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,5+6
+W1619,physical demands of rugby matches,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+2
+W1621,fast bowling workload,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1622,injuries in cricket players,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+3
+W1623,cricket batting performance,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+6
+W1625,recreational diving accidents,1,1,4+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+6,first,False,False,1+6
+W1626,motivations of scuba divers,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+5
+W1627,diver impacts on coral reefs,1,1,2+3 2+5 2+6 3+5 3+6 5+6,2+3 2+6 3+6,False,False,False,2+3 2+6 3+6,False,False,False,first,False,False,1+2,first,False,False,1+5,first,False,False,1+5
+W1629,yoga participation,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+6
+W1630,motivations for yoga practice,1,1,2+4,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+6
+W1631,yoga use among older adults,2,2,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,2+6
+W1633,choir participation,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,1+2
+W1634,social bonding in choirs,1,1,3+4 3+6 4+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+4,first,False,False,1+4
+W1635,wellbeing among choir singers,1,1,2+5,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+5,first,False,False,1+2
+W1637,cinema attendance,1,1,1+2 1+4 2+4 2+5 4+5,1+2 1+4 2+4,True,True,True,1+2 1+4 2+4,True,True,True,used,True,True,1+2,used,True,True,1+2,used,True,True,1+2
+W1638,movie viewing habits,1,1,5+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+2,first,False,False,1+2
+W1639,smoking depictions in films,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+5
+W1641,rock art dating,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+5,absent,False,False,1+3
+W1642,pigment analysis of rock paintings,1,1,1+3 1+4 1+5 3+4 3+5,1+3 1+5 3+5,True,True,True,1+3 1+5 3+5,True,True,True,second,False,True,1+2,reader,False,True,1+4,reader,False,True,1+4
+W1643,conservation of rock art,1,1,2+4 4+6,,False,False,False,,False,False,False,first,False,False,1+2,first,False,False,1+6,first,False,False,1+4
+W1645,tattoo prevalence,4,4,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+2,absent,False,False,4+2
+W1646,attitudes towards tattoos,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+4,absent,False,False,1+4
+W1647,body piercing among adolescents,1,1,,,False,False,False,,False,False,False,absent,False,False,1+2,absent,False,False,1+6,absent,False,False,1+6

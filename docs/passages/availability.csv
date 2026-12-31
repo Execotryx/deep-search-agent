@@ -1,0 +1,181 @@
+question,topic,eligible rank pairs,available from first,in pool
+W561,soundscape perception in urban squares,,False,False
+W562,visitor preferences for natural sounds in parks,,False,False
+W563,perceived tranquillity in public spaces,,False,False
+W565,child car seat use among parents,1+4 1+5 4+5,True,True
+W566,booster seat use in vehicles,,False,False
+W567,child restraint misuse in cars,3+4 3+6 4+6,False,True
+W569,mobile phone use while driving,,False,False
+W570,texting while driving among young drivers,1+5 4+5,True,True
+W571,driver distraction at intersections,,False,False
+W573,driving cessation among older adults,,False,False
+W574,driving confidence in older drivers,1+2,True,True
+W575,older adults mobility after giving up driving,4+5,False,True
+W577,wildlife road mortality on highways,,False,False
+W578,roadkill hotspots for amphibians,1+5 1+6 5+6,True,True
+W579,seasonal patterns of deer vehicle collisions,4+5 4+6 5+6,False,True
+W581,freight transport on inland waterways,1+3,True,True
+W582,emissions from inland vessels,,False,False
+W583,ship traffic on navigable rivers,,False,False
+W585,air passenger satisfaction with airport services,,False,False
+W586,airport accessibility by public transport,,False,False
+W587,choice of airport by passengers,,False,False
+W589,school bus travel among children,,False,False
+W590,parents driving children to school,1+2 1+4,True,True
+W591,mode choice for school trips,1+3 3+4,True,True
+W593,rural road access and household income,,False,False
+W594,road improvements and market access for farmers,,False,False
+W595,rural road density and deforestation,,False,False
+W597,car parking demand in city centres,,False,False
+W598,residential parking and car ownership,,False,False
+W599,willingness to pay for parking,,False,False
+W601,balance in professional ballet dancers,,False,False
+W602,motivation for participation in recreational dance,,False,False
+W603,dance training and flexibility,,False,False
+W605,video game use among schoolchildren,,False,False
+W606,parental mediation of video games,,False,False
+W607,online gaming time in adolescents,,False,False
+W609,mathematics anxiety among elementary school teachers,,False,False
+W610,mathematics achievement and parental involvement,,False,False
+W611,spatial skills and mathematics performance in children,,False,False
+W613,students attitudes toward science classes,,False,False
+W614,gender differences in science achievement,,False,False
+W615,interest in science careers among adolescents,,False,False
+W617,homework time and academic achievement,,False,False
+W618,homework support from parents,,False,False
+W619,homework and sleep duration among adolescents,,False,False
+W621,peer tutoring and student achievement,,False,False
+W622,peer assessment in higher education,,False,False
+W623,student perceptions of peer feedback,,False,False
+W625,participation in adult education,,False,False
+W626,older adults attending university courses,,False,False
+W627,adult literacy program outcomes,,False,False
+W629,student housing satisfaction,,False,False
+W630,food insecurity among university students living off campus,,False,False
+W631,roommate relationships in college dormitories,,False,False
+W633,commuting distance among university students,1+2 1+3 1+4 2+3 2+4,True,True
+W634,student preferences for online lectures,,False,False
+W635,university students attendance at lectures,,False,False
+W637,sign language use in deaf families,,False,False
+W638,sign language vocabulary development in children,,False,False
+W639,sign language interpreters in education,,False,False
+W641,time spent on informal elder care,,False,False
+W642,unpaid caregiving and employment among women,,False,False
+W643,family caregivers and leisure participation,,False,False
+W645,living alone and loneliness in older men,,False,False
+W646,meal sharing among older adults living alone,,False,False
+W647,social participation among older adults living alone,,False,False
+W649,volunteer firefighter retention,,False,False
+W650,motivation among volunteer firefighters,,False,False
+W651,work family conflict among firefighters,1+3 1+6 3+6,True,True
+W653,schedule control and work family conflict,,False,False
+W654,rotating shifts and job satisfaction,,False,False
+W655,employee preferences for flexible working hours,1+3 1+6 3+6,True,True
+W657,fathers taking parental leave,4+6,False,True
+W658,maternity leave and return to work,,False,False
+W659,paid parental leave and household income,,False,False
+W661,gender differences in unpaid housework,1+3,True,True
+W662,time poverty among rural women,,False,False
+W663,division of household labor in dual earner couples,4+6,False,True
+W665,customer satisfaction with mobile banking,,False,False
+W666,customer trust in internet banking,,False,False
+W667,service quality and bank customer loyalty,,False,False
+W669,charitable giving and household income,,False,False
+W670,motivation for recurring charitable donations,,False,False
+W671,online crowdfunding donations,,False,False
+W673,cash transfers and school attendance,,False,False
+W674,cash transfer programs and household consumption,,False,False
+W675,unconditional cash transfers and labor supply,,False,False
+W677,income disparities in access to green space,,False,False
+W678,park accessibility for older adults,,False,False
+W679,inequality in urban tree canopy cover,,False,False
+W681,mountain rescue incidents involving hikers,,False,False
+W682,seasonal variation in mountain rescue operations,,False,False
+W683,helicopter rescues in mountainous terrain,,False,False
+W685,beach users attitudes toward rip currents,,False,False
+W686,swimming ability among beach visitors,1+5 5+6,True,True
+W687,beach attendance and weather,,False,False
+W689,recreational boating life jacket use,1+3 2+3 3+6,True,True
+W690,participation in recreational kayaking,,False,False
+W691,alcohol use among recreational boaters,,False,False
+W693,barriers to sport participation for disabled adults,,False,False
+W694,participation in wheelchair basketball,,False,False
+W695,access to community sports facilities,,False,False
+W697,training load in female soccer players,,False,False
+W698,match running distances in youth soccer,,False,False
+W699,seasonal training volume in professional football players,,False,False
+W701,participation in community exercise classes,,False,False
+W702,group exercise adherence in older adults,,False,False
+W703,motivation for fitness club membership,3+5,False,True
+W705,football stadium attendance,,False,False
+W706,motivation of sports spectators,,False,False
+W707,travel by football fans to matches,,False,False
+W709,swimming skills among primary school children,,False,False
+W710,access to swimming lessons for children,,False,False
+W711,parental supervision at swimming pools,,False,False
+W713,independent mobility among schoolchildren,,False,False
+W714,parental restrictions on outdoor mobility in children,,False,False
+W715,age of independent travel to school,,False,False
+W717,street lighting and perceived safety,,False,False
+W718,outdoor lighting and nighttime walking,,False,False
+W719,street lighting and recorded crime,,False,False
+W721,methane emissions from municipal landfills,3+4 3+5 3+6 4+5 4+6 5+6,False,True
+W722,landfill gas recovery potential,1+2,True,True
+W723,surface methane flux at closed landfills,,False,False
+W725,household electronic waste disposal,1+2 1+5,True,True
+W726,consumer intentions to return used mobile phones,,False,False
+W727,informal electronic waste collection,,False,False
+W729,secondhand clothing purchase intentions,,False,False
+W730,clothing disposal practices among consumers,,False,False
+W731,consumer attitudes toward sustainable fashion,,False,False
+W733,household refrigerator electricity consumption,,False,False
+W734,air conditioner ownership in households,1+3 1+5 1+6 3+5 3+6 5+6,True,True
+W735,residential electricity demand during heat waves,,False,False
+W737,heat demand in district heating networks,,False,False
+W738,district heating distribution losses,,False,False
+W739,residential district heating consumption,,False,False
+W741,household willingness to pay for reliable electricity,,False,False
+W742,electricity outages and firm productivity,,False,False
+W743,rural electrification and household income,,False,False
+W745,sediment trapping in hydropower reservoirs,,False,False
+W746,fish passage at hydropower dams,,False,False
+W747,hydropower generation and drought,,False,False
+W749,tidal stream energy potential,,False,False
+W750,wave energy resource assessment,4+6,False,True
+W751,seasonal variation of wave power,,False,False
+W753,carbon dioxide concentrations in tourist caves,,False,False
+W754,seasonal cave air temperature,,False,False
+W755,visitors and cave microclimate,2+3 2+5,False,True
+W757,street flooding during heavy rainfall,,False,False
+W758,household flood preparedness in cities,,False,False
+W759,urban flood susceptibility mapping,,False,False
+W761,wind erosion on agricultural land,,False,False
+W762,windbreaks and soil erosion,,False,False
+W763,wind erosion of cropland during drought,,False,False
+W765,seasonal discharge of karst springs,,False,False
+W766,groundwater recharge in karst aquifers,2+5,False,True
+W767,tracer tests in karst catchments,1+3,True,True
+W769,rock glacier surface velocity,,False,False
+W770,ground temperature in mountain permafrost,,False,False
+W771,rock glacier distribution mapping,,False,False
+W773,volcanic ash deposits after eruptions,1+4,True,True
+W774,volcanic ash dispersal modeling,,False,False
+W775,ash thickness around active volcanoes,,False,False
+W777,land reclamation after coal mining,,False,False
+W778,vegetation recovery on mine spoil heaps,,False,False
+W779,surface coal mining and land cover change,3+4,False,True
+W781,natural radioactivity in building materials,2+4 2+5 4+5,False,True
+W782,radon exhalation from granite,1+5,True,True
+W783,radiation levels in ceramic tiles,,False,False
+W785,timing of birch pollen seasons,3+6,False,True
+W786,airborne grass pollen concentrations,3+4,False,True
+W787,temperature and tree pollen season onset,,False,False
+W789,winter wheat heading dates,,False,False
+W790,climate change and maize planting dates,2+4 2+5 4+5,False,True
+W791,rice transplanting dates from satellite imagery,,False,False
+W793,working hours of informal street vendors,,False,False
+W794,street vendor income and urban policy,,False,False
+W795,access to sanitation for market traders,,False,False
+W797,household preferences for bottled water,,False,False
+W798,taste and tap water consumption,1+4,True,True
+W799,public trust in drinking water suppliers,1+4 1+5 4+5,True,True

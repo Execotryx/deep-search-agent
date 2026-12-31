@@ -1,0 +1,16 @@
+{
+  "Q01": ["control", "1207.7214", "1207.7235", "ATLAS", "CMS|Compact Muon Solenoid"],
+  "Q02": ["control", "1203.1669", "1204.0626", "Daya Bay", "RENO"],
+  "Q03": ["control", "1602.03837", "1606.04855", "September 14|GW150914", "December 26|GW151226"],
+  "Q04": ["control", "1710.05446", "1710.05449", "Fermi|GBM", "INTEGRAL|SPI-ACS"],
+  "Q05": ["weak", "2017"],
+  "Q06": ["weak", "GW150914|September 14|Sept 14"],
+  "Q07": ["weak", "Daya Bay"],
+  "Q08": ["weak", "ImageNet|ILSVRC"],
+  "Q09": ["control", "1106.2822", "1601.05022", "T2K", "NOvA"],
+  "Q10": ["control", "2306.16213", "2306.16215", "North American Nanohertz Observatory|NANOGrav", "Parkes Pulsar Timing Array|PPTA"],
+  "Q11": ["weak", "North American Nanohertz Observatory|NANOGrav"],
+  "Q12": ["weak", "Planck"],
+  "Q13": ["control", "1705.06655", "2207.03764", "XENON1T", "LUX-ZEPLIN|LZ"],
+  "Q14": ["weak", "Gaia"]
+}

@@ -1,0 +1,67 @@
+wave,question,topic,eligible rank pairs,available from first,in pool
+first,W81,national surveys of household food insecurity,,False,False
+first,W82,food purchasing patterns in rural markets,,False,False
+first,W83,food access measured with household travel diaries,,False,False
+first,W85,mobile money adoption by rural households,,False,False
+first,W86,gender gaps in bank account ownership,,False,False
+first,W87,household savings measured with national panel surveys,,False,False
+first,W89,visitor preferences for national park recreation,1+2 1+3 1+4 1+5 2+3 2+4 2+5 3+4 3+5 4+5,True,True
+first,W90,economic impacts of community based ecotourism,1+2 1+3 2+3 2+6 3+6,True,True
+first,W91,tourism demand based on travel cost models,1+6,True,True
+first,W93,Holocene rainfall reconstruction from speleothems,1+4,True,True
+first,W94,drought reconstruction based on lake sediment pollen,,False,False
+first,W95,past monsoon variability using stalagmite oxygen isotopes,2+3 3+4,False,True
+first,W97,welfare assessment on commercial pig farms,2+4,False,True
+first,W98,housing of laying hens in free range systems,,False,False
+first,W99,public attitudes toward farm animal welfare,1+3,True,True
+first,W101,marriage timing using demographic surveys,5+6,False,True
+first,W102,fertility intentions among young adults,3+6,False,True
+first,W103,grandparent childcare and parental employment,,False,False
+first,W105,bilingual children narrative skills,,False,False
+first,W106,language attitudes toward local dialects,,False,False
+first,W107,reading fluency in children learning two languages,,False,False
+first,W109,volunteering among older adults national survey,,False,False
+first,W110,public trust in local government surveys,1+3,True,True
+first,W111,social capital and community participation in rural villages,3+5 3+6 5+6,False,True
+first,W113,music listening and emotion regulation in adolescents,,False,False
+first,W114,cross cultural differences in personal space preferences,,False,False
+first,W115,time perception during everyday activities,,False,False
+first,W117,digital exclusion among older adults national survey,1+2,True,True
+first,W118,rural broadband access and internet use,,False,False
+first,W119,public access to computers in public libraries,4+5,False,True
+first,W121,remittances and household spending among migrant families,2+4 2+6 4+6,False,True
+first,W122,residential segregation of immigrants based on census data,,False,False
+first,W123,return migration and rural livelihoods,,False,False
+first,W125,urban land subsidence from satellite radar interferometry,1+4 2+4 4+5,True,True
+first,W126,land subsidence in coastal cities using InSAR,1+2 1+5 2+5 2+6 5+6,True,True
+first,W127,surface deformation above underground coal mines,,False,False
+transfer,W129,mass balance of mountain glaciers,,False,False
+transfer,W130,glacier retreat measured using satellite imagery,,False,False
+transfer,W131,ice thickness mapping of valley glaciers,,False,False
+transfer,W133,school belonging among secondary school students,3+5,False,True
+transfer,W134,classroom noise and academic achievement,,False,False
+transfer,W135,school attendance and absenteeism in primary schools,2+5,False,True
+transfer,W137,acoustic monitoring of bats in urban parks,,False,False
+transfer,W138,bat activity in agricultural landscapes,,False,False
+transfer,W139,echolocation call characteristics of forest bats,,False,False
+transfer,W141,weathering of stone monuments,,False,False
+transfer,W142,salt damage to historic masonry buildings,,False,False
+transfer,W143,air pollution and deterioration of marble sculptures,,False,False
+transfer,W145,consumer willingness to pay for organic milk,,False,False
+transfer,W146,consumer preferences for eco labels on seafood,2+3,False,True
+transfer,W147,consumer choice of fair trade coffee,,False,False
+transfer,W149,artificial light at night measured with satellite data,4+6,False,True
+transfer,W150,night sky brightness from ground observations,,False,False
+transfer,W151,light pollution in protected natural areas,1+4 4+6,True,True
+transfer,W153,shoreline change from historical aerial photographs,1+3 1+5 3+5,True,True
+transfer,W154,coastal erosion and beach profiles,,False,False
+transfer,W155,sand dune migration along sandy coasts,,False,False
+transfer,W157,benefits of community gardening in cities,,False,False
+transfer,W158,biodiversity in urban allotment gardens,,False,False
+transfer,W159,urban gardeners and social inclusion,,False,False
+transfer,W161,mineral composition of airborne desert dust,1+3 1+5 3+5,True,True
+transfer,W162,dust storm frequency from meteorological station records,1+3 1+4 3+4,True,True
+transfer,W163,Saharan dust transport measured with lidar,4+6,False,True
+transfer,W165,pedestrian waiting times at signalized crossings,,False,False
+transfer,W166,sidewalk accessibility for wheelchair users,,False,False
+transfer,W167,walking speed of older pedestrians at intersections,2+3,False,True

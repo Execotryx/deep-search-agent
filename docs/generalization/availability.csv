@@ -1,0 +1,73 @@
+question,topic,eligible rank pairs,available from first,in pool
+W169,adoption of drip irrigation by farmers,,False,False
+W170,irrigation scheduling for cotton production,1+5,True,True
+W171,irrigation efficiency in smallholder farms,1+2,True,True
+W173,household energy poverty,3+4 3+5 3+6 4+5 4+6 5+6,False,True
+W174,fuel poverty among older people,,False,False
+W175,household energy expenditure using survey data,,False,False
+W177,museum visitor experiences,1+2 1+5 2+5,True,True
+W178,learning in science museums,,False,False
+W179,visitor satisfaction in heritage museums,,False,False
+W181,seasonal snow cover trends,,False,False
+W182,snow depth measured with airborne lidar,,False,False
+W183,snow cover duration in mountain catchments,,False,False
+W185,residential water consumption from smart meters,,False,False
+W186,household water conservation behaviour,,False,False
+W187,urban water demand during drought,1+5 5+6,True,True
+W189,household recycling behaviour,1+2 1+3 1+5 2+3 2+5 3+5,True,True
+W190,plastic bottle recycling and deposit return systems,4+5,False,True
+W191,waste sorting by university students,,False,False
+W193,shift work and sleep quality among nurses,,False,False
+W194,working hours and sleep duration,1+2 1+3 2+3,True,True
+W195,sleep patterns of professional drivers,,False,False
+W197,soiling losses in photovoltaic panels,1+2 1+5 1+6 2+5 5+6,True,True
+W198,dust accumulation on solar modules,1+4 3+4,True,True
+W199,cleaning of solar panels in desert climates,,False,False
+W201,spring bird migration phenology,,False,False
+W202,bird migration measured with weather radar,3+5 3+6 5+6,False,True
+W203,stopover habitat use by migratory shorebirds,,False,False
+W205,soil compaction in mechanized agriculture,,False,False
+W206,effects of tractor traffic on soil density,,False,False
+W207,soil compaction in livestock pastures,,False,False
+W209,employment of adults with disabilities,,False,False
+W210,workplace accommodations for disabled workers,,False,False
+W211,employer attitudes toward hiring people with disabilities,,False,False
+W213,ecological effects of dam removal,3+4 3+6 4+6,False,True
+W214,stream restoration and fish communities,2+4,False,True
+W215,river restoration in urban catchments,,False,False
+W217,tea yield and climate variability,1+4 2+4,True,True
+W218,tea farmers adaptation to climate change,1+6,True,True
+W219,soil erosion in tea plantations,,False,False
+W221,housing affordability among young adults,3+6,False,True
+W222,residential property prices near public parks,,False,False
+W223,rental housing insecurity among low income households,,False,False
+W225,dental service use among older adults,3+6,False,True
+W226,barriers to dental care in rural communities,5+6,False,True
+W227,dental attendance among school children,2+4,False,True
+W229,peatland restoration and water tables,3+4 3+6 4+6,False,True
+W230,carbon dioxide fluxes in drained peatlands,,False,False
+W231,peat depth mapping using ground penetrating radar,,False,False
+W233,use of academic library services by university students,,False,False
+W234,information seeking behaviour of graduate students,,False,False
+W235,library anxiety among undergraduate students,,False,False
+W237,street food consumption among adults,,False,False
+W238,consumer preferences for street food,,False,False
+W239,livelihoods of street food vendors,,False,False
+W241,urban nesting by gulls,2+5,False,True
+W242,diet of gulls in coastal colonies,,False,False
+W243,gull foraging behaviour at landfills,,False,False
+W245,household earthquake preparedness,1+3 1+6 3+6,True,True
+W246,earthquake risk perception among residents,1+5 1+6 5+6,True,True
+W247,earthquake preparedness in schools,,False,False
+W249,passenger satisfaction with railway services,2+5,False,True
+W250,service quality in urban metro systems,1+4,True,True
+W251,railway passenger demand forecasting,,False,False
+W253,profitability of smallholder dairy farms,1+5 1+6 5+6,True,True
+W254,milk yield and farm size,,False,False
+W255,adoption of automatic milking systems,,False,False
+W257,postharvest losses of tomatoes,3+4 3+5 4+5,False,True
+W258,grain storage practices among smallholder farmers,1+4 1+5 1+6 4+5 4+6 5+6,True,True
+W259,postharvest losses in mango supply chains,,False,False
+W261,small scale fishers perceptions of climate change,,False,False
+W262,livelihood diversification in fishing communities,2+3 2+5 3+5,False,True
+W263,catch per unit effort in artisanal fisheries,1+2 1+4 1+6 2+4 2+6,True,True

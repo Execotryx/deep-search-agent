@@ -1,0 +1,3 @@
+# Additional transfer check
+
+The 60 cases of the first protocol have been run, scored and used for fixes. Freeze a further 20 topics, W61–W80, in five new families before searching them. Use the [same paired pilot protocol](web_protocol.md), including the seed sequence continued in order. Keep the same reader, model, two-open budget, six-title cutoff and routing from the 60-question retest. Report first attempts separately. No replacement, pooling into the original holdout or policy promotion. Inspect all remaining open-topic records only in a separate post-trial availability audit. Any subsequent changes require separate regression reporting.

@@ -1,0 +1,241 @@
+question,topic,eligible rank pairs,available from first,in pool
+W1329,ambient gamma dose rates,1+2 1+3 1+4 2+3 2+4 3+4,True,True
+W1330,natural radioactivity in beach sands,1+2 1+3 1+4 1+6 2+3 2+4 2+6 3+4 3+6 4+6,True,True
+W1331,terrestrial gamma radiation mapping,1+4 1+5 4+5,True,True
+W1333,historical auroral observations,,False,False
+W1334,optical observations of aurora,,False,False
+W1335,geomagnetic storms and aurora visibility,,False,False
+W1337,river sand extraction,,False,False
+W1338,environmental impacts of sand mining,1+4 1+6,True,True
+W1339,shoreline change near sand mines,,False,False
+W1341,meteorite impact craters,1+6,True,True
+W1342,meteorite recovery in deserts,,False,False
+W1343,geochemistry of impact glasses,2+5,False,True
+W1345,loess deposition rates,,False,False
+W1346,magnetic susceptibility of loess,,False,False
+W1347,particle size distributions in loess,,False,False
+W1349,geochemistry of thermal springs,2+3 2+6 3+6,False,True
+W1350,hot spring water temperatures,2+3 2+4 3+4,False,True
+W1351,isotopic composition of geothermal waters,2+3 2+4 3+4,False,True
+W1353,cosmic ray neutron measurements,,False,False
+W1354,seasonal variation of cosmic ray intensity,,False,False
+W1355,altitude and cosmic radiation exposure,,False,False
+W1357,river ice breakup dates,1+3,True,True
+W1358,river ice thickness,,False,False
+W1359,mapping river ice jams,,False,False
+W1361,peat fire emissions,2+4 2+6 4+6,False,True
+W1362,burn depth in peat fires,,False,False
+W1363,satellite detection of peat fires,,False,False
+W1365,weathering of rock varnish,,False,False
+W1366,desert pavement development,,False,False
+W1367,exposure dating of desert surfaces,,False,False
+W1369,hedgehog population density,1+2 1+3 2+3,True,True
+W1370,hedgehog home ranges,1+5,True,True
+W1371,urban hedgehog habitat selection,1+2 2+5,True,True
+W1373,pangolin distribution,1+4,True,True
+W1374,pangolin burrow characteristics,2+4 2+6 3+4 3+6 4+6,False,True
+W1375,pangolin habitat suitability,2+3 2+5 3+4 3+5 3+6 4+5 5+6,False,True
+W1377,crane migration routes,2+4 2+5 2+6 4+5 4+6 5+6,False,True
+W1378,crane wintering habitat,,False,False
+W1379,crane diet on farmland,,False,False
+W1381,flamingo breeding success,,False,False
+W1382,flamingo feeding behaviour,,False,False
+W1383,movement patterns of flamingos,,False,False
+W1385,seahorse population structure,,False,False
+W1386,seahorse habitat preferences,,False,False
+W1387,seahorse bycatch,,False,False
+W1389,manta ray sightings,2+3 2+5 2+6 3+5 3+6 5+6,False,True
+W1390,manta ray site fidelity,1+2 1+3 1+6 2+3 2+6 3+6,True,True
+W1391,manta ray aggregation sites,1+3 1+6 3+6,True,True
+W1393,elephant crop damage,1+2 1+4 2+4,True,True
+W1394,human elephant conflict hotspots,1+2 2+4,True,True
+W1395,farmers' attitudes towards elephants,,False,False
+W1397,tortoise burrow use,,False,False
+W1398,tortoise home range size,,False,False
+W1399,tortoise hatchling survival,,False,False
+W1401,dung beetle richness,1+2 1+5 1+6 2+5 2+6 5+6,True,True
+W1402,dung beetle communities in pastures,,False,False
+W1403,dung removal by beetles,,False,False
+W1405,ant nest density,,False,False
+W1406,ant nest temperatures,,False,False
+W1407,soil properties in ant nests,3+6,False,True
+W1409,saffron yield,2+3 2+6 3+6,False,True
+W1410,economic returns from saffron cultivation,,False,False
+W1411,water productivity of saffron,,False,False
+W1413,almond flowering dates,,False,False
+W1414,almond water requirements,1+3,True,True
+W1415,almond kernel quality,,False,False
+W1417,quinoa grain yield,3+4 3+6 4+6,False,True
+W1418,quinoa protein content,,False,False
+W1419,quinoa performance under salinity,4+6,False,True
+W1421,cassava variety preferences,2+3 2+5 2+6 3+5 3+6 5+6,False,True
+W1422,cassava root yield,3+5 3+6 5+6,False,True
+W1423,cassava market participation,,False,False
+W1425,rubber tapping practices,,False,False
+W1426,income of rubber smallholders,2+4 2+5,False,True
+W1427,rubber plantation productivity,,False,False
+W1429,camel milk composition,2+4,False,True
+W1430,camel milk yield,,False,False
+W1431,camel milk marketing,,False,False
+W1433,edible snail production,,False,False
+W1434,growth of farmed snails,,False,False
+W1435,snail farming profitability,,False,False
+W1437,silkworm cocoon yield,,False,False
+W1438,sericulture livelihoods,,False,False
+W1439,economic analysis of silk production,,False,False
+W1441,truffle production,,False,False
+W1442,soil characteristics of truffle orchards,,False,False
+W1443,rainfall and truffle yield,,False,False
+W1445,bamboo biomass,,False,False
+W1446,bamboo shoot harvest,,False,False
+W1447,bamboo stand structure,,False,False
+W1449,dust exposure in quarries,,False,False
+W1450,quarry noise levels,2+5,False,True
+W1451,rehabilitation of abandoned quarries,,False,False
+W1453,classroom ventilation rates,,False,False
+W1454,carbon dioxide concentrations in classrooms,2+3 2+4 2+5 3+4 3+5 4+5,False,True
+W1455,window opening in schools,,False,False
+W1457,cool roof performance,,False,False
+W1458,reflective roofs and indoor temperature,3+5,False,True
+W1459,energy savings from cool roofs,,False,False
+W1461,daylight availability in offices,,False,False
+W1462,visual comfort in classrooms,,False,False
+W1463,daylight exposure at home,,False,False
+W1465,traffic induced building vibration,3+4,False,True
+W1466,vibrations from railway tunnels,,False,False
+W1467,human annoyance from vibration,,False,False
+W1469,pavement surface temperatures,,False,False
+W1470,asphalt pavement deterioration,,False,False
+W1471,pavement roughness measurements,,False,False
+W1473,public drinking fountain access,,False,False
+W1474,drinking fountain use in schools,,False,False
+W1475,water quality in drinking fountains,,False,False
+W1477,energy consumption of desalination plants,,False,False
+W1478,desalination brine disposal,,False,False
+W1479,cost of seawater desalination,,False,False
+W1481,district cooling demand,,False,False
+W1482,district cooling energy efficiency,,False,False
+W1483,thermal storage in district cooling,,False,False
+W1485,port emissions from ships,2+3 2+4 2+5 3+4 3+5 4+5,False,True
+W1486,air pollution from cruise ships,,False,False
+W1487,ship fuel consumption,,False,False
+W1489,foreign language anxiety,,False,False
+W1490,corrective feedback in language classrooms,,False,False
+W1491,language learning motivation,4+5,False,True
+W1493,multiple choice examination reliability,,False,False
+W1494,item difficulty in medical examinations,,False,False
+W1495,student preferences for assessment formats,3+4,False,True
+W1497,school uniform policies,,False,False
+W1498,student attitudes towards school uniforms,,False,False
+W1499,cost of school uniforms,,False,False
+W1501,cyberbullying prevalence,,False,False
+W1502,bystander behaviour in school bullying,,False,False
+W1503,peer victimization among adolescents,1+2 1+3 1+4 2+3 2+4 3+4,True,True
+W1505,phonological awareness in preschoolers,,False,False
+W1506,rapid naming and reading fluency,,False,False
+W1507,phoneme segmentation skills,,False,False
+W1509,irony comprehension,,False,False
+W1510,sarcasm detection in children,,False,False
+W1511,figurative language comprehension,,False,False
+W1513,facial recognition memory,,False,False
+W1514,face matching accuracy,,False,False
+W1515,eyewitness identification accuracy,,False,False
+W1517,colour naming,,False,False
+W1518,colour preferences in children,,False,False
+W1519,gender differences in colour perception,,False,False
+W1521,financial risk tolerance,,False,False
+W1522,risk taking in adolescents,,False,False
+W1523,age differences in risk preferences,,False,False
+W1525,public understanding of genetics,,False,False
+W1526,statistical literacy of university students,,False,False
+W1527,media literacy among adolescents,,False,False
+W1529,household indebtedness,,False,False
+W1530,household savings during unemployment,,False,False
+W1531,financial strain among retirees,,False,False
+W1533,intergenerational wealth transfers,,False,False
+W1534,inheritance expectations,,False,False
+W1535,inheritance and wealth inequality,,False,False
+W1537,life satisfaction among immigrants,,False,False
+W1538,income inequality and life satisfaction,,False,False
+W1539,marital status and subjective wellbeing,,False,False
+W1541,age at first marriage,1+2 1+3 1+4 2+3 2+4 3+4,True,True
+W1542,child marriage prevalence,2+4 2+6 4+5 4+6 5+6,False,True
+W1543,schooling and early marriage,,False,False
+W1545,adoptive parent experiences,,False,False
+W1546,public attitudes towards adoption,1+6,True,True
+W1547,motives for child adoption,,False,False
+W1549,child labour prevalence,1+3 1+6 3+6,True,True
+W1550,working hours of child workers,,False,False
+W1551,schooling among working children,1+3 3+4,True,True
+W1553,pocket money among adolescents,1+3 1+6 3+6,True,True
+W1554,children's saving habits,4+6,False,True
+W1555,parental financial socialization,,False,False
+W1557,food bank use,,False,False
+W1558,nutritional quality of food parcels,2+3,False,True
+W1559,experiences of food pantry clients,,False,False
+W1561,religious service attendance,,False,False
+W1562,religious coping among older adults,,False,False
+W1563,religious affiliation and volunteering,,False,False
+W1565,trust in science,,False,False
+W1566,institutional trust among young adults,,False,False
+W1567,public trust in journalists,,False,False
+W1569,organ donation attitudes,,False,False
+W1570,willingness to donate organs among students,,False,False
+W1571,organ donor registration rates,,False,False
+W1573,blood donor retention,1+2 2+3,True,True
+W1574,motivations for blood donation,,False,False
+W1575,first time blood donors,4+5,False,True
+W1577,health literacy among adults,,False,False
+W1578,digital health literacy among students,,False,False
+W1579,health literacy among migrants,,False,False
+W1581,patient satisfaction with telemedicine,,False,False
+W1582,telemedicine acceptance among physicians,,False,False
+W1583,barriers to rural telemedicine,,False,False
+W1585,ambulance response times,2+5,False,True
+W1586,rural ambulance availability,,False,False
+W1587,ambulance demand forecasting,3+6 5+6,False,True
+W1589,geographic access to pharmacies,2+3 2+5,False,True
+W1590,opening hours of community pharmacies,,False,False
+W1591,distribution of rural pharmacies,1+2,True,True
+W1593,job satisfaction among midwives,4+6,False,True
+W1594,midwife workforce distribution,,False,False
+W1595,retention of rural midwives,1+5,True,True
+W1597,hospital food waste,4+5,False,True
+W1598,patient satisfaction with hospital meals,,False,False
+W1599,food intake in hospital wards,,False,False
+W1601,outpatient waiting times,1+2,True,True
+W1602,waiting times for elective surgery,1+3,True,True
+W1603,patient experiences of waiting lists,4+6,False,True
+W1605,use of professional interpreters,,False,False
+W1606,language barriers in emergency departments,,False,False
+W1607,staff perspectives on interpreting services,,False,False
+W1609,rock climbing injuries,,False,False
+W1610,grip strength in climbers,,False,False
+W1611,indoor climbing participation,,False,False
+W1613,golf participation,,False,False
+W1614,physical activity during golf,,False,False
+W1615,golf course water use,,False,False
+W1617,rugby injury incidence,,False,False
+W1618,rugby player body composition,,False,False
+W1619,physical demands of rugby matches,,False,False
+W1621,fast bowling workload,,False,False
+W1622,injuries in cricket players,,False,False
+W1623,cricket batting performance,,False,False
+W1625,recreational diving accidents,4+6,False,True
+W1626,motivations of scuba divers,,False,False
+W1627,diver impacts on coral reefs,2+3 2+5 2+6 3+5 3+6 5+6,False,True
+W1629,yoga participation,,False,False
+W1630,motivations for yoga practice,2+4,False,True
+W1631,yoga use among older adults,,False,False
+W1633,choir participation,,False,False
+W1634,social bonding in choirs,3+4 3+6 4+6,False,True
+W1635,wellbeing among choir singers,2+5,False,True
+W1637,cinema attendance,1+2 1+4 2+4 2+5 4+5,True,True
+W1638,movie viewing habits,5+6,False,True
+W1639,smoking depictions in films,,False,False
+W1641,rock art dating,,False,False
+W1642,pigment analysis of rock paintings,1+3 1+4 1+5 3+4 3+5,True,True
+W1643,conservation of rock art,2+4 4+6,False,True
+W1645,tattoo prevalence,,False,False
+W1646,attitudes towards tattoos,,False,False
+W1647,body piercing among adolescents,,False,False

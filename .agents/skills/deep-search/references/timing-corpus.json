@@ -1,0 +1,17 @@
+{
+  "scope": "fixture:timing",
+  "version": "v1",
+  "description": "Synthetic test data. These are the only two records accessible to the timing request.",
+  "sources": [
+    {
+      "locator": "fixture:timing/log",
+      "position": "row 1",
+      "content": "E1 on the same workload. Caching off, batching off, 8 s. Caching on, batching on, 4 s."
+    },
+    {
+      "locator": "fixture:timing/summary",
+      "position": "paragraph 1",
+      "content": "The 8 s and 4 s figures are from E1 in the timing log. No further run was performed for this summary."
+    }
+  ]
+}

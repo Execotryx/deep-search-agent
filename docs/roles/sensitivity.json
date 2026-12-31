@@ -1,0 +1,104 @@
+{
+  "locked": {
+    "changes": {},
+    "counts": {
+      "C": {
+        "captured": 9,
+        "correct": 5,
+        "use_failure": 4,
+        "unsupported": 1,
+        "unsupported_shared": 1
+      },
+      "D0": {
+        "captured": 14,
+        "correct": 6,
+        "use_failure": 8,
+        "unsupported": 1,
+        "unsupported_shared": 3
+      },
+      "D": {
+        "captured": 14,
+        "correct": 4,
+        "use_failure": 10,
+        "unsupported": 1,
+        "unsupported_shared": 1
+      }
+    },
+    "available": 49
+  },
+  "allow_range_and_demonym": {
+    "changes": {
+      "W859": {
+        "16032438": [
+          "Australia"
+        ]
+      },
+      "W1008": {
+        "37040564": [
+          "Canada"
+        ]
+      }
+    },
+    "counts": {
+      "C": {
+        "captured": 10,
+        "correct": 6,
+        "use_failure": 4,
+        "unsupported": 0,
+        "unsupported_shared": 0
+      },
+      "D0": {
+        "captured": 15,
+        "correct": 7,
+        "use_failure": 8,
+        "unsupported": 0,
+        "unsupported_shared": 2
+      },
+      "D": {
+        "captured": 15,
+        "correct": 5,
+        "use_failure": 10,
+        "unsupported": 0,
+        "unsupported_shared": 0
+      }
+    },
+    "available": 49
+  },
+  "require_exact_activity_and_method": {
+    "changes": {
+      "W835": {
+        "29973403": []
+      },
+      "W926": {
+        "42723859": []
+      },
+      "W974": {
+        "17966815": []
+      }
+    },
+    "counts": {
+      "C": {
+        "captured": 7,
+        "correct": 5,
+        "use_failure": 2,
+        "unsupported": 1,
+        "unsupported_shared": 1
+      },
+      "D0": {
+        "captured": 11,
+        "correct": 6,
+        "use_failure": 5,
+        "unsupported": 1,
+        "unsupported_shared": 3
+      },
+      "D": {
+        "captured": 11,
+        "correct": 4,
+        "use_failure": 7,
+        "unsupported": 1,
+        "unsupported_shared": 1
+      }
+    },
+    "available": 48
+  }
+}

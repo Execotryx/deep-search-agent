@@ -1,0 +1,205 @@
+question,topic,eligible rank pairs,available from first,in pool
+W1057,snow avalanche runout distances,,False,False
+W1058,avalanche frequency from tree rings,,False,False
+W1059,mapping avalanche paths,,False,False
+W1061,tropical cyclone damage to forests,,False,False
+W1062,storm surge during tropical cyclones,1+2,True,True
+W1063,changes in cyclone landfall frequency,,False,False
+W1065,seasonal distribution of hailstorms,1+2 1+5 2+5,True,True
+W1066,hail damage to crops,,False,False
+W1067,radar observations of hailstorms,,False,False
+W1069,fog water collection on mountain slopes,1+2 2+4,True,True
+W1070,fog interception by trees,1+2,True,True
+W1071,seasonal patterns of fog occurrence,,False,False
+W1073,comparison of meteorological drought indices,,False,False
+W1074,satellite monitoring of agricultural drought,,False,False
+W1075,drought duration and severity,4+5 4+6 5+6,False,True
+W1077,historical fluctuations in lake levels,3+4 3+6 4+6,False,True
+W1078,satellite altimetry of inland lakes,,False,False
+W1079,seasonal variations in reservoir storage,1+6,True,True
+W1081,connectivity of river floodplain lakes,,False,False
+W1082,seasonal inundation of floodplain wetlands,5+6,False,True
+W1083,floodplain sedimentation rates,1+2 1+6 2+6,True,True
+W1085,salinity mapping of irrigated soils,,False,False
+W1086,soil salt accumulation under drip irrigation,,False,False
+W1087,soil salinity and crop productivity,2+4 2+6,False,True
+W1089,soil carbon stocks in pastures,,False,False
+W1090,soil carbon after afforestation,,False,False
+W1091,topsoil organic carbon in cropland,,False,False
+W1093,residence time of coastal lagoons,,False,False
+W1094,seasonal salinity changes in lagoons,1+3,True,True
+W1095,water exchange through lagoon inlets,,False,False
+W1097,tidal asymmetry in estuaries,,False,False
+W1098,sediment transport during spring tides,2+5,False,True
+W1099,tidal currents in tidal channels,,False,False
+W1101,burial of streams in cities,,False,False
+W1102,urban stream channel morphology,2+5,False,True
+W1103,impervious cover and stream runoff,,False,False
+W1105,sediment production from forest roads,1+2 1+4 2+4,True,True
+W1106,erosion on unpaved logging roads,,False,False
+W1107,forest road network density,,False,False
+W1109,mapping urban sprawl from satellite imagery,,False,False
+W1110,agricultural land loss to urban expansion,1+2 1+3 1+4,True,True
+W1111,urban growth and landscape fragmentation,3+5 3+6 4+5 4+6 5+6,False,True
+W1113,shoreline change in river deltas,3+4,False,True
+W1114,sediment deposition on delta plains,,False,False
+W1115,salinity intrusion into river deltas,1+3,True,True
+W1117,mangrove canopy height from lidar,,False,False
+W1118,mangrove species zonation,,False,False
+W1119,mangrove aboveground biomass,3+5,False,True
+W1121,liana abundance in tropical forests,,False,False
+W1122,tree growth after liana removal,,False,False
+W1123,liana species composition in forest fragments,,False,False
+W1125,fern diversity along altitudinal gradients,,False,False
+W1126,terrestrial fern communities in forests,1+2,True,True
+W1127,epiphytic fern species richness,,False,False
+W1129,lichen diversity along urban gradients,,False,False
+W1130,epiphytic lichens as air quality indicators,1+2,True,True
+W1131,lichen cover on roadside trees,,False,False
+W1133,cactus population structure,,False,False
+W1134,flowering season of columnar cacti,,False,False
+W1135,seedling recruitment of cacti,,False,False
+W1137,woody plant encroachment in savannas,,False,False
+W1138,tree cover and fire frequency in savannas,,False,False
+W1139,savanna tree recruitment,2+3,False,True
+W1141,shade tree diversity on cocoa farms,2+3 2+4,False,True
+W1142,cocoa yield and farm management,5+6,False,True
+W1143,cocoa farmer livelihoods,1+5 3+5,True,True
+W1145,oil palm expansion and land cover,1+2,True,True
+W1146,smallholder oil palm yields,1+2,True,True
+W1147,oil palm plantation age and productivity,,False,False
+W1149,potato farmers variety preferences,,False,False
+W1150,potato yield response to planting density,,False,False
+W1151,economics of potato production,,False,False
+W1153,banana cultivar diversity on farms,,False,False
+W1154,local banana variety names,,False,False
+W1155,consumer preferences for banana varieties,,False,False
+W1157,honey yield per colony,,False,False
+W1158,beekeeping practices on small farms,,False,False
+W1159,profitability of beekeeping,2+4 2+6 4+6,False,True
+W1161,backyard chicken flock size,1+2 1+3 1+5 2+3 2+5 3+5,True,True
+W1162,village poultry production systems,1+2 1+3 1+5 1+6 2+3 2+5 2+6 3+5 3+6 5+6,True,True
+W1163,marketing of indigenous chickens,2+3,False,True
+W1165,goat breed preferences among farmers,,False,False
+W1166,seasonal grazing behaviour of goats,4+6,False,True
+W1167,goat herd composition,1+6,True,True
+W1169,racehorse training workload,,False,False
+W1170,performance of endurance horses,,False,False
+W1171,horse rider interactions in dressage,,False,False
+W1173,wolf pack size,4+6,False,True
+W1174,seasonal prey selection by wolves,,False,False
+W1175,wolf dispersal distances,2+5,False,True
+W1177,wild boar crop damage,2+3 2+5 2+6 3+6 5+6,False,True
+W1178,wild boar home range,,False,False
+W1179,wild boar activity from camera traps,1+2 1+5 2+5,True,True
+W1181,lynx habitat selection,3+4 3+5 4+5,False,True
+W1182,lynx population density from camera traps,,False,False
+W1183,prey choice by Eurasian lynx,2+3,False,True
+W1185,tiger density in protected areas,3+4 4+5,False,True
+W1186,leopard activity in human dominated landscapes,2+6 4+6,False,True
+W1187,lion ranging behaviour,2+5 2+6 5+6,False,True
+W1189,harbour seal diving behaviour,,False,False
+W1190,foraging trips of lactating fur seals,,False,False
+W1191,seasonal haul out patterns of seals,,False,False
+W1193,mentoring of early career researchers,,False,False
+W1194,workplace mentoring and career satisfaction,,False,False
+W1195,mentoring relationships among new teachers,,False,False
+W1197,international research collaboration networks,,False,False
+W1198,gender differences in scientific collaboration,,False,False
+W1199,team size and citation impact,,False,False
+W1201,doctoral student supervision experiences,2+4,False,True
+W1202,doctoral attrition and supervisor support,,False,False
+W1203,doctoral students' career aspirations,,False,False
+W1205,student perceptions of plagiarism,1+2,True,True
+W1206,academic dishonesty among undergraduates,,False,False
+W1207,academic integrity awareness among doctoral students,,False,False
+W1209,carbon footprint of university campuses,,False,False
+W1210,water use in campus buildings,3+6,False,True
+W1211,sustainable procurement by universities,,False,False
+W1213,vocabulary size in toddlers,,False,False
+W1214,parental speech and early vocabulary,,False,False
+W1215,gestures and language development in infants,,False,False
+W1217,classroom use of educational robots,,False,False
+W1218,robotics activities and computational thinking,,False,False
+W1219,students' attitudes toward social robots,,False,False
+W1221,student engagement in school gardens,,False,False
+W1222,school gardening and vegetable preferences,3+4,False,True
+W1223,teachers' experiences with school gardens,,False,False
+W1225,music listening during exercise,,False,False
+W1226,music preferences among adolescents,,False,False
+W1227,music streaming habits of university students,,False,False
+W1229,drawing development in preschool children,,False,False
+W1230,color choices in children's drawings,,False,False
+W1231,children's drawings of nature,1+2,True,True
+W1233,women on corporate boards,,False,False
+W1234,board diversity and firm performance,,False,False
+W1235,gender diversity in nonprofit boards,,False,False
+W1237,number line estimation in children,,False,False
+W1238,finger counting strategies in children,,False,False
+W1239,symbolic number comparison in preschoolers,,False,False
+W1241,time estimation in older adults,,False,False
+W1242,children's perception of time intervals,,False,False
+W1243,subjective passage of time during lockdown,,False,False
+W1245,public understanding of graphical symbols,,False,False
+W1246,comprehension of road signs by drivers,,False,False
+W1247,comprehension of warning pictograms,,False,False
+W1249,recognition of facial emotions in children,,False,False
+W1250,emotion recognition from speech in adults,,False,False
+W1251,age differences in recognizing facial expressions,,False,False
+W1253,humor styles among college students,,False,False
+W1254,humour and job satisfaction,,False,False
+W1255,age differences in humor appreciation,,False,False
+W1257,nature connectedness among children,,False,False
+W1258,nature relatedness and environmental behaviour,,False,False
+W1259,nature connectedness and wellbeing in adults,,False,False
+W1261,second home ownership,,False,False
+W1262,seasonal use of holiday homes,,False,False
+W1263,second homes and rural population change,,False,False
+W1265,family meal frequency in adolescents,,False,False
+W1266,family dinner and parent child communication,,False,False
+W1267,television viewing during family meals,,False,False
+W1269,grief after the loss of a pet,,False,False
+W1270,social support during pet bereavement,,False,False
+W1271,pet attachment and bereavement,,False,False
+W1273,social trust and urban density,,False,False
+W1274,residential stability and trust in neighbours,,False,False
+W1275,neighbourhood trust among older adults,,False,False
+W1277,participation in community associations,3+4,False,True
+W1278,membership in sports clubs among adults,,False,False
+W1279,civic group membership and social trust,,False,False
+W1281,farmers market shopping frequency,,False,False
+W1282,consumer motivations for shopping at farmers markets,1+6,True,True
+W1283,farmers market vendor experiences,,False,False
+W1285,consumer preferences for whole grain bread,,False,False
+W1286,bread consumption patterns in adults,2+3,False,True
+W1287,willingness to pay for artisan bread,,False,False
+W1289,consumer preference for dark chocolate,,False,False
+W1290,sensory acceptance of reduced sugar chocolate,,False,False
+W1291,willingness to pay for certified chocolate,,False,False
+W1293,fish consumption among adolescents,1+5,True,True
+W1294,consumer preferences for farmed fish,,False,False
+W1295,household seafood consumption patterns,,False,False
+W1297,sugary drink purchases after beverage taxes,1+6,True,True
+W1298,soft drink consumption among university students,2+6 3+6 5+6,False,True
+W1299,household demand for carbonated drinks,,False,False
+W1301,time of first meal among adults,,False,False
+W1302,meal timing of shift workers,,False,False
+W1303,chronotype and breakfast timing,,False,False
+W1305,rowing performance and stroke rate,,False,False
+W1306,training volume of competitive rowers,,False,False
+W1307,rowing technique on an ergometer,,False,False
+W1309,serve speed in junior tennis players,,False,False
+W1310,badminton match duration,,False,False
+W1311,table tennis reaction time,,False,False
+W1313,balance performance in rhythmic gymnasts,,False,False
+W1314,training patterns of artistic gymnasts,,False,False
+W1315,motor coordination in young gymnasts,,False,False
+W1317,motivation for martial arts participation,,False,False
+W1318,judo competition match analysis,,False,False
+W1319,taekwondo training and balance,,False,False
+W1321,pacing strategies in marathon runners,,False,False
+W1322,age trends in marathon finishing times,,False,False
+W1323,motivation for running a marathon,,False,False
+W1325,surfing participation patterns,,False,False
+W1326,surf tourism expenditure,,False,False
+W1327,surfer perceptions of wave quality,,False,False

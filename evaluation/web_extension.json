@@ -1,0 +1,22 @@
+[
+  {"id":"W61","family":"archaeology","topic":"isotope analysis of diet in medieval cemeteries"},
+  {"id":"W62","family":"archaeology","topic":"early pottery use based on lipid residues"},
+  {"id":"W63","family":"archaeology","topic":"human mobility in Roman Britain"},
+  {"id":"W64","family":"archaeology","topic":"ancient diet at Teotihuacan"},
+  {"id":"W65","family":"workplace","topic":"national surveys of working from home during COVID-19"},
+  {"id":"W66","family":"workplace","topic":"job satisfaction among primary school teachers"},
+  {"id":"W67","family":"workplace","topic":"hybrid work among employees in London"},
+  {"id":"W68","family":"workplace","topic":"shift work among nurses in Tehran"},
+  {"id":"W69","family":"education","topic":"digital literacy among university students"},
+  {"id":"W70","family":"education","topic":"school readiness of children entering kindergarten"},
+  {"id":"W71","family":"education","topic":"mathematics achievement in Hong Kong schools"},
+  {"id":"W72","family":"education","topic":"online learning among university students in Dhaka"},
+  {"id":"W73","family":"energy","topic":"household adoption of rooftop solar panels"},
+  {"id":"W74","family":"energy","topic":"public acceptance of onshore wind farms"},
+  {"id":"W75","family":"energy","topic":"energy recovery from municipal waste in Tokyo"},
+  {"id":"W76","family":"energy","topic":"biogas production from dairy farms in Wisconsin"},
+  {"id":"W77","family":"sport","topic":"national surveys of sports participation among adults"},
+  {"id":"W78","family":"sport","topic":"relative age effects in professional soccer leagues"},
+  {"id":"W79","family":"sport","topic":"running performance in the Boston Marathon"},
+  {"id":"W80","family":"sport","topic":"travel patterns of teams in the Australian Football League"}
+]

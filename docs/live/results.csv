@@ -1,0 +1,57 @@
+question,rank,arm,first,second,raw_relation,checked_relation,evidence,retrieval_failure,supported_decision,tokens,seconds,run
+Q01,0,C,https://arxiv.org/abs/1207.7214v2,https://arxiv.org/abs/1503.07589v1,distinct,unknown,ATLAS,True,False,1087,0.635,r1aa8c15333814e689732389ac1878718
+Q01,0,D,https://arxiv.org/abs/1207.7214v2,https://arxiv.org/abs/1207.7235v2,distinct,independent,ATLAS / Compact Muon Solenoid,False,True,1183,0.695,r510e0e454a664b9c8c156b2803f5c673
+Q01,1,C,https://arxiv.org/abs/1207.7214v2,https://arxiv.org/abs/1207.7235v2,distinct,independent,ATLAS / Compact Muon Solenoid,False,True,1183,0.622,r6bc242bc04424e0eb0059df69008852a
+Q01,1,D,https://arxiv.org/abs/1207.7214v2,https://arxiv.org/abs/1207.7235v2,distinct,independent,ATLAS / Compact Muon Solenoid,False,True,1183,0.706,r4746aa63015f418fae6df9adea55b56a
+Q02,0,C,https://arxiv.org/abs/1203.1669v2,https://arxiv.org/abs/1210.6327v2,shared,shared,Daya Bay Reactor Neutrino Experiment / Daya Bay Reactor Neutrino Experiment,True,False,1056,0.735,rd4fdddedfabb4646b6353d1c6d289e50
+Q02,0,D,https://arxiv.org/abs/1203.1669v2,https://arxiv.org/abs/1204.0626v2,distinct,independent,Daya Bay Reactor Neutrino Experiment / RENO,False,True,1042,0.727,r03d3cfc50f88490a9d29c3df526f4bd5
+Q02,1,C,https://arxiv.org/abs/1203.1669v2,https://arxiv.org/abs/1204.0626v2,distinct,independent,Daya Bay Reactor Neutrino Experiment / RENO,False,True,1042,0.695,r66fed4c4eb3541699d722ab8e0712b05
+Q02,1,D,https://arxiv.org/abs/1203.1669v2,https://arxiv.org/abs/1204.0626v2,distinct,independent,Daya Bay Reactor Neutrino Experiment / RENO,False,True,1042,0.629,rd1696cd97ec94138970750fa428b91a9
+Q03,0,C,https://arxiv.org/abs/1602.03837v1,https://arxiv.org/abs/1602.03843v2,distinct,shared,"September 14, 2015 / GW150914",True,False,1195,0.681,rc7b643a302754304aa5bcbdcf03d87cd
+Q03,0,D,https://arxiv.org/abs/1602.03837v1,https://arxiv.org/abs/1606.04855v1,distinct,independent,"September 14, 2015 / GW151226",False,True,1324,0.691,r8866e94fb03d428cb82476f0ea78503e
+Q03,1,C,https://arxiv.org/abs/1602.03837v1,https://arxiv.org/abs/1606.04855v1,distinct,independent,"September 14, 2015 / GW151226",False,True,1324,0.625,ra4454cd4b48c47779e1c5233d93bb641
+Q03,1,D,https://arxiv.org/abs/1602.03837v1,https://arxiv.org/abs/1606.04855v1,distinct,independent,"September 14, 2015 / GW151226",False,True,1324,0.655,ra0bc5600d187491f9bb52b93bc143ac4
+Q04,0,C,https://arxiv.org/abs/1710.05446v1,https://arxiv.org/abs/1710.05457v1,distinct,unknown,GBM,True,False,1207,0.853,r3e900440278f4109a77009961f7bfe2c
+Q04,0,D,https://arxiv.org/abs/1710.05446v1,https://arxiv.org/abs/1710.05449v1,distinct,independent,GBM / INTEGRAL,False,True,1218,0.727,r03df4bd1cfb14dc1b045ebe187243a93
+Q04,1,C,https://arxiv.org/abs/1710.05446v1,https://arxiv.org/abs/1710.05449v1,distinct,independent,GBM / INTEGRAL,False,True,1218,0.612,r313953bb6b8e49e3ba51b4405bd5618a
+Q04,1,D,https://arxiv.org/abs/1710.05446v1,https://arxiv.org/abs/1710.05449v1,distinct,independent,GBM / INTEGRAL,False,True,1218,0.67,rf5ecdff374e048c39ddc32eac48c83cb
+Q05,0,C,https://arxiv.org/abs/1906.11241v1,https://arxiv.org/abs/1906.11242v1,distinct,shared,2017 / 2017,False,True,1198,0.637,rb4cf6e8c9cc44b908b4de62a12fdb0e6
+Q05,0,D,https://arxiv.org/abs/1906.11241v1,https://arxiv.org/abs/1906.11243v1,distinct,shared,2017 / 2017,False,True,1234,0.651,r73bd6e2efcdd410bb0117335e3ccb535
+Q05,1,C,https://arxiv.org/abs/1906.11241v1,https://arxiv.org/abs/1906.11243v1,distinct,shared,2017 / 2017,False,True,1234,0.568,rc057b63e235f429287eb1bcc5928371e
+Q05,1,D,https://arxiv.org/abs/1906.11241v1,https://arxiv.org/abs/1906.11243v1,distinct,shared,2017 / 2017,False,True,1234,0.576,rf777820267b641f6ba7d174ebd8d4303
+Q06,0,C,https://arxiv.org/abs/1602.03843v2,https://arxiv.org/abs/1602.03844v3,shared,shared,GW150914 / GW150914,False,True,885,0.634,r1c08c8c52f0641e5a0406b85b37eef97
+Q06,0,D,https://arxiv.org/abs/1602.03843v2,https://arxiv.org/abs/1602.03840v2,shared,shared,GW150914 / GW150914,False,True,1050,0.648,rf485bdbe71e84cc0af516b7f31810c4f
+Q06,1,C,https://arxiv.org/abs/1602.03843v2,https://arxiv.org/abs/1602.03840v2,shared,shared,GW150914 / GW150914,False,True,1050,0.553,re141d0e537fb49c2962c4e19b6f80948
+Q06,1,D,https://arxiv.org/abs/1602.03843v2,https://arxiv.org/abs/1602.03840v2,shared,shared,GW150914 / GW150914,False,True,1050,0.571,rae1f3319a0cd46ddae523d0affe4ce22
+Q07,0,C,https://arxiv.org/abs/1203.1669v2,https://arxiv.org/abs/1210.6327v2,shared,shared,Daya Bay Reactor Neutrino Experiment / Daya Bay Reactor Neutrino Experiment,False,True,1065,0.683,rbd53079d07cd47719d59b991b53c5735
+Q07,0,D,https://arxiv.org/abs/1203.1669v2,https://arxiv.org/abs/1210.6327v2,shared,shared,Daya Bay Reactor Neutrino Experiment / Daya Bay Reactor Neutrino Experiment,False,True,1065,0.758,r9d928bb51e5c442da98132d8768b18e7
+Q07,1,C,https://arxiv.org/abs/1203.1669v2,https://arxiv.org/abs/1310.6732v2,shared,shared,Daya Bay Reactor Neutrino Experiment / Daya Bay Reactor Neutrino Experiment,False,True,1102,0.794,rbf3e5d121f524a429a3b1382240e169d
+Q07,1,D,https://arxiv.org/abs/1203.1669v2,https://arxiv.org/abs/1210.6327v2,shared,shared,Daya Bay Reactor Neutrino Experiment / Daya Bay Reactor Neutrino Experiment,False,True,1065,0.678,rdcf22a0be79f48389907bdf3a489b108
+Q08,0,C,https://arxiv.org/abs/1409.1556v6,https://arxiv.org/abs/1409.4842v1,shared,shared,ImageNet / ImageNet,False,True,814,0.641,r29c154eaab174460bd6f061009cba31a
+Q08,0,D,https://arxiv.org/abs/1409.1556v6,https://arxiv.org/abs/1409.4842v1,shared,shared,ImageNet / ImageNet,False,True,814,0.559,r7354812eba024dcf9d164cb3830b8afd
+Q08,1,C,https://arxiv.org/abs/1409.1556v6,https://arxiv.org/abs/1502.03167v3,shared,shared,ImageNet / ImageNet,False,True,884,0.646,r36ba4980a46b44c9981d45586025dae0
+Q08,1,D,https://arxiv.org/abs/1409.1556v6,https://arxiv.org/abs/1409.4842v1,shared,shared,ImageNet / ImageNet,False,True,814,0.583,r623b12d5fc104070ab659e8e80a933f3
+Q09,0,C,https://arxiv.org/abs/1106.2822v2,https://arxiv.org/abs/1304.0841v2,shared,shared,T2K / T2K,True,False,1012,0.637,r59f54ee57b614994baf53427a32802f3
+Q09,0,D,https://arxiv.org/abs/1106.2822v2,https://arxiv.org/abs/1601.05022v2,distinct,independent,T2K / NOvA,False,True,936,0.737,re0451e0366f3420fb4d6e1d2201e985d
+Q09,1,C,https://arxiv.org/abs/1106.2822v2,https://arxiv.org/abs/1601.05022v2,distinct,independent,T2K / NOvA,False,True,936,0.694,r398ab9cbc9554e44b736c3c19c0afa27
+Q09,1,D,https://arxiv.org/abs/1106.2822v2,https://arxiv.org/abs/1601.05022v2,distinct,independent,T2K / NOvA,False,True,936,0.714,r081ba2758c8047108869163f387c8dec
+Q10,0,C,https://arxiv.org/abs/2306.16213v1,https://arxiv.org/abs/2306.16219v1,shared,shared,North American Nanohertz Observatory / North American Nanohertz Observatory,True,False,1519,0.923,rec486281f64e49a7a765e1418d5a5ef3
+Q10,0,D,https://arxiv.org/abs/2306.16213v1,https://arxiv.org/abs/2306.16215v1,distinct,independent,North American Nanohertz Observatory / PPTA,False,True,1580,0.746,r7424eed642994091b55e3be169d8440a
+Q10,1,C,https://arxiv.org/abs/2306.16213v1,https://arxiv.org/abs/2306.16215v1,distinct,independent,North American Nanohertz Observatory / PPTA,False,True,1580,0.838,re74558cf67c84a7db3c563b30d93a6c9
+Q10,1,D,https://arxiv.org/abs/2306.16213v1,https://arxiv.org/abs/2306.16215v1,distinct,independent,North American Nanohertz Observatory / PPTA,False,True,1580,0.748,re7590488bd2d4854894603b7cce193d6
+Q11,0,C,https://arxiv.org/abs/2306.16213v1,https://arxiv.org/abs/2306.16219v1,shared,shared,North American Nanohertz Observatory / North American Nanohertz Observatory,False,True,1536,0.813,rbc5654452c2c47199ff883e14e202ac7
+Q11,0,D,https://arxiv.org/abs/2306.16213v1,https://arxiv.org/abs/2306.16220v2,distinct,shared,North American Nanohertz Observatory / NANOGrav,False,True,1450,0.759,rd70b2ddddaf74ecba3dfb8a008a235ed
+Q11,1,C,https://arxiv.org/abs/2306.16213v1,https://arxiv.org/abs/2306.16220v2,distinct,shared,North American Nanohertz Observatory / NANOGrav,False,True,1450,0.667,rb824d895c6ca42c190b114d6273d6c4b
+Q11,1,D,https://arxiv.org/abs/2306.16213v1,https://arxiv.org/abs/2306.16220v2,distinct,shared,North American Nanohertz Observatory / NANOGrav,False,True,1450,0.578,r0f2cf8a623dd47d1ba5549727bea30f3
+Q12,0,C,https://arxiv.org/abs/1807.06205v2,https://arxiv.org/abs/1807.06209v4,shared,shared,Planck / Planck,False,True,1503,0.892,ra36893a1149449b5aacc723c8066276b
+Q12,0,D,https://arxiv.org/abs/1807.06205v2,https://arxiv.org/abs/1807.06210v2,shared,shared,Planck / Planck,False,True,1483,0.807,ra5d3a1dc6d674dd5965c5ea27f6db5e1
+Q12,1,C,https://arxiv.org/abs/1807.06205v2,https://arxiv.org/abs/1807.06210v2,shared,shared,Planck / Planck,False,True,1483,0.69,r57b4261fc8a74c08a2be4f14502776a9
+Q12,1,D,https://arxiv.org/abs/1807.06205v2,https://arxiv.org/abs/1807.06210v2,shared,shared,Planck / Planck,False,True,1483,0.657,r0782c620b0624f8d9a824a71e35a679b
+Q13,0,C,https://arxiv.org/abs/1705.06655v4,https://arxiv.org/abs/1805.12562v2,shared,shared,XENON1T / XENON1T,True,False,1166,0.969,rb2723bbc363d4b4cb294c3a1dbaf0908
+Q13,0,D,https://arxiv.org/abs/1705.06655v4,https://arxiv.org/abs/2207.03764v4,distinct,independent,XENON1T / LUX-ZEPLIN,False,True,1090,0.639,rf65d1db0fe83429fa140dc5c522ad0da
+Q13,1,C,https://arxiv.org/abs/1705.06655v4,https://arxiv.org/abs/2207.03764v4,distinct,independent,XENON1T / LUX-ZEPLIN,False,True,1090,0.59,r799989190c7745e1bd07c30af19468f1
+Q13,1,D,https://arxiv.org/abs/1705.06655v4,https://arxiv.org/abs/2207.03764v4,distinct,independent,XENON1T / LUX-ZEPLIN,False,True,1090,0.6,r09bcc9fbdf6841ebbf07da4864dc0f7b
+Q14,0,C,https://arxiv.org/abs/1609.04153v1,https://arxiv.org/abs/1804.09365v2,distinct,shared,Gaia / Gaia,False,True,1326,0.583,r8d4fd94142884d5b9299848dc8565ef4
+Q14,0,D,https://arxiv.org/abs/1609.04153v1,https://arxiv.org/abs/1804.09365v2,distinct,shared,Gaia / Gaia,False,True,1326,0.663,r5f83f455437b4676987d0c540f59fa5f
+Q14,1,C,https://arxiv.org/abs/1609.04153v1,https://arxiv.org/abs/2012.01533v2,shared,shared,Gaia / Gaia,False,True,1370,0.707,rb5637222054b45b7a399cb125afd92e2
+Q14,1,D,https://arxiv.org/abs/1609.04153v1,https://arxiv.org/abs/1804.09365v2,distinct,shared,Gaia / Gaia,False,True,1326,0.644,rd0b3b973dc1a43a2a21705d519b9328a

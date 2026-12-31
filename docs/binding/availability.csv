@@ -1,0 +1,151 @@
+question,topic,eligible rank pairs,available from first,in pool
+W361,plastic litter on recreational beaches,3+5 3+6 5+6,False,True
+W362,beach litter accumulation rates,1+2 1+6 2+6,True,True
+W363,cigarette butts on urban beaches,,False,False
+W365,participation in school breakfast programs,,False,False
+W366,school meal participation and household income,,False,False
+W367,student satisfaction with school meals,,False,False
+W369,carbon emissions from rail freight,,False,False
+W370,modal shift from road to rail freight,,False,False
+W371,costs of intermodal freight transport,,False,False
+W373,apple fruit quality under hail nets,2+6,False,True
+W374,fruit thinning in apple orchards,,False,False
+W375,apple blossom dates and spring temperatures,,False,False
+W377,women entrepreneurs in small businesses,2+3 2+5 2+6 3+5 3+6 5+6,False,True
+W378,income from traditional handicrafts,,False,False
+W379,market access for rural artisans,,False,False
+W381,stream temperature in forested catchments,1+4 1+6 4+6,True,True
+W382,riparian shade and water temperature,1+4 1+5,True,True
+W383,summer river temperatures using thermal imagery,1+2,True,True
+W385,street tree mortality,,False,False
+W386,street tree canopy cover using aerial imagery,,False,False
+W387,residential preferences for street trees,,False,False
+W389,electric scooter usage in cities,4+5,False,True
+W390,shared scooter trips and public transport,,False,False
+W391,parking behavior of scooter users,,False,False
+W393,career aspirations of engineering students,,False,False
+W394,first generation students and college persistence,,False,False
+W395,choice of university major among high school students,,False,False
+W397,spring snowmelt runoff in mountain basins,,False,False
+W398,snowmelt timing and river discharge,,False,False
+W399,snow water equivalent from satellite observations,,False,False
+W401,commuting time and job satisfaction,,False,False
+W402,workplace relocation and commuting distance,,False,False
+W403,gender differences in commuting time,,False,False
+W405,seasonal patterns of lightning activity,,False,False
+W406,lightning density from satellite observations,,False,False
+W407,lightning ignitions of forest fires,,False,False
+W409,instrumental music education in primary schools,,False,False
+W410,music performance anxiety among university students,,False,False
+W411,motivation to learn musical instruments,,False,False
+W413,recreational fishing expenditure,,False,False
+W414,angler satisfaction in recreational fisheries,,False,False
+W415,catch and release practices among recreational anglers,,False,False
+W417,earthworm abundance under different tillage systems,,False,False
+W418,earthworm diversity in gardens,,False,False
+W419,soil fauna in organic farms,,False,False
+W421,flood risk and residential property values,,False,False
+W422,homeowner perceptions of coastal flooding,,False,False
+W423,household flood insurance uptake,4+5,False,True
+W425,working conditions of food delivery riders,3+5,False,True
+W426,job satisfaction among platform workers,,False,False
+W427,earnings of ride hailing drivers,,False,False
+W429,waterbird diversity in rice fields,,False,False
+W430,wintering waterbird abundance in wetlands,4+6,False,True
+W431,waterbird counts using drones,,False,False
+W433,urban nitrogen dioxide measured with passive samplers,,False,False
+W434,roadside particulate matter during rush hours,,False,False
+W435,air quality changes during car free days,,False,False
+W437,automated writing feedback for language learners,,False,False
+W438,academic writing challenges among doctoral students,,False,False
+W439,students perceptions of machine translation,,False,False
+W441,household laundry practices,,False,False
+W442,washing machine water consumption,,False,False
+W443,detergent use in domestic laundry,,False,False
+W445,beach nourishment and sediment grain size,,False,False
+W446,shorebird disturbance by recreational beach users,,False,False
+W447,recreational beach carrying capacity,5+6,False,True
+W449,entrepreneurial intentions among university students,,False,False
+W450,entrepreneurship education and self efficacy,3+5,False,True
+W451,gender differences in student entrepreneurship,4+5 5+6,False,True
+W453,olive production under water stress,,False,False
+W454,olive oil quality and harvest timing,,False,False
+W455,abandonment of olive groves,,False,False
+W457,residential satisfaction in public housing,,False,False
+W458,neighborhood cohesion among older residents,3+4,False,True
+W459,neighborhood attachment and residential mobility,,False,False
+W461,travel demand during sporting events,,False,False
+W462,economic impacts of hosting marathons,,False,False
+W463,resident attitudes toward hosting major sports events,,False,False
+W465,household biogas adoption,1+2 1+3 1+5 1+6 2+3 2+5 2+6 3+5 3+6 5+6,True,True
+W466,biogas plants and household fuel consumption,2+4,False,True
+W467,barriers to household biogas technology,1+2 1+6 2+6,True,True
+W469,news consumption on social media,1+6,True,True
+W470,trust in online news among young adults,,False,False
+W471,sharing news on social media during disasters,,False,False
+W473,textile dye pollution in rivers,1+3 1+5 1+6 3+5 3+6 5+6,True,True
+W474,water footprint of textile production,,False,False
+W475,waste management in garment factories,,False,False
+W477,working conditions of seasonal agricultural workers,1+4 2+4,True,True
+W478,labor shortages in fruit production,,False,False
+W479,employment of migrant farm workers,2+3,False,True
+W481,mountain biking impacts on trail erosion,,False,False
+W482,cycling tourism expenditure,,False,False
+W483,preferences of recreational cyclists for greenways,,False,False
+W485,lake ice duration trends,,False,False
+W486,spring ice breakup from satellite imagery,,False,False
+W487,winter ice thickness in freshwater lakes,,False,False
+W489,fruit tree diversity in home gardens,,False,False
+W490,home gardens and dietary diversity,1+2 1+3 1+4 2+3 2+4,True,True
+W491,medicinal plant diversity in rural home gardens,1+3 1+5 3+5,True,True
+W493,retirement intentions among older workers,,False,False
+W494,job strain and early retirement,,False,False
+W495,employment after retirement using longitudinal surveys,,False,False
+W497,intertidal mussel abundance on rocky shores,,False,False
+W498,rock pool temperature variability,2+5,False,True
+W499,rocky shore biodiversity under wave exposure,,False,False
+W501,cat ownership among households,1+3 2+3,True,True
+W502,outdoor movements of domestic cats using GPS,1+2 1+6 2+6,True,True
+W503,owner attitudes to keeping cats indoors,2+3,False,True
+W505,teacher retention in rural schools,1+2,True,True
+W506,distance to school and girls enrollment,,False,False
+W507,multigrade teaching in rural classrooms,,False,False
+W509,prescribed burning and plant diversity,1+6,True,True
+W510,fuel moisture in shrublands,3+5,False,True
+W511,burn severity mapping using satellite data,,False,False
+W513,consumer preferences for parcel lockers,,False,False
+W514,last mile delivery by cargo bikes,,False,False
+W515,emissions from urban parcel delivery,,False,False
+W517,physical activity measured with accelerometers among office employees,,False,False
+W518,step counts among university students,,False,False
+W519,walking group participation by older adults,,False,False
+W521,bird song frequency in noisy environments,1+3,True,True
+W522,frog call activity during rainfall,,False,False
+W523,acoustic diversity in tropical forests,,False,False
+W525,consumer acceptance of edible packaging,,False,False
+W526,shopping bag reuse by consumers,2+5 2+6 5+6,False,True
+W527,consumer choice of sustainable food packaging,4+6,False,True
+W529,cloud cover trends from ground observations,,False,False
+W530,cloud cover and sunshine duration,,False,False
+W531,urban cloud cover using satellite images,,False,False
+W533,zoo visitor learning,,False,False
+W534,visitor attitudes toward animals in zoos,,False,False
+W535,zoo attendance and weather conditions,1+2,True,True
+W537,forage production in silvopastoral systems,2+3,False,True
+W538,pasture productivity under rotational grazing,,False,False
+W539,livestock grazing and grassland bird diversity,,False,False
+W541,community radio and agricultural information,,False,False
+W542,radio listening habits in rural communities,,False,False
+W543,farmers use of radio for weather forecasts,1+2,True,True
+W545,online selling by small businesses,,False,False
+W546,digital marketing adoption by small enterprises,1+2,True,True
+W547,social media use by family businesses,,False,False
+W549,recreational use of urban wetlands,,False,False
+W550,visitor willingness to pay for wetland conservation,,False,False
+W551,community perceptions of wetland ecosystem services,,False,False
+W553,seat belt use among vehicle occupants,3+4,False,True
+W554,observed mobile phone use by drivers,1+2 1+5 1+6 2+5 2+6 5+6,True,True
+W555,helmet use by motorcycle passengers,1+4,True,True
+W557,handwriting speed in primary school children,,False,False
+W558,keyboard typing skills among students,,False,False
+W559,handwriting legibility and writing speed,,False,False

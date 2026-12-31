@@ -1,0 +1,73 @@
+question,topic,eligible rank pairs,available from first,in pool
+W265,car sharing adoption among urban residents,,False,False
+W266,car ownership and car sharing,1+3 1+6 3+6,True,True
+W267,car sharing preferences using stated choice surveys,,False,False
+W269,grape yield in vineyards,4+5,False,True
+W270,soil erosion in vineyards,1+5 1+6 5+6,True,True
+W271,grape harvest dates and temperature,,False,False
+W273,dog walking among older adults,,False,False
+W274,dog walking in urban parks,,False,False
+W275,dog ownership and physical activity,2+6,False,True
+W277,salt marsh accretion rates,,False,False
+W278,salt marsh change using satellite imagery,,False,False
+W279,sea level rise in tidal wetlands,2+5,False,True
+W281,home cooking frequency among adults,,False,False
+W282,cooking skills among university students,,False,False
+W283,time spent cooking using time use surveys,,False,False
+W285,leisure reading among adolescents,,False,False
+W286,digital reading preferences among students,,False,False
+W287,parent child shared book reading,,False,False
+W289,household rainwater harvesting,4+5,False,True
+W290,rainwater harvesting potential on school roofs,,False,False
+W291,water quality in domestic rainwater tanks,2+6,False,True
+W293,gender pay gap among university faculty,,False,False
+W294,wage differences between men and women,,False,False
+W295,occupational segregation and gender wage gaps,,False,False
+W297,diet of urban foxes,,False,False
+W298,habitat selection by red foxes,1+4 1+6 4+6,True,True
+W299,urban fox movements using GPS tracking,,False,False
+W301,outdoor play in preschools,,False,False
+W302,playground use by children,2+6,False,True
+W303,unstructured play and physical activity,,False,False
+W305,electric vehicle adoption by households,,False,False
+W306,public charging station location planning,2+4 4+6,False,True
+W307,consumer preferences for electric vehicles,,False,False
+W309,alpine treeline shifts,,False,False
+W310,tree ring growth at high elevations,,False,False
+W311,treeline temperature sensitivity,,False,False
+W313,job satisfaction among hotel employees,,False,False
+W314,employee turnover intentions in hotels,1+2 1+4 1+6 2+4 2+6 4+6,True,True
+W315,emotional labor among hotel workers,,False,False
+W317,sea turtle nesting success,,False,False
+W318,light pollution on turtle nesting beaches,1+5 1+6 5+6,True,True
+W319,sea turtle nest temperatures,,False,False
+W321,travel time reliability of bus services,,False,False
+W322,public bus ridership and fares,,False,False
+W323,bus accessibility for older passengers,,False,False
+W325,livelihoods of seaweed farmers,1+2,True,True
+W326,economic feasibility of seaweed farming,5+6,False,True
+W327,kelp growth in offshore farms,,False,False
+W329,willingness to pay for improved drinking water,,False,False
+W330,residential water price elasticity,,False,False
+W331,household water tariffs and affordability,1+2 1+3 2+3,True,True
+W333,smartphone use among older adults,,False,False
+W334,smartphone ownership in rural communities,,False,False
+W335,mobile phone use and academic performance,,False,False
+W337,nest box occupancy by birds,1+2 1+6 2+6,True,True
+W338,breeding success of birds in nest boxes,1+3 1+5 1+6 3+5 3+6 5+6,True,True
+W339,nest box temperature measured with sensors,,False,False
+W341,public perceptions of climate change,,False,False
+W342,climate change concern among adolescents,,False,False
+W343,public support for carbon taxes,,False,False
+W345,use of outdoor fitness equipment in public parks,,False,False
+W346,park proximity and physical activity,,False,False
+W347,walking trails in urban parks,,False,False
+W349,household cooking fuel choice,3+4,False,True
+W350,fuelwood collection in rural households,4+6,False,True
+W351,adoption of improved cookstoves,1+2,True,True
+W353,climate change impacts on ski resorts,,False,False
+W354,snowmaking water consumption,,False,False
+W355,skier satisfaction at winter resorts,,False,False
+W357,lunch breaks among office workers,,False,False
+W358,work breaks and fatigue,,False,False
+W359,sitting time among desk workers,,False,False

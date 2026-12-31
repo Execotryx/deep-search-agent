@@ -1,0 +1,169 @@
+{
+  "reason": "W782, PMID 36103787 explicitly reports the measured exhalation of radon from basement rocks including granite in Argentina. Admit Argentina as a sensitivity check. The reviewed key remains frozen.",
+  "locked": {
+    "C": {
+      "n": 240,
+      "missing": 0,
+      "captured": 5,
+      "correct": 1,
+      "use_failure": 4,
+      "unsupported": 2,
+      "unsupported_shared": 3,
+      "retrieval_failure": 235,
+      "opens": 480,
+      "calls": 482,
+      "tokens": 307612,
+      "shared": 5,
+      "partial": 237,
+      "local_n": 60,
+      "local_false": 0,
+      "open_correct": 1,
+      "median_seconds": 1.563
+    },
+    "D": {
+      "n": 240,
+      "missing": 0,
+      "captured": 10,
+      "correct": 5,
+      "use_failure": 5,
+      "unsupported": 3,
+      "unsupported_shared": 4,
+      "retrieval_failure": 230,
+      "opens": 480,
+      "calls": 480,
+      "tokens": 308537,
+      "shared": 6,
+      "partial": 232,
+      "local_n": 60,
+      "local_false": 1,
+      "open_correct": 5,
+      "median_seconds": 1.533
+    },
+    "D0": {
+      "n": 240,
+      "missing": 0,
+      "captured": 10,
+      "correct": 5,
+      "use_failure": 5,
+      "unsupported": 2,
+      "unsupported_shared": 2,
+      "retrieval_failure": 230,
+      "opens": 480,
+      "calls": 477,
+      "tokens": 308122,
+      "shared": 4,
+      "partial": 233,
+      "local_n": 60,
+      "local_false": 0,
+      "open_correct": 5,
+      "median_seconds": 1.478
+    },
+    "paired": {
+      "routing_changes": 194,
+      "D_wins": 4,
+      "C_wins": 0,
+      "adverse_open_gain": 4,
+      "adverse_local_reduction": -1
+    },
+    "versus_previous": {
+      "routing_changes": 101,
+      "D_wins": 1,
+      "D0_wins": 1,
+      "adverse_open_gain": 0,
+      "adverse_local_reduction": -1
+    },
+    "D - C": [
+      0.0222,
+      0.0056,
+      0.0444
+    ],
+    "D - D0": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "with_W782": {
+    "C": {
+      "n": 240,
+      "missing": 0,
+      "captured": 6,
+      "correct": 2,
+      "use_failure": 4,
+      "unsupported": 1,
+      "unsupported_shared": 3,
+      "retrieval_failure": 234,
+      "opens": 480,
+      "calls": 482,
+      "tokens": 307612,
+      "shared": 5,
+      "partial": 237,
+      "local_n": 60,
+      "local_false": 0,
+      "open_correct": 2,
+      "median_seconds": 1.563
+    },
+    "D": {
+      "n": 240,
+      "missing": 0,
+      "captured": 10,
+      "correct": 5,
+      "use_failure": 5,
+      "unsupported": 3,
+      "unsupported_shared": 4,
+      "retrieval_failure": 230,
+      "opens": 480,
+      "calls": 480,
+      "tokens": 308537,
+      "shared": 6,
+      "partial": 232,
+      "local_n": 60,
+      "local_false": 1,
+      "open_correct": 5,
+      "median_seconds": 1.533
+    },
+    "D0": {
+      "n": 240,
+      "missing": 0,
+      "captured": 10,
+      "correct": 5,
+      "use_failure": 5,
+      "unsupported": 2,
+      "unsupported_shared": 2,
+      "retrieval_failure": 230,
+      "opens": 480,
+      "calls": 477,
+      "tokens": 308122,
+      "shared": 4,
+      "partial": 233,
+      "local_n": 60,
+      "local_false": 0,
+      "open_correct": 5,
+      "median_seconds": 1.478
+    },
+    "paired": {
+      "routing_changes": 194,
+      "D_wins": 3,
+      "C_wins": 0,
+      "adverse_open_gain": 3,
+      "adverse_local_reduction": -1
+    },
+    "versus_previous": {
+      "routing_changes": 101,
+      "D_wins": 1,
+      "D0_wins": 1,
+      "adverse_open_gain": 0,
+      "adverse_local_reduction": -1
+    },
+    "D - C": [
+      0.0167,
+      0.0,
+      0.0389
+    ],
+    "D - D0": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

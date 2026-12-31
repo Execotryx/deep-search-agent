@@ -1,0 +1,124 @@
+{
+  "summary": {
+    "C": {
+      "n": 272,
+      "missing": 0,
+      "captured": 16,
+      "correct": 2,
+      "use_failure": 14,
+      "unsupported": 0,
+      "unsupported_shared": 0,
+      "retrieval_failure": 256,
+      "opens": 544,
+      "calls": 552,
+      "tokens": 349784,
+      "shared": 3,
+      "partial": 270,
+      "local_n": 68,
+      "local_false": 0,
+      "open_correct": 2,
+      "median_seconds": 1.632
+    },
+    "D": {
+      "n": 272,
+      "missing": 0,
+      "captured": 11,
+      "correct": 1,
+      "use_failure": 10,
+      "unsupported": 1,
+      "unsupported_shared": 1,
+      "retrieval_failure": 261,
+      "opens": 544,
+      "calls": 550,
+      "tokens": 352077,
+      "shared": 4,
+      "partial": 270,
+      "local_n": 68,
+      "local_false": 0,
+      "open_correct": 1,
+      "median_seconds": 1.541
+    },
+    "D0": {
+      "n": 272,
+      "missing": 0,
+      "captured": 9,
+      "correct": 2,
+      "use_failure": 7,
+      "unsupported": 1,
+      "unsupported_shared": 0,
+      "retrieval_failure": 263,
+      "opens": 544,
+      "calls": 550,
+      "tokens": 351859,
+      "shared": 1,
+      "partial": 269,
+      "local_n": 68,
+      "local_false": 0,
+      "open_correct": 2,
+      "median_seconds": 1.288
+    },
+    "paired": {
+      "routing_changes": 220,
+      "D_wins": 1,
+      "C_wins": 2,
+      "adverse_open_gain": -1,
+      "adverse_local_reduction": 0
+    },
+    "versus_previous": {
+      "routing_changes": 100,
+      "D_wins": 0,
+      "D0_wins": 1,
+      "adverse_open_gain": -1,
+      "adverse_local_reduction": 0
+    }
+  },
+  "availability": {
+    "pool": 53,
+    "rank_one": 24,
+    "reachable_adaptive": 24,
+    "locked_capture": 10,
+    "adaptive_capture": 11,
+    "adaptive_supported": 1
+  },
+  "first_changes_open": 39,
+  "first_gained": 3,
+  "first_lost": 3,
+  "D_minus_baseline_estimate_lower_upper": {
+    "C_correct": [
+      -0.0049,
+      -0.0196,
+      0.0098
+    ],
+    "C_unsupported": [
+      0.0037,
+      0.0,
+      0.011
+    ],
+    "C_unsupported_shared": [
+      0.0037,
+      0.0,
+      0.011
+    ],
+    "D0_correct": [
+      -0.0049,
+      -0.0147,
+      0.0
+    ],
+    "D0_unsupported": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "D0_unsupported_shared": [
+      0.0037,
+      0.0,
+      0.011
+    ]
+  },
+  "open_status": {
+    "ok": 1625,
+    "URLError": 1,
+    "metadata": 6
+  },
+  "unique_trial_pmids": 820
+}

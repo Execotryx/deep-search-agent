@@ -1,0 +1,21 @@
+# Cross-domain observation study · 31 December 2026
+
+[W1329–1648](web_observation.json) hold out 80 families across eight fields. Each has three open questions and one single-country control. Each topic completes the same question asking whether two primary research abstracts explicitly identify different study countries. Development stopped before discovery. Check for duplicate topics, related prior questions and family overlap with W1–1328. Individual words and broad disciplines can recur. Prior model exposure is unknown. Field and family are for reporting only.
+
+## First pass
+
+Follow the [previous protocol](web_linked.md) with the same model, settings, body-only support requirement, limits and grade definitions. Freeze study files, questions, family groups, model digest, assignment order, grading, exclusions and analysis before searching. One native PubMed web query per question, three concurrent at most. Save up to six distinct numerical publication IDs and titles in discovery order. Remove any of the 7,492 previously ranked IDs without backfill. Retain requests, exclusions and failures. No retries, tuning or rerouting on the forward labels.
+
+All three arms receive the same ranking. Fixed C takes the first two. Earlier adaptive D0 takes the first, then uses its historical selector. D may change either. Charge each for one query and up to two opens, using the first live PubMed EFetch capture per ID across all policies including failures. Use one common reader and record every suggestion. No snippets, additional opens, unseen abstracts, field labels or keys reach the model. A title can guide selection only.
+
+## Review and analysis
+
+Review the opened records using question, publication ID, title to flag review articles and independently highlighted original abstract text. Hide arm, answer, rank and scores. Check ambiguous passages in context. Require an explicit study country and original evidence of the requested observation including modifiers, population, method and setting. Count direct paraphrases, measured proxies and quantitative estimates. Reject background, incidental names, inferred countries, source geography, ranges, reviews, unperformed proposals and related outcomes. Allow all supported country forms. No text or no recognized literal country gives no country. A single review can err. Preserve uncertainty and sensitivity cases separately.
+
+Lock the opened key before reviewing unused candidates. After all 960 assignments, audit the remaining open-topic records separately. Extend the key without changing opened labels. Freeze both keys before scoring. Count supported different-country answers on **240 open questions**. Also report pool availability, eligible pairs captured, reachable after the first choice, second-choice losses, use, unsupported different and shared decisions separately, 80 control results, unknowns, missing outcomes, provider errors, calls and tokens. Use 10,000 paired family resamples with seed 183 and show differences by field. Check changes with each field removed.
+
+Isolate the reader on identical captures against frozen 1.0.9 with direct proofs only. Verify source hashes, literal offsets and all released observations. Check selection using D with the first rank locked and C's recorded title suggestion. This diagnostic and all old-question comparisons are offline. Preserve every first attempt.
+
+Keep D experimental if gains disappear outside one field, supported answers fail to improve over either baseline, or unsupported decisions increase. Report paired uncertainty even if point estimates pass these checks. A comparison against C and D0 with a common reader does not establish a causal change versus the old D. Use the matched evidence and title diagnostics to identify where any improvement occurred.
+
+Separately inspect the exact cited passages of every issued comparison, grouped by question and publication without arm, rank or grade. Record any mismatch with the question or between label and actual evidence. Preserve the independent key. Treat a net gain below one percentage point over either baseline, a paired interval including zero, any increase in either error type, or reliance on one field as insufficient for promoting D. Show field counts even when small. Treat timeouts and absence of evidence separately.

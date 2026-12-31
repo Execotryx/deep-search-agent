@@ -1,0 +1,9 @@
+# Keep source and contract bytes stable when checking frozen runs on Windows.
+* text=auto eol=lf
+*.zip binary
+
+# Preserve the original line endings in recorded observations and input data.
+docs/**/*.csv -text whitespace=cr-at-eol
+docs/**/*.json -text whitespace=cr-at-eol
+docs/**/*.jsonl -text whitespace=cr-at-eol
+evaluation/papers.json -text whitespace=cr-at-eol

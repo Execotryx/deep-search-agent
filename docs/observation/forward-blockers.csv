@@ -1,0 +1,275 @@
+question,pmid,reviewed,direct,stage,missing_terms
+W1329,29625370,Romania,,both,rate
+W1329,31038711,Japan,Japan,pass,
+W1329,31330018,Philippines,Philippines,pass,
+W1329,42705262,China,China,pass,
+W1330,11214891,Australia,Australia,pass,
+W1330,15304667,Spain,,terms,radioactivit
+W1330,33989954,Oman,,terms,sand
+W1330,35245768,Egypt,Egypt,pass,
+W1330,38222528,Türkiye,Türkiye,pass,
+W1331,26063584,Australia,Australia,pass,
+W1331,26540360,Malaysia,,link,
+W1331,31284163,Turkey,,terms,radiat
+W1333,34720212,Hungary,,terms,observat
+W1337,28807516,India,,both,extract|river
+W1338,20927520,India,,site,
+W1338,36629097,China,,terms,environment
+W1338,41006646,India,India,pass,
+W1341,20651117,Egypt,,link,
+W1341,40050265,Australia,,link,
+W1343,31701208,Australia,,terms,geochemistr
+W1343,34409303,Belize,,terms,geochemistr
+W1346,19303726,China,China,pass,
+W1346,35301626,China,,link,
+W1349,30677918,China,,terms,thermal
+W1349,37484405,Nepal,,terms,geochemistr
+W1349,38922385,India,,terms,geochemistr
+W1350,17091594,Russia,Russia,pass,
+W1350,19109691,Thailand,,terms,water
+W1350,27086943,Iran,Iran,pass,
+W1351,27780100,Spain,,both,composit|isotopic
+W1351,31941099,China,,site,
+W1351,37178643,India,,terms,composit|geotherm|isotopic
+W1353,12498521,Taiwan,,entry,
+W1353,24573968,Taiwan,,entry,
+W1357,27113125,Finland,,link,
+W1357,30743832,Canada,Canada,pass,
+W1361,30167349,Malaysia,Malaysia,pass,
+W1361,42204156,Indonesia,,terms,emission
+W1361,42433633,UK,,site,
+W1362,12422213,Indonesia,Indonesia,pass,
+W1367,30224725,Chile,,terms,dat|surfac
+W1369,32486289,Qatar,Qatar,pass,
+W1369,32916892,Switzerland,,terms,density
+W1369,37859829,China,,site,
+W1370,30542104,Qatar,Qatar,pass,
+W1370,38200861,Norway,Norway,pass,
+W1371,36290430,New Zealand,,terms,select
+W1371,37570262,Spain,,terms,select
+W1371,38136812,Spain,,link,
+W1373,28388644,Bangladesh,,terms,distribut
+W1373,37593756,Malaysia,,site,
+W1374,34765134,Nepal,,terms,characterist
+W1374,36230258,Nepal,Nepal,pass,
+W1374,40723556,China,China,pass,
+W1374,42093941,Pakistan,,site,
+W1375,32489598,Nepal,,terms,suitabilit
+W1375,34765134,Nepal,,terms,suitabilit
+W1375,36230258,Nepal,,terms,suitabilit
+W1375,40723556,China,,terms,suitabilit
+W1375,41522226,Pakistan,Pakistan,pass,
+W1377,29447213,Canada|United States,,terms,rout
+W1377,35060680,China|Russia,China|Russia,pass,
+W1377,35101131,India,India,pass,
+W1377,37508062,China|Mongolia|Russia,,terms,rout
+W1378,30042879,China,China,pass,
+W1378,30706266,China,,site,
+W1378,31127519,China,,site,
+W1378,36568819,China,China,pass,
+W1378,37508062,China,,link,
+W1379,34001190,China,,terms,farmland
+W1386,26840386,Cambodia|Malaysia|Thailand|Vietnam,Cambodia|Malaysia|Thailand|Vietnam,pass,
+W1389,23056255,Australia,,link,
+W1389,36097525,Fiji,,site,
+W1389,37870929,Brazil,,site,
+W1389,42343950,Mauritius,,terms,manta|ray
+W1390,31589768,USA,,terms,fidelity
+W1390,35484613,Sudan,,terms,manta|ray
+W1390,35602898,Indonesia,,site,
+W1390,43207881,Costa Rica,,site,
+W1391,35484613,Sudan,,terms,manta|ray
+W1391,35602898,Indonesia,,site,
+W1391,36451613,Philippines,,site,
+W1393,30901366,Gabon,Gabon,pass,
+W1393,35598453,India,,link,
+W1393,37494325,Uganda,,link,
+W1394,35598453,India,India,pass,
+W1394,41027958,Zimbabwe,,link,
+W1394,42186474,India,,both,hotspot
+W1395,36976780,Tanzania,,site,
+W1401,20305895,Brazil|Ecuador|USA,,link,
+W1401,20388264,Brazil,Brazil,pass,
+W1401,22182540,Uganda,Uganda,pass,
+W1401,34564221,Italy,Italy,pass,
+W1403,35995757,Tanzania,Tanzania,pass,
+W1405,15462310,Brazil,,terms,ant
+W1407,34528210,Poland,Poland,pass,
+W1407,38327342,Belgium,,terms,property
+W1409,26070740,Iran,,link,
+W1409,31206680,Italy,,link,
+W1409,35210978,Morocco,Morocco,pass,
+W1414,33368286,Australia,,terms,requirement
+W1414,35821896,Turkey,,site,
+W1415,43141554,Turkey,,terms,quality
+W1417,36737632,Algeria,Algeria,pass,
+W1417,37441174,Morocco,Morocco,pass,
+W1417,42402783,Germany,,terms,grain
+W1419,35050104,Morocco,,terms,performanc
+W1419,40431046,Tunisia,,terms,performanc
+W1421,30573920,Nigeria,,site,
+W1421,33776229,Uganda,,link,
+W1421,33776232,Cameroon|Nigeria,,terms,preferenc
+W1421,41225789,Colombia,,link,
+W1422,34791664,DR Congo,,entry,
+W1422,34866731,Nigeria,Nigeria,pass,
+W1422,43174008,Gabon,Gabon,pass,
+W1423,35246791,Nigeria,,terms,participat
+W1425,40536300,India,,terms,practic
+W1426,12074180,Malaysia,,both,smallholder
+W1426,27114577,Indonesia,,link,
+W1426,32132531,Indonesia,,terms,incom
+W1429,1460142,Saudi Arabia,Saudi Arabia,pass,
+W1429,17971263,Jordan,,terms,composit
+W1430,41140438,Ethiopia,Ethiopia,pass,
+W1433,33494527,Greece,,terms,edibl
+W1434,36568662,Cameroon,Cameroon,pass,
+W1441,33591428,France,,terms,truffl
+W1442,24487451,Spain,,both,orchard
+W1443,25164975,Algeria,,terms,yield
+W1450,25182991,China,China,pass,
+W1450,33923566,Vietnam,Vietnam,pass,
+W1451,31351599,Lebanon,,link,
+W1453,26317643,United States,United States,pass,
+W1453,28370427,U.S.,,site,
+W1454,24626544,Portugal,Portugal,pass,
+W1454,25117890,Scotland,,entry,
+W1454,32623856,Croatia,Croatia,pass,
+W1454,40585557,U.S.,,site,
+W1455,17701840,Germany,,site,
+W1457,30959308,UK,,terms,performanc
+W1458,34715869,Gambia,,terms,reflectiv
+W1458,42931306,China,,both,reflectiv
+W1465,27707571,China,China,pass,
+W1465,35031639,Taiwan,,entry,
+W1467,24437758,United Kingdom,United Kingdom,pass,
+W1467,26875606,United Kingdom,United Kingdom,pass,
+W1473,29044895,New Zealand,,terms,access
+W1477,36571949,Vietnam,,terms,plant
+W1479,35770870,Egypt,Egypt,pass,
+W1485,24198720,Turkey,Turkey,pass,
+W1485,30690369,Portugal,,site,
+W1485,32056656,China,,both,port
+W1485,39765186,South Korea,,site,
+W1486,37142024,Mexico,Mexico,pass,
+W1487,36088467,US,US,pass,
+W1491,32691245,South Korea,South Korea,pass,
+W1491,37887458,Turkey,,site,
+W1495,22087381,Oman,,link,
+W1495,23745080,Saudi Arabia,,site,
+W1497,40675634,England,,entry,
+W1503,25214239,UK,UK,pass,
+W1503,27506491,U.S.,U.S.,pass,
+W1503,35390196,Netherlands,Netherlands,pass,
+W1503,37917496,China,China,pass,
+W1505,22710017,United States,,both,awareness|phonolog
+W1521,36860350,Pakistan,Pakistan,pass,
+W1527,39730592,Republic of Korea,Republic of Korea,pass,
+W1529,37730393,China,China,pass,
+W1537,41343384,Canada,,site,
+W1539,32568256,US|United States,,terms,wellb
+W1541,19307339,Zimbabwe,Zimbabwe,pass,
+W1541,29630456,Iran,Iran,pass,
+W1541,31852549,Malawi,Malawi,pass,
+W1541,35101053,Ethiopia,Ethiopia,pass,
+W1542,19278721,India,India,pass,
+W1542,35118678,China,China,pass,
+W1542,37585075,Nigeria,Nigeria,pass,
+W1542,38109909,India,India,pass,
+W1546,31665149,Japan,,link,
+W1546,38551759,United Kingdom,,terms,toward
+W1549,16144859,Brazil,,terms,labor
+W1549,34233655,Nigeria,Nigeria,pass,
+W1549,39741004,Chad|Guinea Bissau|Malawi|Sierra Leone|Togo,Chad|Malawi|Sierra Leone|Togo,pass,
+W1551,10979225,Bangladesh,,terms,work
+W1551,16634973,Nigeria,Nigeria,pass,
+W1551,35774107,Bangladesh,Bangladesh,pass,
+W1553,20187551,Saudi Arabia,,both,adolescent|money|pocket
+W1553,30786923,Ethiopia,,terms,money|pocket
+W1553,36974703,Italy,Italy,pass,
+W1554,27604303,Uganda,,terms,habit
+W1554,38852402,U.S.,,both,habit
+W1555,34735182,U.S.,U.S.,pass,
+W1555,37650823,United States,United States,pass,
+W1557,39324772,England|Northern Ireland|Wales,,site,
+W1558,27229880,Netherlands,Netherlands,pass,
+W1558,36779273,Lebanon,,link,
+W1561,32793951,USA,USA,pass,
+W1562,28793106,Brazil,,terms,religious
+W1563,37061320,Indonesia,Indonesia,pass,
+W1567,34879320,Italy,,terms,public
+W1570,36449786,Turkey,Turkey,pass,
+W1571,30845877,United States,United States,pass,
+W1573,31218718,Iran,,terms,retent
+W1573,31777109,Iran,,terms,retent
+W1573,40566696,Netherlands,Netherlands,pass,
+W1574,21517898,UK,,site,
+W1575,23867173,Netherlands|The Netherlands,Netherlands,pass,
+W1575,31218718,Iran,Iran,pass,
+W1577,36932856,Saudi Arabia,Saudi Arabia,pass,
+W1578,39920649,Iran,Iran,pass,
+W1579,36480226,Spain,Spain,pass,
+W1582,40920652,U.S.,U.S.,pass,
+W1585,42721629,U.S.,,both,ambulanc
+W1585,42830954,India,India,pass,
+W1587,29055616,Turkey,,link,
+W1587,32545399,Singapore,,terms,forecast
+W1587,42522269,Türkiye,Türkiye,pass,
+W1589,25087053,New Zealand,New Zealand,pass,
+W1589,35965233,U.S.|United States,,terms,geograph
+W1589,38215823,United States,,site,
+W1591,25087053,New Zealand,,terms,distribut
+W1591,35965233,U.S.|United States,,terms,distribut
+W1593,31722747,Netherlands,Netherlands,pass,
+W1593,38479151,UK,UK,pass,
+W1594,37283414,US|United States,,both,distribut
+W1595,26144368,Nigeria,Nigeria,pass,
+W1595,41593720,Australia,,link,
+W1597,33526388,Australia,Australia,pass,
+W1597,38901948,United States,United States,pass,
+W1598,38842094,Canada,Canada,pass,
+W1599,25891798,Canada,,terms,ward
+W1601,32244937,Vietnam,Vietnam,pass,
+W1601,35078474,Ethiopia,Ethiopia,pass,
+W1602,14616572,New Zealand,,site,
+W1602,29219135,India,,site,
+W1603,33988862,Sweden,,both,list|wait
+W1603,35303040,UK,,both,experienc|patient
+W1609,41550581,US,US,pass,
+W1611,23877045,Germany,Germany,pass,
+W1618,39593412,Brazil,,terms,player
+W1625,29306625,Canada|US|USA,,terms,accident
+W1625,33761541,Australia,,terms,accident
+W1627,15264571,Venezuela,Venezuela,pass,
+W1627,26614350,Brazil,Brazil,pass,
+W1627,29660542,Indonesia|Philippines,Indonesia|Philippines,pass,
+W1627,32469789,India,,link,
+W1629,33549472,Nepal,,terms,participat
+W1630,31460773,Germany,,terms,motivat
+W1630,33549472,Nepal,Nepal,pass,
+W1631,35476749,India,India,pass,
+W1633,38998889,Spain,Spain,pass,
+W1634,30715392,Norway,,terms,bond
+W1634,35622710,UK,,site,
+W1634,35791908,Australia,,terms,bond
+W1635,30715392,Norway,,terms,singer
+W1635,35791908,Australia,Australia,pass,
+W1637,39342166,Sweden,Sweden,pass,
+W1637,39739736,China,,site,
+W1637,42247449,Türkiye,Türkiye,pass,
+W1637,43057852,China,China,pass,
+W1638,32722413,Spain,,both,movi
+W1638,39739736,China,,both,view
+W1639,17473084,US,US,pass,
+W1641,33619375,Australia,,terms,art|dat
+W1641,34389535,Australia,,site,
+W1642,21889904,Egypt,Egypt,pass,
+W1642,25127619,France,France,pass,
+W1642,35073338,Spain,,terms,pigment
+W1642,35969607,Spain,Spain,pass,
+W1643,24475341,India,,terms,conservat
+W1643,31667402,Spain,,both,art|rock
+W1643,32979075,Spain,Spain,pass,
+W1645,22153289,Australia,,terms,prevalenc
+W1646,42890060,Poland,Poland,pass,
+W1647,19651696,Poland,,site,
